@@ -8,4 +8,4 @@ animal, d’un humain, d’une machine ou d’un robot). L’affordance décrit 
 tion entre les propriétés d’un objet et les capacités de l’agent à déterminer com-
 ment l’objet peut être utilisé.
 
-[[./img/0216-pistolet-clanche-quebec-gaz.jpg|ALT TEXT]]
+![](./img/0216-pistolet-clanche-quebec-gaz.jpg)
