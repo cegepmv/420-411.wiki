@@ -81,4 +81,25 @@ de la pièce. Le mapping de ces interrupteurs indique quel bouton contrôle
 quelle lampe.
 <br/><br/>
 Le mapping est une notion importante pour la conception et la disposition des
-commandes et affichages. Lorsqu’il fait correspondre la disposition des commandes et des appareils, il est facile de comprendre comment utiliser ces derniers.
+commandes et affichages. Lorsqu’il fait correspondre la disposition des commandes et des appareils, il est facile de comprendre comment utiliser ces derniers. Le mapping naturel, c’est-à-dire qui utilise une correspondance spatiale, aide à
+comprendre immédiatement. Il s’agit par exemple de presser le bouton du haut
+pour déplacer l’objet vers le haut. 
+<br/>
+![](./img/mapping.jpg)
+Une manette peut avoir un mapping sur mesure en fonction de la configuration de l'utilisateur.
+<br/>
+
+## Feedbacks
+
+Le feedback – qui communique le résultat d’une action – est un concept bien
+connu en science du contrôle et en théorie de l’information. Le feedback doit être pensé. Toutes les actions doivent être confirmées. Une information peu importante doit être discrète ; en revanche, lorsqu’il y a une
+urgence, même les signaux importants doivent avoir des priorités.
+
+Un mauvais feedback peut être pire qu’aucun feedback, parce que c’est perturbant, désinformant et, dans de nombreux cas,
+irritant et déclencheur de stress.
+
+Exemple de feedbacks:
+- Bruit d'une action dans un jeu (tir, ouverture de porte, etc.).
+- Ombre lors d'un clique de souris.
+- Lumière sur dispositif lorsque l'on appuie sur celle-ci.
+
