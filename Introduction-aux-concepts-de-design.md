@@ -2,7 +2,7 @@
 
 
 # Principes fondamentaux de l’interaction 
-Principes inspirés du livre The design of everyday things écrit par Don Norman. Version française: Le Design des objets du quotidien. <br/><br/>
+Principes inspirés du livre The design of everyday things écrit par Don Norman. <br/>Version française: Le Design des objets du quotidien. <br/><br/>
 Livre disponible en français: <br/>
 PDF: https://www.renaud-bray.com/Livre_Numerique_Produit.aspx?id=3310466&def=Design+des+objets+du+quotidien(Le)%2CNORMAN%2C+DONALD+A%2C9782212438338 <br/>
 Papier: https://www.amazon.ca/-/fr/DON-NORMAN/dp/2212678835
@@ -23,12 +23,15 @@ animal, d’un humain, d’une machine ou d’un robot). L’affordance décrit 
 entre les propriétés d’un objet et les capacités de l’agent à déterminer comment l’objet peut être utilisé.
 
 ![](./img/0216-pistolet-clanche-quebec-gaz.jpg)
-### Pour être efficaces, les affordances et les anti-affordances doivent être « découvrables » et perceptibles. 
-
+Pour être efficaces, les affordances et les anti-affordances doivent être « découvrables » et perceptibles. 
+<br/><br/><br/><br/><br/>
+![](./img/expressive.jpg)
+<br/>
+Un controlleur qui vous invite à le toucher avec votre main.
 <br/><br/><br/><br/><br/>
 
-![](./img/51OxJ1DhgAL.__AC_SX300_SY300_QL70_ML2_.jpg)
-### Exemple anti-affordance - Un cadre sur un mur de Steven Seagal
+![](./img/51OxJ1DhgAL.__AC_SX300_SY300_QL70_ML2_.jpg)<br/>
+Exemple anti-affordance - Un cadre sur un mur de Steven Seagal
 
 <br/><br/><br/><br/><br/>
 
@@ -47,7 +50,7 @@ correctement la finalité, la structure et le fonctionnement de l’appareil. Le
 indications qui prennent la forme d’étiquettes ou de dessins (par exemple avec
 les instructions « Pousser », « Tirer » ou « Sortie » sur les portes).
 
-### Note: La langue des signifiants est importantes. Nous allons étudier l'internationalization (I18N) pour mettre les signifiants dans la langue de l'utilisateur.
+Note: La langue des signifiants est importantes. Nous allons étudier l'internationalization (I18N) pour mettre les signifiants dans la langue de l'utilisateur.
 
 
 Ce terme fait référence à n’importe quelle marque ou son, à n’importe quel
@@ -55,11 +58,16 @@ indicateur visible qui communique le comportement correct. On trouve
 aussi des flèches et des dessins indiquant ce qui doit être manœuvré et dans
 quelle direction.
 
+
 ### Signalisation
 
 - Son pour traverse piétonnière sur un coin de rue.
 - Lumière rouge pour arrêt sur une route.
 - Flèche pour glisser vers la droite ou la gauche dans un album photo sur une tablette.
+
+### i18n
+
+L'internationalisation (aussi abrégée en "i18n") est l'ensemble des bonnes pratiques permettant à des produits ou des services d'être adaptés pour différents publics, d'une langue, d'une culture ou d'une région différente. La localisation est le processus complémentaire pour adapter un système à un public donné.
 
 <br/>
 Pour résumer :<br/><br/>
@@ -72,6 +80,7 @@ ambigu ;<br/>
 
 
 <br/><br/>
+
 ## Mapping
 
 Le mapping est un terme technique, emprunté aux mathématiques, qui indique
@@ -102,6 +111,10 @@ Exemple de feedbacks:
 - Bruit d'une action dans un jeu (tir, ouverture de porte, etc.).
 - Ombre lors d'un clique de souris.
 - Lumière sur dispositif lorsque l'on appuie sur celle-ci.
+<br/><br/><br/><br/><br/>
+![](./img/expressive.jpg)
+![](./img/ExpressiveETouche_02.jpg)
+Exemple d'un objet connecté à un logiciel.
 
 ## Atelier pour la semaine 1
 
