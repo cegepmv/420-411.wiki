@@ -7,6 +7,7 @@ Dans une console sur le poste:
 
 Creer un répertoire pour le projet du cours.
 > mkdir projet
+
 > cd projet
 
 Récupérer le code de github avec la commande git clone.
