@@ -21,6 +21,7 @@ Outils utilisés:
 
 4. Installer les librairies pour i18n
 > npm install react-i18next i18next
+
 > npm install i18next-browser-languagedetector
 
 5. Aller dans le répertoire de l'application
