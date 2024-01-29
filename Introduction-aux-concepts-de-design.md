@@ -35,8 +35,8 @@ Exemple anti-affordance - Un cadre sur un mur de Steven Seagal
 
 La perception des affordances aide les gens à découvrir les actions possibles sans qu’il soit nécessaire d’afficher des consignes d’utilisation.
 
-![](./img/btn1.jpg)
-### Boutons HTML/CSS
+![](./img/btn1.jpg)<br/>
+Boutons HTML/CSS
 <br/><br/><br/><br/><br/>
 
 ## Signifiants
