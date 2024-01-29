@@ -1,7 +1,9 @@
 # Atelier pour la semaine 1
 
 1. Créer un projet avec une fenêtre modal
-2. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
+2. Améliorer les boutons, fenêtres avec les concepts du cours. Utiliser les .css du projet pour se faire.
+3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
+4. Ajouter une langue et changer la langue par défaut.
 
 ## Instructions pour l'atelier
 

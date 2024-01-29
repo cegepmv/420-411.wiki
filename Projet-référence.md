@@ -1,4 +1,4 @@
-# Projet référence
+# Projet de référence
 
 
 ## Voici les instructions pour le projet de la semaine 1
