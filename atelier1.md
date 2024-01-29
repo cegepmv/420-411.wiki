@@ -38,6 +38,11 @@ Outils utilisés:
 
 8. Ouvrer le projet (dossier app411) dans VS Code
 
+9. Changer les .css en vous basant sur la documentation:
+https://www.w3schools.com/css/css3_buttons.asp <br/>
+https://www.w3schools.com/css/css_border.asp
+https://www.w3schools.com/css/default.asp
+
 Voir documentation: 
 
 - https://phrase.com/blog/posts/localizing-react-apps-with-i18next/
