@@ -18,7 +18,14 @@ Atteindre le répertoire de travail.
 Installer les packages du projet:
 > npm install
 
+Installer les librairies pour i18n
+> npm install react-i18next i18next
+
+> npm install i18next-browser-languagedetector
+
 Démarrer l'application.
 > npm start
 
 Valider que vous avez accès à http://localhost:3000
+
+
