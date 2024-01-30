@@ -163,6 +163,9 @@ un seul endroit pour l’installer. La lumière bleue a été logiquement contra
 Les contraintes sont de puissantes clés qui limitent les actions possibles. Une
 utilisation bien pensée des contraintes dans la conception permet de déterminer
 le bon fonctionnement, même dans une nouvelle situation.
+<br/><br/>
+
+Si une contrainte n'est pas respectée lors d'une opération de modification ou de création, un message d'erreur approprié s'affiche. Par exemple, si une contrainte est créée pour limiter la valeur d'un champ dans une plage, un message d'erreur s'affiche si une valeur est spécifiée en dehors de la plage.
 
 ## Modèles conceptuels
 

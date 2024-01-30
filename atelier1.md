@@ -4,6 +4,9 @@
 2. Améliorer les boutons, fenêtres avec les concepts du cours. Utiliser les .css du projet pour se faire.
 3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
 4. Ajouter une langue et changer la langue par défaut.
+5. Ajouter des contraintes sur le formulaire.
+6. Ajouter le texte avec le standard i18n.
+
 
 ## Instructions pour l'atelier
 
