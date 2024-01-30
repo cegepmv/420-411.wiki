@@ -13,6 +13,9 @@ Creer un répertoire pour le projet du cours.
 Récupérer le code de github avec la commande git clone.
 > git clone https://github.com/domleg45/cls420-411-MV.git
 
+Choisissez la branche demandée.
+> git checkout i18n
+
 Atteindre le répertoire de travail.
 > cd .\cls420-411-MV\app411\
 

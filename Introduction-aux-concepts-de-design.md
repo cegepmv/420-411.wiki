@@ -78,7 +78,7 @@ ambigu ;<br/>
 
 <br/><br/>
 
-## Mapping
+## Mapping (correspondances)
 
 Le mapping est un terme technique, emprunté aux mathématiques, qui indique
 la relation entre deux éléments. Supposons de nombreuses lampes au plafond
@@ -113,5 +113,58 @@ Exemple de feedbacks:
 ![](./img/ExpressiveETouche_02.jpg)
 Exemple d'un objet connecté à un logiciel.
 
+## Contraintes
+
+![](./img/lego.png)
+Figure Moto Lego. Le jouet est montré assemblé (A) et en pièces détachées (B). Il
+comporte quinze pièces si intelligemment construites que même un adulte peut les
+assembler. La conception exploite les contraintes pour spécifier les pièces qui conviennent.
+Les contraintes physiques empêchent les placements aux mauvais endroits. Les contraintes
+culturelles et sémantiques fournissent les indices nécessaires pour prendre des décisions.
+Par exemple, des contraintes culturelles dictent l’emplacement des trois lumières (rouge,
+bleu et jaune) et des contraintes sémantiques empêchent l’utilisateur de placer la tête en
+arrière sur le corps ou de mettre à l’envers les éléments marqués « Police ».
 
 
+### Contraintes naturelles et physiques
+Le monde a beaucoup de
+contraintes naturelles et physiques qui restreignent le comportement
+possible : l’ordre dans lequel les pièces s’emboîtent tout comme les directions dans lesquelles un objet peut bouger ou être manipulé. Ceci est le
+savoir extérieur. Chaque objet a des caractéristiques physiques (bosses,
+creux, vis, parties supplémentaires) qui limitent ses interactions avec d’autres
+objets, ce qu’il est possible de faire avec, à quoi il peut être attaché, etc.
+
+### Contraintes artificielles et culturelles
+Le savoir des contraintes culturelles et des conventions existe dans la tête.
+Les contraintes culturelles et les conventions sont des restrictions artificielles du comportement que l’on apprend et qui réduisent le nombre
+d’actions possibles, ne laissant dans la plupart des cas qu’une possibilité ou
+deux. Ceci est le savoir intérieur. Une fois apprises, ces contraintes
+s’appliquent à un grand nombre de circonstances.
+
+### Contraintes sémantiques
+La sémantique étudie la signification. Les contraintes sémantiques sont celles
+qui se fondent sur la signification d’une situation pour contrôler l’ensemble des
+actions possibles. Dans le cas de la moto, il n’y a qu’un seul endroit où cela fait
+sens d’installer le pilote, qui doit être assis et dirigé vers l’avant. Le pare-brise
+est là pour protéger le visage du pilote ; il doit donc se trouver devant lui. Les
+contraintes sémantiques reposent sur notre connaissance de la situation, mais
+aussi du monde.
+
+
+### Contraintes logiques
+
+La lumière bleue sur la moto Lego pose un problème particulier. De nombreuses personnes n’ont pas la connaissance qui les aiderait. Toutefois, après
+avoir monté toutes les autres pièces de la moto, il ne reste qu’une seule pièce et
+un seul endroit pour l’installer. La lumière bleue a été logiquement contrainte.
+
+
+
+<br/>
+Les contraintes sont de puissantes clés qui limitent les actions possibles. Une
+utilisation bien pensée des contraintes dans la conception permet de déterminer
+le bon fonctionnement, même dans une nouvelle situation.
+
+## Modèles conceptuels
+
+Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors
+que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
