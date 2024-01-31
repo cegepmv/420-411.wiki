@@ -141,6 +141,8 @@ d’actions possibles, ne laissant dans la plupart des cas qu’une possibilité
 deux. Ceci est le savoir intérieur. Une fois apprises, ces contraintes
 s’appliquent à un grand nombre de circonstances.
 
+![](./img/const.png)
+
 ### Contraintes sémantiques
 La sémantique étudie la signification. Les contraintes sémantiques sont celles
 qui se fondent sur la signification d’une situation pour contrôler l’ensemble des
