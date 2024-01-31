@@ -13,6 +13,10 @@ Creer un répertoire pour le projet du cours.
 Récupérer le code de github avec la commande git clone.
 > git clone https://github.com/domleg45/cls420-411-MV.git
 
+Atteindre le répertoire de travail.
+> cd .\cls420-411-MV\app411\
+
+
 Choisissez la branche demandée.
 > git checkout affordance (1er) <br/>
 
@@ -24,8 +28,6 @@ ou<br/>
 
 > git checkout contraintes (3ième)<br/>
 
-Atteindre le répertoire de travail.
-> cd .\cls420-411-MV\app411\
 
 Installer les packages du projet:
 > npm install
