@@ -173,3 +173,57 @@ Si une contrainte n'est pas respectée lors d'une opération de modification ou 
 
 Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors
 que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
+
+### Les sept principes fondamentaux de la conception
+
+1 Qu’est-ce que je souhaite réaliser ?<br/>
+2 Quelles sont les alternatives aux séquences de l’action ?<br/>
+3 Quelle est l’action que je peux réaliser ?<br/>
+4 Comment dois-je m’y prendre ?<br/>
+5 Que s’est-il passé ?<br/>
+6 Qu’est-ce que cela signifie ?<br/>
+7 Est-ce bon ? Ai-je atteint mon objectif ?<br/>
+
+![](./img/7questions.png)
+
+1 « Découvrabilité ». On peut déterminer les actions possibles et l’état actuel
+de l’appareil.<br/><br/>
+2 Feedback. Le système renvoie des informations complètes et continue sur le résultat des actions ainsi que sur son état actuel.<br/><br/>
+3 Modèle conceptuel. La conception projette toute l’information nécessaire pour la création d’un bon modèle conceptuel du système, ce qui conduit à la compréhension des commandes. Le modèle conceptuel améliore la
+« découvrabilité » et l’évaluation des résultats. <br/><br/>
+4 Affordances. Les affordances correctes sont présentes pour rendre possible la réalisation de l’action souhaitée.<br/><br/>
+5 Signifiants. Une utilisation correcte des signifiants améliore la « découvrabilité » et assure que l’information en retour est correctement
+transmise. <br/><br/>
+6 Mapping. La relation entre les commandes et les actions qu’elles déclenchent suit les principes d’un bon mapping, amélioré, si possible, par
+une spatialisation. <br/><br/>
+7 Contraintes. On fournit des contraintes physiques, logiques, sémantiques et culturelles pour guider les actions et faciliter l’interprétation.<br/><br/>
+
+### Exemple de guide de conception
+
+Voici les éléments à considérer pour avec du succès avec votre conception.<br/><br/>
+Glossaire<br/>
+Il faut énumérer chaque terme utilisé par ordre alphabétique.
+<br/><br/>
+Principe de base<br/>
+Il faut renseigner l'utilisateur des principes de base de votre application. On peut parler ici des acteurs impliqués. Comme par exemple, lorsqu'on parle de Google Chromecast. Il y a un client (mobile, web) et un serveur (ChromeCast avec HDMI).
+<br/><br/>
+Actions possibles<br/>
+Établissez une liste d'action possible avec une séquence. Prenez la peine de mettre chaque étape en valeur. Comme par exemple, envoyer du contenu multimédia sur le réseau vers un objet connecté (Chromecast). Arrêter le contenu avec votre application client. Passer au prochain contenu multimédia.
+<br/><br/>
+États possibles<br/>
+Renseignez tous les états possibles selon les actions.
+<br/><br/>
+Liste des contrôles<br/>
+Passez au travers de l'interface pour controller votre application. Faites une liste de contrôle possible. Par exemple, le volume de votre média à l'écran. Dans ce cas précis, on peut utiliser les boutons du volume sur le téléphone si c'est une application mobile.
+<br/><br/>
+Limitations des contrôles<br/>
+Est-ce que tous les clients ont le même interface. Est-ce que tous les clients ont un écran tactile par exemple?
+
+
+
+
+### Référence
+Google fournit une liste d'élément à respecteur pour le design de leur application Chromecast. <br/>
+https://developers.google.com/cast/docs/design_checklist?hl=fr
+
+<br/><br/>
