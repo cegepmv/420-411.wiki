@@ -1,5 +1,11 @@
 # Conception d'une manette virtuelle pour Google Chromecast
 
+## Objectifs
+- Concevoir une maquette de la manette dans Figma (ou équivalent). Semaine 3.
+- Convertir la maquette en HTML5/CSS3 pure avec javascript mais sans React. Semaine 3 et 4.
+- Suivre le modèle de l'expéditeur vers Chromecast. Semaine 4 et 5.
+- Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. Semaine 5 et 6.
+
 Chromecast permet aux applications Web Android, iOS et Chrome de "diffuser" des contenus, tels que des vidéos, de l'audio et du partage d'écran (duplication), sur des appareils compatibles Cast tels que:
 
 - Chromecast
