@@ -6,6 +6,8 @@
 - Suivre le modèle de l'expéditeur vers Chromecast. Semaine 4 et 5.
 - Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. Semaine 5 et 6.
 
+# Introduction à Chromecast
+
 Chromecast permet aux applications Web Android, iOS et Chrome de "diffuser" des contenus, tels que des vidéos, de l'audio et du partage d'écran (duplication), sur des appareils compatibles Cast tels que:
 
 - Chromecast
