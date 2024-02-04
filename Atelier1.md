@@ -16,9 +16,9 @@ Voir les mots clés HTML Constraint Validation.
 - npm
 
 ### CSS
-https://www.w3schools.com/css/css3_buttons.asp <br/>
-https://www.w3schools.com/css/css_border.asp <br/>
-https://www.w3schools.com/css/default.asp <br/>
+- https://www.w3schools.com/css/css3_buttons.asp <br/>
+- https://www.w3schools.com/css/css_border.asp <br/>
+- https://www.w3schools.com/css/default.asp <br/>
 
 
 ### HTML Validation
