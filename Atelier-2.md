@@ -1,7 +1,7 @@
 # Conception d'une manette virtuelle pour Google Chromecast
 
 ## Objectifs
-- Concevoir une maquette de la manette dans Figma (ou équivalent). Semaine 3.
+- Concevoir une maquette de la télécommande dans Figma (ou équivalent). Semaine 3.
 - Convertir la maquette en HTML5/CSS3 pure avec javascript mais sans React. Semaine 3 et 4.
 - Suivre le modèle de l'expéditeur vers Chromecast. Semaine 4 et 5.
 - Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. Semaine 5 et 6.
@@ -37,3 +37,9 @@ Interface expéditeur:
 
 ### Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
+
+### Configuration du projet
+
+Code source : GitHub
+Hébergé sur un serveur privé temporairement.
+Chromecast en commande (5-10).
