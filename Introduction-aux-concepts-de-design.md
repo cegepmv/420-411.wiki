@@ -174,7 +174,7 @@ Si une contrainte n'est pas respectée lors d'une opération de modification ou 
 Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors
 que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
 
-### Les sept principes fondamentaux de la conception
+## Les sept principes fondamentaux de la conception
 
 1 Qu’est-ce que je souhaite réaliser ?<br/>
 2 Quelles sont les alternatives aux séquences de l’action ?<br/>
