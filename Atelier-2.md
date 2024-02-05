@@ -42,6 +42,9 @@ https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController?hl=fr
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayer?hl=fr
 
+### Exemple de codes
+https://developers.google.com/cast/docs/sample_apps?hl=fr
+
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
 Chromecast en commande (5-10).
