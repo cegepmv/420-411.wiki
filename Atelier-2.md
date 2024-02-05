@@ -40,6 +40,7 @@ https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 
 ### Configuration du projet avec Remote Player Controller
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController?hl=fr
+https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayer?hl=fr
 
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
