@@ -1,4 +1,4 @@
-# Conception d'une manette virtuelle pour Google Chromecast
+# Conception d'une manette virtuelle pour Google Chromecast (Remote Player Controller)
 
 ## Objectifs
 - Concevoir une maquette de la télécommande dans Figma (ou équivalent). Semaine 3.
@@ -38,7 +38,8 @@ Interface expéditeur:
 ### Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 
-### Configuration du projet
+### Configuration du projet avec Remote Player Controller
+https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController?hl=fr
 
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
