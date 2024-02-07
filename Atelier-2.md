@@ -56,10 +56,10 @@ Vous devez idéalement être 2 par équipe. Il est possible d'être seul. Il est
 Il y aura un repository privé par équipe pour la gestion des sources. Faites vous commits individuellement. Faites-le avec régularité pour que l'évaluation soit plus équitable entre coéquipier.
 
 ## Évaluation
-- 10% Maquette(s), travail de préparation (documents, plans, etc.). Les fichiers doivent être dans github.
-- 15% Sur la qualité du code: Nom des fichiers, nom des variables, organisation des événements.
-- 25% Sur les rapports d'essais et des cycles d'évaluations de votre interface. Les fichiers doivent être dans github.
-- 25% Sur votre apport individuel dans l'équipe. Selon mes observations (communication, commits dans github).
-- 25% Sur le rendu final: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
+- 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
+- 15% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
+- 25% Sur les **rapports d'essais et des cycles d'évaluations** de votre interface. Les fichiers doivent être dans github.
+- 25% Sur votre **apport individuel** dans l'équipe. Selon mes observations (communication, commits dans github).
+- 25% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
-## Date limite: 8 mars 2024
+## Date limite: 8 mars 2024 (à confirmer)
