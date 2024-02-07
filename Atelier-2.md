@@ -36,11 +36,11 @@ Interface expéditeur:
 - Sur Internet, la vitesse est primordiale. Les utilisateurs doivent pouvoir localiser rapidement la commande de diffusion et voir le contenu se lancer immédiatement sur le grand écran. Lors du chargement du contenu, affichez des indicateurs de chargement animés et utilisez des transitions pour accélérer le chargement.
 
 ## Étapes pour créer un expéditeur pas à pas
-### 1. Initialiser le Cast SDK 
-### 2. Créer une Session
-### 3. Assigner le Média à la Session
-### 4. Ajouter un gestionnaire d'événement pour vos événements
-### 5. Gérer les événements: Play, Pause, Next, etc.
+- 1. Initialiser le Cast SDK 
+- 2. Créer une Session
+- 3. Assigner le Média à la Session
+- 4. Ajouter un gestionnaire d'événement pour vos événements
+- 5. Gérer les événements: Play, Pause, Next, etc.
 
 ## Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
