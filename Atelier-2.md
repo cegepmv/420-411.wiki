@@ -42,12 +42,15 @@ Interface expéditeur:
 ### 4. Ajouter un gestionnaire d'événement pour vos événements
 ### 5. Gérer les événements: Play, Pause, Next, etc.
 
-### Référence du guide complet 
+## Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 
-### Configuration du projet avec Remote Player Controller
+## Configuration du projet avec Remote Player Controller
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController?hl=fr
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayer?hl=fr
+
+## Objet média pour obtenir les états
+https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.media.Media?hl=fr
 
 ### Exemple de codes
 https://developers.google.com/cast/docs/sample_apps?hl=fr
