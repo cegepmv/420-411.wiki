@@ -35,6 +35,13 @@ Interface expéditeur:
 - L'expéditeur accepte les actions de l'utilisateur, et Web Receiver affiche les informations d'état. Par exemple, si le contenu est mis en pause, le téléviseur doit l'indiquer, tandis que l'appareil mobile indique qu'il est prêt à commencer la lecture (en montrant à l'utilisateur un bouton de lecture, par exemple).
 - Sur Internet, la vitesse est primordiale. Les utilisateurs doivent pouvoir localiser rapidement la commande de diffusion et voir le contenu se lancer immédiatement sur le grand écran. Lors du chargement du contenu, affichez des indicateurs de chargement animés et utilisez des transitions pour accélérer le chargement.
 
+## Étapes pour créer un expéditeur pas à pas
+### 1. Initialiser le Cast SDK 
+### 2. Créer une Session
+### 3. Assigner le Média à la Session
+### 4. Ajouter un gestionnaire d'événement pour vos événements
+### 5. Gérer les événements: Play, Pause, Next, etc.
+
 ### Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 
