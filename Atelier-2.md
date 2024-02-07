@@ -65,7 +65,7 @@ Vous devez idéalement être 2 par équipe. Il est possible d'être seul. Il est
 ### Github
 Il y aura un repository privé par équipe pour la gestion des sources. Faites vous commits individuellement. Faites-le avec régularité pour que l'évaluation soit plus équitable entre coéquipier.
 
-## Évaluation
+## Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
 - 15% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
 - 25% Sur les **rapports d'essais et des cycles d'évaluations** de votre interface. Les fichiers doivent être dans github.
