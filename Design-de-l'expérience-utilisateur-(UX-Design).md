@@ -6,7 +6,7 @@ A l’inverse, l’UX design n’est pas uniquement focalisé sur le design : la
 
 # 7 principes UX
 
-## 1 - Centrée utilisateur
+## 1 - Centré utilisateur
 
 ## 2 - Consistance
 
