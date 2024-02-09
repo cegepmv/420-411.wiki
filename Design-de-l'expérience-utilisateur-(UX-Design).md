@@ -4,6 +4,22 @@ En Français, il s’agit du design de l’expérience utilisateur. Il est souve
 # Qu’est-ce qui caractérise l’UX design ?
 A l’inverse, l’UX design n’est pas uniquement focalisé sur le design : la priorité est l’expérience utilisateur. Il s’agit d’anticiper les attentes des visiteurs, de rendre l’interface la plus ergonomique, intuitive, facile d’utilisation possible, en se basant sur les ressentis des utilisateurs. Même si cela touche tout de même au design de l’interface, l’UX design mêle ainsi des objectifs stratégiques, des paramètres technologiques et des problématiques de design de l’interface afin d’aider l’utilisateur à atteindre son but et tout cela à l’aide d’ateliers ux.
 
+# 7 principes UX
+
+## 1 - Centrée utilisateur
+
+## 2 - Consistance
+
+## 3 - Hiérarchie visuelle
+
+## 4 - Contexte selon les circonstances
+
+## 5 - Contrôles utilisateurs
+
+## 6 - Accessibilité
+
+## 7 - Adaptabilité
+
 # Le responsive Webdesign (RWD)
 Le Responsive design a été traduit en français par Design réactif/adapté/réceptif. Ce design permet de modifier la mise en page d’un site afin que le contenu s’adapte à l’écran quel que soit le terminal utilisé (smartphone, tablette, ordinateur de bureau, TV…). Il s’agit d’[adapter le site à toutes les résolutions](https://www.usabilis.com/responsive-webdesign-adapter-resolutions/). Autrement dit, les blocs de contenus (textes et images) se redimensionnent et se réorganisent en fonction de l’espace disponible sur l’écran.
 
@@ -39,5 +55,5 @@ https://lab.maltewassermann.com/viewport-resizer/
 
 ### Référence
 https://www.usabilis.com/responsive-web-design-site-web-adaptatif/
-
+https://www.uxdesigninstitute.com/blog/ux-design-principles/
 
