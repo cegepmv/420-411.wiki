@@ -36,47 +36,48 @@ Voir les mots clés HTML Constraint Validation.
 - https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet 
 - https://gist.github.com/brandon1024/14b5f9fcfd982658d01811ee3045ff1e
 
-# Voici les instructions pour le projet de la semaine 1
+# Projet de référence
+
+
+## Voici les instructions pour le projet de la semaine 1
+
 Dans une console sur le poste:
 
 Creer un répertoire pour le projet du cours.
+> mkdir projet
 
-mkdir projet
-
-cd projet
+> cd projet
 
 Récupérer le code de github avec la commande git clone.
-
-git clone https://github.com/domleg45/cls420-411-MV.git
+> git clone https://github.com/domleg45/cls420-411-MV.git
 
 Atteindre le répertoire de travail.
+> cd .\cls420-411-MV\app411\
 
-cd .\cls420-411-MV\app411\
 
 Choisissez la branche demandée.
+> git checkout affordance (1er) <br/>
 
-git checkout affordance (1er)
+ou<br/>
 
-ou
+> git checkout i18n (2ième)<br/>
 
-git checkout i18n (2ième)
+ou<br/>
 
-ou
+> git checkout contraintes (3ième)<br/>
 
-git checkout contraintes (3ième)
 
 Installer les packages du projet:
-
-npm install
+> npm install
 
 Installer les librairies pour i18n
+> npm install react-i18next i18next
 
-npm install react-i18next i18next
-
-npm install i18next-browser-languagedetector
+> npm install i18next-browser-languagedetector
 
 Démarrer l'application.
+> npm start
 
-npm start
+Valider que vous avez accès à http://localhost:3000
 
-Valider que vous avez accès à http://localhost:3000/
+
