@@ -24,18 +24,6 @@ Voir les mots clés HTML Constraint Validation.
 ### HTML Validation
 - https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation
 
-### Référence<br/>
-
-- https://phrase.com/blog/posts/localizing-react-apps-with-i18next/
-- https://www.npmjs.com/package/i18next-browser-languagedetector
-- https://www.npmjs.com/package/react-i18next
-
-
-### Git
-
-- https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet 
-- https://gist.github.com/brandon1024/14b5f9fcfd982658d01811ee3045ff1e
-
 # Projet de référence
 
 
@@ -81,3 +69,14 @@ Démarrer l'application.
 Valider que vous avez accès à http://localhost:3000
 
 
+### Référence<br/>
+
+- https://phrase.com/blog/posts/localizing-react-apps-with-i18next/
+- https://www.npmjs.com/package/i18next-browser-languagedetector
+- https://www.npmjs.com/package/react-i18next
+
+
+### Git
+
+- https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet 
+- https://gist.github.com/brandon1024/14b5f9fcfd982658d01811ee3045ff1e
