@@ -14,12 +14,12 @@ Il faut renseigner l'utilisateur des principes de base de votre application. On 
 Renseignez tous les états possibles selon les actions.
 <br/><br/>
 ## Liste des contrôles<br/>
-Passez au travers de l'interface pour controller votre application. Faites une liste de contrôle possible. Par exemple, le volume de votre média à l'écran. Dans ce cas précis, on peut utiliser les boutons du volume sur le téléphone si c'est une application mobile.
+Passez au travers de l'interface pour contrôler votre application. Faites une liste de contrôle possible. Par exemple, le volume de votre média à l'écran. Dans ce cas précis, on peut utiliser les boutons du volume sur le téléphone si c'est une application mobile.
 <br/><br/>
 ## Limitations des contrôles<br/>
 Est-ce que tous les clients ont le même interface. Est-ce que tous les clients ont un écran tactile par exemple?
 
 
 ### Référence
-Google fournit une liste d'élément à respecteur pour le design de leur application Chromecast. <br/>
+Google fournit une liste d'élément à respecter pour le design de leur application Chromecast. <br/>
 https://developers.google.com/cast/docs/design_checklist?hl=fr
