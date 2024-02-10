@@ -22,8 +22,14 @@ Par exemple, le site d’un architecte peut contenir un portfolio de projets cou
 Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
 ## 5 - Contrôles utilisateurs
+Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
+
+Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
 
 ## 6 - Accessibilité
+La disposition croissante de ressources d’information sur le Web est passée d’une simple interface texte à des conceptions dynamiques et interactives. Bien que cette mesure ait permis aux utilisateurs de vivre une expérience plus créative et plus souple, il y a des risques que certains soient exclus parce qu’ils ne peuvent pas utiliser des méthodes d’accès standard.
+
+Article: https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
 
 ## 7 - Adaptabilité
 
@@ -64,4 +70,5 @@ https://lab.maltewassermann.com/viewport-resizer/
 https://www.usabilis.com/responsive-web-design-site-web-adaptatif/
 https://www.uxdesigninstitute.com/blog/ux-design-principles/
 https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
-
+https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
+https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
