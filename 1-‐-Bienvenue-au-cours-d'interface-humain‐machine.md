@@ -3,7 +3,7 @@
 **Semaine 3 et 4**: https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur-(UX-Design)
 
 ### Atelier 1: Non pondéré.
-### Atelier 2: 15%
+### Atelier 2: Évalué sur 15%
 
 # Évaluation
 Évaluation 1: 23 février 2024
