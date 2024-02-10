@@ -1,4 +1,4 @@
-#Cours
+# Cours
 **Semaine 1 et 2**: https://github.com/domleg45/cls420-411-MV/wiki/2-%E2%80%90-Introduction-aux-concepts-de-design
 **Semaine 3 et 4**: https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur-(UX-Design)
 
