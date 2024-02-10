@@ -2,11 +2,11 @@
 **Semaine 1 et 2**: https://github.com/domleg45/cls420-411-MV/wiki/2-%E2%80%90-Introduction-aux-concepts-de-design
 **Semaine 3 et 4**: https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur-(UX-Design)
 
-### Atelier 1: Non pondéré.
-### Atelier 2: Évalué sur 15%
+### Atelier 1 (Affordance, Signifiant, i18n, contraintes HTML): Non pondéré.
+### Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 
 # Évaluation
-Évaluation 1: 23 février 2024
+Évaluation 1: **23 février 2024**
 
 Premier TP à faire durant les prochaines semaines!
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
