@@ -7,12 +7,19 @@ A l’inverse, l’UX design n’est pas uniquement focalisé sur le design : la
 # 7 principes UX
 
 ## 1 - Centré utilisateur
+Le design doit être centré sur l'utilisateur et il a préséance sur tous les autres principes plus bas. On doit concevoir un produit selon les besoins de l'utilisateur.
 
 ## 2 - Consistance
+L'usager doit reconnaître l'interface et avoir un sentiment de constance et de stabilité. L'expérience doit être familière et le consommateur doit s'y retrouver avec le moins d'effort possible.
 
 ## 3 - Hiérarchie visuelle
+La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
 ## 4 - Contexte selon les circonstances
+Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
+
+Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
+Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
 ## 5 - Contrôles utilisateurs
 
@@ -56,4 +63,5 @@ https://lab.maltewassermann.com/viewport-resizer/
 ### Référence
 https://www.usabilis.com/responsive-web-design-site-web-adaptatif/
 https://www.uxdesigninstitute.com/blog/ux-design-principles/
+https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
