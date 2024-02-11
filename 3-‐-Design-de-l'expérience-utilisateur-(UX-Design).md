@@ -70,8 +70,13 @@ https://lab.maltewassermann.com/viewport-resizer/
 
 ### Référence
 https://www.usabilis.com/responsive-web-design-site-web-adaptatif/
+
 https://www.uxdesigninstitute.com/blog/ux-design-principles/
+
 https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
+
 https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
+
 https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
+
 https://www.radiant.digital/a-deeper-look-at-design-consistency-and-its-influence-on-user-experience/#:~:text=The%20user's%20knowledge%20for%20one,and%20enhances%20the%20user%20experience.&text=For%20example%2C%20the%20user%20interface%20of%20Adobe%20products%20is%20externally%20consistent.
