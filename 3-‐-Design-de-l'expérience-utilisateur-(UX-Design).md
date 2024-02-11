@@ -12,6 +12,10 @@ Le design doit être centré sur l'utilisateur et il a préséance sur tous les 
 ## 2 - Consistance
 L'usager doit reconnaître l'interface et avoir un sentiment de constance et de stabilité. L'expérience doit être familière et le consommateur doit s'y retrouver avec le moins d'effort possible.
 
+Vous pouvez utiliser un cadriciel (Framework) CSS pour vous aider à atteindre cet objectif. Voici une liste des meilleurs cadriciels CSS:
+
+https://www.creativebloq.com/features/best-css-frameworks
+
 ![](https://radiant.digital/insights/wp-content/uploads/2020/07/image-3.jpeg)
 
 ## 3 - Hiérarchie visuelle
