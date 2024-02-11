@@ -12,6 +12,8 @@ Le design doit être centré sur l'utilisateur et il a préséance sur tous les 
 ## 2 - Consistance
 L'usager doit reconnaître l'interface et avoir un sentiment de constance et de stabilité. L'expérience doit être familière et le consommateur doit s'y retrouver avec le moins d'effort possible.
 
+
+
 ## 3 - Hiérarchie visuelle
 La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
