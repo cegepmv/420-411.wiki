@@ -18,26 +18,9 @@ https://www.creativebloq.com/features/best-css-frameworks
 
 ![](https://radiant.digital/insights/wp-content/uploads/2020/07/image-3.jpeg)
 
-## 3 - Hiérarchie visuelle
-La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
-## 4 - Contexte selon les circonstances
-Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
 
-Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
-Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
-
-## 5 - Contrôles utilisateurs
-Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
-
-Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
-
-## 6 - Accessibilité
-La disposition croissante de ressources d’information sur le Web est passée d’une simple interface texte à des conceptions dynamiques et interactives. Bien que cette mesure ait permis aux utilisateurs de vivre une expérience plus créative et plus souple, il y a des risques que certains soient exclus parce qu’ils ne peuvent pas utiliser des méthodes d’accès standard.
-
-Article: https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
-
-## 7 - Adaptabilité
+## 3 - Adaptabilité
 
 # Le responsive Webdesign (RWD)
 Le Responsive design a été traduit en français par Design réactif/adapté/réceptif. Ce design permet de modifier la mise en page d’un site afin que le contenu s’adapte à l’écran quel que soit le terminal utilisé (smartphone, tablette, ordinateur de bureau, TV…). Il s’agit d’[adapter le site à toutes les résolutions](https://www.usabilis.com/responsive-webdesign-adapter-resolutions/). Autrement dit, les blocs de contenus (textes et images) se redimensionnent et se réorganisent en fonction de l’espace disponible sur l’écran.
@@ -70,6 +53,25 @@ Durant la [conception d’interface](https://www.usabilis.com/services/conceptio
 ## Viewport resizer
 https://lab.maltewassermann.com/viewport-resizer/
 
+
+## 4 - Hiérarchie visuelle
+La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
+
+## 5 - Contexte selon les circonstances
+Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
+
+Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
+Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
+
+## 6 - Contrôles utilisateurs
+Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
+
+Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
+
+## 7 - Accessibilité
+La disposition croissante de ressources d’information sur le Web est passée d’une simple interface texte à des conceptions dynamiques et interactives. Bien que cette mesure ait permis aux utilisateurs de vivre une expérience plus créative et plus souple, il y a des risques que certains soient exclus parce qu’ils ne peuvent pas utiliser des méthodes d’accès standard.
+
+Article: https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
 
 
 ### Référence
