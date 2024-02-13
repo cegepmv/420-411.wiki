@@ -66,6 +66,10 @@ La combinaison de couleurs est un must de la hiérarchie visuelle. En plus de vo
 
 ![](https://www.kameleoon.com/sites/default/files/uploads/005_hierarchie_visuelle_couleur.png)
 
+Vous pouvez aussi orienter le regard de vos visiteurs en créant un point focal avec des jeux de contraste. En voici un exemple :
+
+![](https://www.kameleoon.com/sites/default/files/uploads/010_hierarchie_visuelle_couleur_contraste.png)
+
 Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
 ## 5 - Contexte selon les circonstances
