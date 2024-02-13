@@ -58,7 +58,15 @@ https://lab.maltewassermann.com/viewport-resizer/
 La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
 ### Varier les éléments de taille selon leur importance
+![](https://www.kameleoon.com/sites/default/files/uploads/003_hierarchie_visuelle_taille.png)
 
+Votre regard se concentre automatiquement sur l’élément le plus imposant. Si bien qu’il faut un effort supplémentaire pour se concentrer sur l’un des éléments de plus petite taille.
+
+La combinaison de couleurs est un must de la hiérarchie visuelle. En plus de vous aider à mettre en évidence - ou en retrait - les éléments de vos pages, la couleur peut donner de la personnalité au design de votre site. Voici quelques exemples qui sauront capter votre attention :
+
+![](https://www.kameleoon.com/sites/default/files/uploads/005_hierarchie_visuelle_couleur.png)
+
+Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
 ## 5 - Contexte selon les circonstances
 Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
@@ -87,5 +95,7 @@ https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-desi
 https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
 
 https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
+
+https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
 https://www.radiant.digital/a-deeper-look-at-design-consistency-and-its-influence-on-user-experience/#:~:text=The%20user's%20knowledge%20for%20one,and%20enhances%20the%20user%20experience.&text=For%20example%2C%20the%20user%20interface%20of%20Adobe%20products%20is%20externally%20consistent.
