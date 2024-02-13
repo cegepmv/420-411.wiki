@@ -57,6 +57,9 @@ https://lab.maltewassermann.com/viewport-resizer/
 ## 4 - Hiérarchie visuelle
 La hiérarchie visuelle d'une page permet à l'utilisateur de savoir où concentrer son attention, son regard. Cette hiérarchie ordonne l'information, et permet de guider l'utilisateur lors de son parcours ! Pour hiérarchiser les informations, plusieurs techniques peuvent être utilisées.
 
+### Varier les éléments de taille selon leur importance
+
+
 ## 5 - Contexte selon les circonstances
 Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
 
