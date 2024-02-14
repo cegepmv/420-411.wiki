@@ -1,10 +1,10 @@
 # Conception d'une manette virtuelle pour Google Chromecast (Remote Player Controller)
 
 ## Objectifs
-- Concevoir une maquette de la télécommande dans Figma (ou équivalent). Semaine 3.
-- Convertir la maquette en HTML5/CSS3 pure avec javascript (avec ou sans React). Semaine 3 et 4.
-- Adapter votre interface avec les librairies RemotePlayerController et RemotePlayer de Google. Semaine 3, 4, 5.
-- Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. Semaine 4, 5 et 6.
+- Concevoir une maquette de la télécommande dans Figma (ou équivalent). 
+- Convertir la maquette en HTML5/CSS3 avec javascript (avec ou sans React). 
+- Adapter votre interface avec les librairies RemotePlayerController et RemotePlayer de Google. 
+- Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
 
 # Introduction à Chromecast
 
