@@ -76,6 +76,8 @@ Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser
 Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
 
 Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
+
+
 Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
 ## 6 - Contrôles utilisateurs
