@@ -81,8 +81,15 @@ Par exemple, le site d’un architecte peut contenir un portfolio de projets cou
 
 La collecte d'information sur l'utilisateur permet de suggérer des actions personnalisées à celui-ci. Par exemple, Netflix propose des médias que vous étiez en train de regarder. Cela permet de faciliter le choix selon les goûts et les habitudes de l'utilisateur. Il faut donc encourager l'utilisateur à participer et à donner des récompenses en fonction de celle-ci. 
 
+### Cookies: Les données utilisateurs qui servent au contexte des actions personnalisées
 
-Voir l'article suivant: https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
+Si vous souhaitez prendre des décisions basées sur des données, vous souhaitez que vos utilisateurs acceptent vos cookies. Les utilisateurs, en revanche, ignorent souvent les demandes de [consentement aux cookies](https://secureprivacy.ai/blog/what-are-cookies). Par conséquent, les propriétaires de sites Web veulent savoir où positionner [la bannière de cookies et la concevoir ](https://secureprivacy.ai/blog/beautiful-cookie-banner-designs)pour obtenir autant de consentements de cookies que possible.
+
+Voici une étude sur le sujet des cookies:
+https://secureprivacy.ai/fr/blog/meilleures-pratiques-ui-ux-bannieres-de-cookies
+
+Voir l'article suivant sur le contexte dans le design web: 
+https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
 ## 6 - Contrôles utilisateurs
 Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
