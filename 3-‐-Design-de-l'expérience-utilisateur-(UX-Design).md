@@ -77,9 +77,11 @@ Le contexte visuel se réfère à la présentation du contenu qui améliore la t
 
 Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
 
-![](https://clearbridgemobile.com/wp-content/uploads/2016/03/netflix-windows-10-e1498657990864.png)
+### Contexte selon les actions de l'utilisateur
 
 La collecte d'information sur l'utilisateur permet de suggérer des actions personnalisées à celui-ci. Par exemple, Netflix propose des médias que vous étiez en train de regarder. Cela permet de faciliter le choix selon les goûts et les habitudes de l'utilisateur. Il faut donc encourager l'utilisateur à participer et à donner des récompenses en fonction de celle-ci. 
+
+![](https://clearbridgemobile.com/wp-content/uploads/2016/03/netflix-windows-10-e1498657990864.png)
 
 ### Cookies: Les données utilisateurs qui servent au contexte des actions personnalisées
 
