@@ -48,7 +48,7 @@ https://getbootstrap.com/
 
 ## Émulateur responsive
 
-Durant la [conception d’interface](https://www.usabilis.com/services/conception-interface.htm) responsive (permettant au site de s’adapter aux différents écrans : tablette, mobile et ordinateur), il est nécessaire de tester le résultat sur les différents terminaux afin d’éviter de mauvaises surprises. Vous pouvez le faire avec un bon émulateur responsive !
+Durant la [conception d’interface](https://www.usabilis.com/services/conception-interface.htm) responsive (permettant au site de s’adapter aux différents écrans : tablette, mobile et ordinateur), il est nécessaire de tester le résultat sur les différents terminaux afin d’éviter de mauvaises surprises. Vous pouvez le faire avec un bon émulateur responsive ! Google Chrome offre cette possibilité avec les outils Devtools.
 
 ## Viewport resizer
 https://lab.maltewassermann.com/viewport-resizer/
