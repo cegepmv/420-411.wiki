@@ -7,7 +7,7 @@
 ### Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 
 # Évaluation
-Évaluation 1: **26 février 2024**
+Évaluation 1: **28 février 2024**
 
 Premier TP à faire durant les prochaines semaines!
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
