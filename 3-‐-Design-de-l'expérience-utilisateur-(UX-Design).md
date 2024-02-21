@@ -149,6 +149,18 @@ Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de
 ## 7 - Accessibilité
 La disposition croissante de ressources d’information sur le Web est passée d’une simple interface texte à des conceptions dynamiques et interactives. Bien que cette mesure ait permis aux utilisateurs de vivre une expérience plus créative et plus souple, il y a des risques que certains soient exclus parce qu’ils ne peuvent pas utiliser des méthodes d’accès standard.
 
+Raison d'augmenter l'accessibilité:
+1. Légal: Varie selon le pays.
+2. Augmentation de la fidélité de la clientèle.
+3. Améliorer l'image: Inclusion, diversité.
+
+Technologie d'assistance:
+1. Sous-titre (CC en anglais).
+2. Améliorer la navigation au clavier pour les gens incapable d'utiliser la souris.
+3. Multi-langue (i18n).
+4. Outils pour analyser la navigation (Google Analytics, Adobe Analytics, Open Web Analytics, Hotjar, etc.).
+
+
 Article: https://lagrandeourse.design/blog/accessibilite-en-ux-focus/
 
 
