@@ -111,6 +111,39 @@ https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-desi
 ## 6 - Contrôles utilisateurs
 Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
 
+### 6.1 - Contrôle explicite
+
+Le critère Contrôle Explicite concerne à la fois la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions.
+
+Le traitement a lieu seulement si l’utilisateur le demande. Il s’agit d’expliciter la relation entre le fonctionnement de l’application et les actions des utilisateurs.
+
+La relation entre les actions de l’utilisateur et les réponses du système doit être explicite, c’est-à-dire que le système doit exécuter :
+
+- Seulement les actions demandées par l’utilisateur,
+- Au moment où il les demande.
+
+### 6.1.1 Actions explicites
+
+Le critère Actions Explicites concerne la relation pouvant exister entre le fonctionnement de l’application et les actions des utilisateurs. Cette relation doit être explicite, c’est-à-dire que le système doit exécuter seulement les opérations demandées par l’utilisateur et pas d’autres et ce, au moment où il les demande.
+
+L’utilisateur a le contrôle sur le traitement.
+
+![](https://www.usabilis.com/wp-content/uploads/2017/12/01-controle-explicite-actions-explicites.jpg)
+
+
+
+### 6.1.2 Contrôle utilisateur
+
+Réversibilité possibilité de revenir sur ses pas, d’annuler ses actions.
+
+L’utilisateur doit pouvoir contrôler le déroulement des traitements informatiques en cours. Il doit pouvoir autoriser l’utilisateur à interrompre tout traitement en cours s’il le souhaite par exemple.
+
+L’utilisateur doit toujours « avoir la main »
+
+![](https://www.usabilis.com/wp-content/uploads/2017/12/05-controle-explicite-interrompre.png)
+
+![](https://www.usabilis.com/wp-content/uploads/2017/12/06-controle-explicite-actions.png)
+
 Article: https://www.usabilis.com/controle-explicite-38-criteres-ergonomiques-de-bastien-scapin/
 
 ## 7 - Accessibilité
