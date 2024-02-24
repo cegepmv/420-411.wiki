@@ -93,7 +93,7 @@ Cookie:
 - Comporte une expiration.
 - Fichier sur le poste.
 - Envoyé via le header au serveur (augmente le trafic réseau)
-- Non vulnérable aux attaques cross-site scripting (XSS). Le cookie n'est pas accédé via javascript.
+- Non vulnérable aux attaques cross-site scripting (XSS). Le cookie est accédé via javascript s'il est dans le même domaine.
 
 Local storage:
 - Utilisé uniquement côté client.
