@@ -88,7 +88,7 @@ La collecte d'information sur l'utilisateur permet de suggérer des actions pers
 Si vous souhaitez prendre des décisions basées sur des données, vos utilisateurs doivent accepter vos cookies. Les utilisateurs, en revanche, ignorent souvent les demandes de [consentement aux cookies](https://secureprivacy.ai/blog/what-are-cookies). Par conséquent, les propriétaires de sites Web veulent savoir où positionner [la bannière de cookies et la concevoir ](https://secureprivacy.ai/blog/beautiful-cookie-banner-designs)pour obtenir autant de consentements de cookies que possible. Les cookies sont lisibles côté serveur (maximum 4096 octets). Si vous n'avez pas besoin de lire le contenu du cookie côté serveur, vous pouvez utiliser le local storage (jusqu'à 10 mega octets). Par exemple, si la logique de votre application se trouve dans un javascript. Il est préférable de ne pas transférer cette information via un cookie.
 
 Cookie:
-- Utilisé côté serveur.
+- Utilisé côté serveur. Utilisé côté client dans le même domaine seulement.
 - Maximum 4096 octets.
 - Comporte une expiration.
 - Fichier sur le poste.
