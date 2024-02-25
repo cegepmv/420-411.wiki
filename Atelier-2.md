@@ -45,10 +45,6 @@ Interface expéditeur:
 ## Référence du guide complet 
 https://developers.google.com/cast/docs/ux_guidelines?hl=fr
 
-## Configuration du projet avec Remote Player Controller
-https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController?hl=fr
-https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayer?hl=fr
-
 ## Objet média pour obtenir les états
 https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.media.Media?hl=fr
 
@@ -58,6 +54,10 @@ https://developers.google.com/cast/docs/sample_apps?hl=fr
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
 Chromecast en commande (5-10).
+
+### Gabarits de tests
+![](./img/PlanifTest2.png)
+
 
 ## Les équipes
 Vous devez idéalement être 2 par équipe. Il est possible d'être seul. Il est aussi possible d'être 3. Par contre, pour ceux qui sont 3, vous devrez livrer un peu plus de contenu.
