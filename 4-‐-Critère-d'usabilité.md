@@ -1,6 +1,3 @@
-
-
-
 # Préparer le scénario pour évaluer et tester l'interface
 Qu'est-ce qu'un scénario de test utilisateur ?
 Quels sont les parcours utilisateurs que vous devez tester ? Comment scénariser le déroulement d'une séance de tests avec les utilisateurs ?
@@ -28,5 +25,11 @@ Le travail de rédaction des scénarios de tests est aussi important que le temp
 * Des cas peuvent concerner des écrans particuliers.
 * Un test s'appuie généralement sur plusieurs parcours à évaluer.
 * Le test se termine par une autre série de questions et un débrief.
+
+# Cycle de design UX - Étape tests avec utilisateurs
+
+![](./img/cycledesignUX_test.png)
+
+
 
 Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
