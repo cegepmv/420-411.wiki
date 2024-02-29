@@ -1,5 +1,16 @@
+# Mettre à l'épreuve une solution
+
+<< Échoue vite... Pour réussir plus tôt.>>
+
+# Établir des objectifs
+
+L'expérience utilisateur va être influencée en fonction des objectifs de l'interface. Est-ce que l'objectif de l'interface est de vendre un produit? Est-ce que l'on veut fidéliser nos utilisateurs? Est-ce que l'expérience visée est l'amusement, comme pour un jeu vidéo? Dans tous les cas, on doit évaluer plusieurs facteurs par rapport à ces objectifs. Pour l'équipe marketing, les ventes sur la publicité peuvent être cruciales. Tandis que pour l'ergonome ou pour le développeur, la facilité d'utilisation peut être plus importante. Dans le cas d'une application du gouvernement du Canada, l'accessibilité est plus importante que l'amusement. 
+
+
 # Préparer le scénario pour évaluer et tester l'interface
+
 Qu'est-ce qu'un scénario de test utilisateur ?
+
 Quels sont les parcours utilisateurs que vous devez tester ? Comment scénariser le déroulement d'une séance de tests avec les utilisateurs ?
 
 La définition du scénario de test constitue l'étape de préparation incontournable d'un test utilisateur, tout simplement. 
