@@ -12,12 +12,12 @@ https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9
 https://github.com/domleg45/cls420-411-MV/wiki/4-%E2%80%90-Crit%C3%A8re-d'usabilit%C3%A9
 
 ### Atelier 1 (Affordance, Signifiant, i18n, contraintes HTML): Non pondéré.
-### Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 
 # Évaluation
 Évaluation 1: **28 février 2024**
 
 # TP - Atelier 2 (15%)
+## Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 
 À remettre au plus tard le 8 mars 2024
