@@ -47,6 +47,14 @@ Par contre, cette grille d'évaluation va évoluer après vos premiers tests d'u
 
 ![](./img/cycledesignUX_test.png)
 
+# Résultats de la recherche (des tests)
+Les résultats doivent apporter des réponses aux questions qui ont motivés la recherche. On peut générer un rapport avec le parcours de l'utilisateur du point de vue graphique (carte d'expérience, points de contact, etc.).
+
+## Innovation
+L'analyse des résultats vise à dégager les modèles sous-jacents (patterns) et les schémas mentaux des utilisateurs. Il sert aussi à trouver les freins à l'action et les leviers d'actions. Il faut alors cartographier les catégories d'actions selon le modèle que l'on s'était fixé lors du design et l'analyse initiale.
+
+## Catégories d'actions et catégories d'utilisateurs
+Identifier d'abord les actions et les utilisateurs par catégorie et associer ceux-ci à des patterns. Ensuite, classer les modèles sous-jacents (patterns) par ordre d'importance. Par exemple, dans le cas d'une manette virtuelle pour le chromecast. Certains utilisateurs pourraient être plus patients et regarder tous les vidéos sans penser à changer pour le prochain. Tandis que d'autres utilisateurs moins patients pourraient utiliser les fonctionnalités pour jouer dans le temps après 10 à 20 secondes d'écoute. Avec ces 2 catégories d'utilisateurs, on pourrait adapter une manette à leur image selon des préréglages. 
 
 
 Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
