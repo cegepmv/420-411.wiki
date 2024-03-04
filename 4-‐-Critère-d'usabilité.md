@@ -2,6 +2,8 @@
 
 << Échoue vite... Pour réussir plus tôt.>>
 
+L'échec accéléré, ou fail fast, est une philosophie qui valorise les tests étendus et le développement incrémental, afin de déterminer si une idée présente ou non une valeur.
+
 ![](./img/cycledesignUX_test.png)
 
 # Établir des objectifs
