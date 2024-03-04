@@ -2,6 +2,8 @@
 
 << Échoue vite... Pour réussir plus tôt.>>
 
+![](./img/cycledesignUX_test.png)
+
 # Établir des objectifs
 
 L'expérience utilisateur va être influencée en fonction des objectifs de l'interface. Est-ce que l'objectif de l'interface est de vendre un produit? Est-ce que l'on veut fidéliser nos utilisateurs? Est-ce que l'expérience visée est l'amusement, comme pour un jeu vidéo? Dans tous les cas, on doit évaluer plusieurs facteurs par rapport à ces objectifs. Pour l'équipe marketing, les ventes sur la publicité peuvent être cruciales. Tandis que pour l'ergonome ou pour le développeur, la facilité d'utilisation peut être plus importante. Dans le cas d'une application du gouvernement du Canada, l'accessibilité est plus importante que l'amusement. 
@@ -45,7 +47,7 @@ Par contre, cette grille d'évaluation va évoluer après vos premiers tests d'u
 
 # Cycle de design UX - Étape tests avec utilisateurs
 
-![](./img/cycledesignUX_test.png)
+![](./img/cycledesignUXresult.png)
 
 # Résultats de la recherche (des tests)
 Les résultats doivent apporter des réponses aux questions qui ont motivés la recherche. On peut générer un rapport avec le parcours de l'utilisateur du point de vue graphique (carte d'expérience, points de contact, etc.).
