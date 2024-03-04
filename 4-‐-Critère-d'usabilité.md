@@ -41,9 +41,30 @@ Le travail de rédaction des scénarios de tests est aussi important que le temp
 
 # Grilles d'évaluations
 
+## Grille d'observation
+
 Lorsqu'on souhaite acquérir certains données quantitatives, il est utile de préparer une grille d'observation. Cela permet de documenter très rapidement les actions de chaque utilisateur avec de simples croix et quelques chiffres. La grille peut aussi comporter un espace de commentaires libres. On peut aller dégager les données chiffrées et obtenir des schémas de comportements.
 
 Par contre, cette grille d'évaluation va évoluer après vos premiers tests d'usabilités. Il y aura certains comportements que vous n'aurez pas prévus au départ. Par exemple, si vous détectez que les utilisateurs ne voient pas une commande préalable au premier regard. Il se peut que votre grille n'est pas prévu des aller-retour pour trouver les éléments mal en vues. On pourrait ajouter dans cet exemple, un élément de demande d'assistance pour éclairer les utilisateurs. En somme, la grille doit être adaptée au cas cas d'usage. Si vous devez noter plusieurs éléments en dehors de votre grille, vous devez ajuster la grille pour les prochains tests d'usabilités.
+
+## Grille d'analyse de l'état d'esprit de l'utilisateur
+
+Quand il s'agit de l'expérience utilisateur, la question est de savoir les motivations des utilisateurs. Nous voulons savoir comment il s'exprime spontanément, leur schéma mental, leurs habitudes et leurs comportements, les difficultés qu'ils rencontrent et leur façon de les résoudre. 
+
+![](./img/grilleEtatDesprit.png)
+
+## Les statistiques
+
+Certains outils de l'analytique sont très faciles pour un non-expert. Vous poucez y accéder via le web et il existe des rapports déjà établis. 
+
+Qu'apprend-on de ce type de données?
+- Les expressions de recherche avec lesquelles ils accèdent au site.
+- Le support sur lequel ils consultent le dispositif (ordinateur, smartphone, etc.)
+- Leur répartition géographique, leur langue et parfois leur âge et leur civilité.
+- Le temps passé sur chaque page. 
+- La page la plus vue.
+- Les pages dites de sortie, celles qui sont les dernières consultées.
+
 
 # Cycle de design UX - Étape tests avec utilisateurs
 
