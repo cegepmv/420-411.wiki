@@ -65,6 +65,8 @@ Qu'apprend-on de ce type de données?
 - La page la plus vue.
 - Les pages dites de sortie, celles qui sont les dernières consultées.
 
+Voir démo: https://analytics.google.com/
+
 
 # Cycle de design UX - Étape tests avec utilisateurs
 
@@ -81,3 +83,6 @@ Identifier d'abord les actions et les utilisateurs par catégorie et associer ce
 
 
 Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
+
+Livre de référence: 
+Design d'expérience utilisateur - Principes et méthode UX écrit par Sylvie Daumal. Édition Eyrolles. 3e édition.
