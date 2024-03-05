@@ -89,18 +89,24 @@ Certaines études se sont intéressées aux idées qui restent en mémoire. Koen
 Voici les six critères essentiels qui sont résumés sous l'acronyme SUCCESS:
 
 ### Simple (Simplicity)
-en cours d'écriture...
+L'expérience doit toujours sembler simple, même si le parcours est nécessairement complexe, requérant un enchaînement d'interactions. C'est pourquoi il vaut mieux le découper en plusieurs petites opérations faciles à réaliser, plutôt que d'opter pur un dispositif visuellement complexe. 
 
 ### Inattendu (Unexpectedness)
+Les surprises heureuses que les Anglo-Saxons appellent << Easter Eggs >> et qui nous réservent certains systèmes marquent durablement l'esprit. Le designer doit garder l'intérêt des surprises à l'esprit tout au long du processus pour en émailler le parcours des utilisateurs.
 
 ### Concret (Contreteness)
+Tout ce qui rend les choes plus concrètes et plus proches va alléger la charge cognitive des utilisateurs. La visualisation des données est un bon exemple.
 
 ### Crédible (Credibility)
+De nombreuses choses peuvent donner du crédit et de l'autorité à un dispositif numérique: Des témoignages vérifiables, l'affichage d'un grand nombre d'utilisateurs, des références, etc. 
+Voici le lien des 10 principes de crédibilité selon l'université de Stanford aux États-Unis.
+https://credibility.stanford.edu/guidelines/
 
 ### Émotionnel (Emotions)
+Donner une personnalité à votre dispositif web et recueillir des émotions positifs pour celui-ci. L'émotions est aussi utilise pour parer aux éventuels problèmes: bogues, temps de chargement importants, etc. Parvenir à créer des émotions requiert tous les talents de l'équipe: la rédaction, le design graphique et qualité de la réalisation feront la différence.
 
 ### Scénarisé (Stories)
-
+Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants. Elle met aussi l'accent sur l'impact des histoires et des anecdotes.
 
 Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
 
