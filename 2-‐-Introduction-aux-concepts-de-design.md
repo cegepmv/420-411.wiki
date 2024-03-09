@@ -6,14 +6,14 @@ Papier: https://www.amazon.ca/-/fr/DON-NORMAN/dp/2212678835
 
 
 
-## Conception centrée utilisateur (CCU) 
+# 1. Conception centrée utilisateur (CCU) 
 La conception centrée utilisateur ou CCU (HCD, Human Centered Design) est une 
 approche qui place en premier les besoins, les capacités et le comportement de l’humain. 
 Une conception intelligente commence par la compréhension de la psychologie et de la technologie. Elle nécessite 
 également une bonne communication, surtout entre la machine et l’homme, par l’indication des actions possibles 
 et de ce qui va se produire.
 
-## Affordances
+# 2. Affordances
 L’affordance fait référence à la relation entre un objet physique et une personne
 (ou, en ce qui nous concerne, n’importe quel agent qui interagit, qu’il s’agisse d’un
 animal, d’un humain, d’une machine ou d’un robot). L’affordance décrit la relation 
@@ -39,7 +39,7 @@ La perception des affordances aide les gens à découvrir les actions possibles 
 Boutons HTML/CSS
 <br/><br/><br/><br/><br/>
 
-## Signifiants
+# 3. Signifiants
 
 Les affordances déterminent les actions possibles tandis que les signifiants indiquent à quel endroit l’action
 doit être réalisée. Nous avons besoin des deux termes. Les signifiants doivent communiquer
@@ -56,13 +56,13 @@ aussi des flèches et des dessins indiquant ce qui doit être manœuvré et dans
 quelle direction.
 
 
-### Signalisation
+## 3.1 Signalisation
 
 - Son pour traverse piétonnière sur un coin de rue.
 - Lumière rouge pour arrêt sur une route.
 - Flèche pour glisser vers la droite ou la gauche dans un album photo sur une tablette.
 
-### i18n
+### 3.2 i18n
 
 L'internationalisation (aussi abrégée en "i18n") est l'ensemble des bonnes pratiques permettant à des produits ou des services d'être adaptés pour différents publics, d'une langue, d'une culture ou d'une région différente. La localisation est le processus complémentaire pour adapter un système à un public donné.
 
@@ -78,7 +78,7 @@ ambigu ;<br/>
 
 <br/><br/>
 
-## Mapping (correspondances)
+# 4. Mapping (correspondances)
 
 Le mapping est un terme technique, emprunté aux mathématiques, qui indique
 la relation entre deux éléments. Supposons de nombreuses lampes au plafond
@@ -95,7 +95,7 @@ pour déplacer l’objet vers le haut.
 Une manette peut avoir un mapping sur mesure en fonction de la configuration de l'utilisateur.
 <br/>
 
-## Feedbacks
+# 5. Feedbacks
 
 Le feedback – qui communique le résultat d’une action – est un concept bien
 connu en science du contrôle et en théorie de l’information. Le feedback doit être pensé. Toutes les actions doivent être confirmées. Une information peu importante doit être discrète ; en revanche, lorsqu’il y a une
@@ -113,7 +113,7 @@ Exemple de feedbacks:
 ![](./img/ExpressiveETouche_02.jpg)
 Exemple d'un objet connecté à un logiciel.
 
-## Contraintes
+# 6. Contraintes
 
 ![](./img/lego.png)
 Figure Moto Lego. Le jouet est montré assemblé (A) et en pièces détachées (B). Il
@@ -126,7 +126,7 @@ bleu et jaune) et des contraintes sémantiques empêchent l’utilisateur de pla
 arrière sur le corps ou de mettre à l’envers les éléments marqués « Police ».
 
 
-### Contraintes naturelles et physiques
+## 6.1 Contraintes naturelles et physiques
 Le monde a beaucoup de
 contraintes naturelles et physiques qui restreignent le comportement
 possible : l’ordre dans lequel les pièces s’emboîtent tout comme les directions dans lesquelles un objet peut bouger ou être manipulé. Ceci est le
@@ -134,7 +134,7 @@ savoir extérieur. Chaque objet a des caractéristiques physiques (bosses,
 creux, vis, parties supplémentaires) qui limitent ses interactions avec d’autres
 objets, ce qu’il est possible de faire avec, à quoi il peut être attaché, etc.
 
-### Contraintes artificielles et culturelles
+## 6.2 Contraintes artificielles et culturelles
 Le savoir des contraintes culturelles et des conventions existe dans la tête.
 Les contraintes culturelles et les conventions sont des restrictions artificielles du comportement que l’on apprend et qui réduisent le nombre
 d’actions possibles, ne laissant dans la plupart des cas qu’une possibilité ou
@@ -143,7 +143,7 @@ s’appliquent à un grand nombre de circonstances.
 
 ![](./img/const.png)
 
-### Contraintes sémantiques
+## 6.3 Contraintes sémantiques
 La sémantique étudie la signification. Les contraintes sémantiques sont celles
 qui se fondent sur la signification d’une situation pour contrôler l’ensemble des
 actions possibles. Dans le cas de la moto, il n’y a qu’un seul endroit où cela fait
@@ -153,7 +153,7 @@ contraintes sémantiques reposent sur notre connaissance de la situation, mais
 aussi du monde.
 
 
-### Contraintes logiques
+## 6.4 Contraintes logiques
 
 La lumière bleue sur la moto Lego pose un problème particulier. De nombreuses personnes n’ont pas la connaissance qui les aiderait. Toutefois, après
 avoir monté toutes les autres pièces de la moto, il ne reste qu’une seule pièce et
@@ -169,12 +169,12 @@ le bon fonctionnement, même dans une nouvelle situation.
 
 Si une contrainte n'est pas respectée lors d'une opération de modification ou de création, un message d'erreur approprié s'affiche. Par exemple, si une contrainte est créée pour limiter la valeur d'un champ dans une plage, un message d'erreur s'affiche si une valeur est spécifiée en dehors de la plage.
 
-## Modèles conceptuels
+# 7. Modèles conceptuels
 
 Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors
 que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
 
-## Les sept principes fondamentaux de la conception
+# 8. Les sept principes fondamentaux de la conception
 
 1 Qu’est-ce que je souhaite réaliser ?<br/>
 2 Quelles sont les alternatives aux séquences de l’action ?<br/>
