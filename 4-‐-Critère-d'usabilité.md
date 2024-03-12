@@ -84,4 +84,5 @@ L'analyse des résultats vise à dégager les modèles sous-jacents (patterns) e
 Identifier d'abord les actions et les utilisateurs par catégorie et associer ceux-ci à des patterns. Ensuite, classer les modèles sous-jacents (patterns) par ordre d'importance. Par exemple, dans le cas d'une manette virtuelle pour le chromecast. Certains utilisateurs pourraient être plus patients et regarder tous les vidéos sans penser à changer pour le prochain. Tandis que d'autres utilisateurs moins patients pourraient utiliser les fonctionnalités pour jouer dans le temps après 10 à 20 secondes d'écoute. Avec ces 2 catégories d'utilisateurs, on pourrait adapter une manette à leur image selon des préréglages. 
 
 
-# Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
+### Article de référence
+https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
