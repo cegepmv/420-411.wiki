@@ -4,8 +4,8 @@ Les chiffres issus de l'évaluation de la performance (KPI) vont mettre en lumi�
 
 Par exemple, pour Batman. Il nous sera important de savoir:
 
-- Combien de citoyen de Gotham City sera sauvé par heure.
-- En combien de temps il répond au Batsignal?
+- Combien de citoyens de Gotham City seront sauvés par heure.
+- En combien de temps cela prend pour répondre au Batsignal?
 - En combien de temps peut-il se changer?
 
 # 1 Efficacité
