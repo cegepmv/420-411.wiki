@@ -1,0 +1,3 @@
+Le test A/B est une méthode de recherche quantitative. Elle aide à déterminer quel impact à un changement a sur un changement, grâce à des données chiffrées. Vous allez savoir combien de personne ont réagi à une version ou à une autre.
+
+En cours de création...
