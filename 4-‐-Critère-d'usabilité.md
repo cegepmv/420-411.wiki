@@ -83,30 +83,6 @@ L'analyse des résultats vise à dégager les modèles sous-jacents (patterns) e
 ## 4.7.2 Catégories d'actions et catégories d'utilisateurs
 Identifier d'abord les actions et les utilisateurs par catégorie et associer ceux-ci à des patterns. Ensuite, classer les modèles sous-jacents (patterns) par ordre d'importance. Par exemple, dans le cas d'une manette virtuelle pour le chromecast. Certains utilisateurs pourraient être plus patients et regarder tous les vidéos sans penser à changer pour le prochain. Tandis que d'autres utilisateurs moins patients pourraient utiliser les fonctionnalités pour jouer dans le temps après 10 à 20 secondes d'écoute. Avec ces 2 catégories d'utilisateurs, on pourrait adapter une manette à leur image selon des préréglages. 
 
-# 4.8 Les clés du mémorable (mémorabilité)
-Certaines études se sont intéressées aux idées qui restent en mémoire. Koen Claes a publié le fruit de son travail de recheche. 
-
-Voici les six critères essentiels qui sont résumés sous l'acronyme SUCCESS:
-
-## 4.8.1 Simple (Simplicity)
-L'expérience doit toujours sembler simple, même si le parcours est nécessairement complexe, requérant un enchaînement d'interactions. C'est pourquoi il vaut mieux le découper en plusieurs petites opérations faciles à réaliser, plutôt que d'opter pur un dispositif visuellement complexe. 
-
-## 4.8.2 Inattendu (Unexpectedness)
-Les surprises heureuses que les Anglo-Saxons appellent << Easter Eggs >> et qui nous réservent certains systèmes marquent durablement l'esprit. Le designer doit garder l'intérêt des surprises à l'esprit tout au long du processus pour en émailler le parcours des utilisateurs.
-
-## 4.8.3 Concret (Contreteness)
-Tout ce qui rend les choes plus concrètes et plus proches va alléger la charge cognitive des utilisateurs. La visualisation des données est un bon exemple.
-
-## 4.8.4 Crédible (Credibility)
-De nombreuses choses peuvent donner du crédit et de l'autorité à un dispositif numérique: Des témoignages vérifiables, l'affichage d'un grand nombre d'utilisateurs, des références, etc. 
-Voici le lien des 10 principes de crédibilité selon l'université de Stanford aux États-Unis.
-https://credibility.stanford.edu/guidelines/
-
-## 4.8.5 Émotionnel (Emotions)
-Donner une personnalité à votre dispositif web et recueillir des émotions positifs pour celui-ci. L'émotions est aussi utilise pour parer aux éventuels problèmes: bogues, temps de chargement importants, etc. Parvenir à créer des émotions requiert tous les talents de l'équipe: la rédaction, le design graphique et qualité de la réalisation feront la différence.
-
-## 4.8.6 Scénarisé (Stories)
-Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants. Elle met aussi l'accent sur l'impact des histoires et des anecdotes.
 
 # Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
 
