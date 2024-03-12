@@ -1,6 +1,10 @@
-Il est essentiel de mesurer les indicateurs clés de performance (Key Performance Indicators, KPI). Il faut pour se faire définir plusieurs critères dans le but d'évaluer ce KPI. 
+Il est essentiel de mesurer les indicateurs clés de performance (Key Performance Indicators, KPI). Il faut pour se faire définir plusieurs critères dans le but d'évaluer ce KPI. On peut mesurer cet indice au niveau du comportement de l'usager ou de son ressenti par rapport à l'interface.
 
 # 1 Efficacité
+
+Combien de temps un usager va prendre à accomplir une tâche? Idéalement, cela prendra le moins de temps possible. Pour le mesurer, vous pouvez enregistrer les sessions et faire une moyenne du temps enregistrée.
+
+Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visée. Sinon, la navigation peut être optimisée. On peut alors disposer des tâches les plus fréquentes en avant-plan. 
 
 # 2 Efficience
 
@@ -44,3 +48,6 @@ Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants
 Livre de référence: 
 Sylvie Daumal, Design d'expérience utilisateur - Principes et méthode UX (3e édition.
 ). Édition Eyrolles. 
+
+Référence sur le web:
+https://uxplanet.org/7-key-ux-kpis-in-ux-research-cd9f2ec5eaeb
