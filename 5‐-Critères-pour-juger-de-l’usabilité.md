@@ -36,3 +36,9 @@ Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants
 
 
 # Satisfaction
+
+
+
+Livre de référence: 
+Sylvie Daumal, Design d'expérience utilisateur - Principes et méthode UX (3e édition.
+). Édition Eyrolles. 
