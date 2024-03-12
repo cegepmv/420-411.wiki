@@ -85,6 +85,3 @@ Identifier d'abord les actions et les utilisateurs par catégorie et associer ce
 
 
 # Article de référence: https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
-
-Livre de référence: 
-Design d'expérience utilisateur - Principes et méthode UX écrit par Sylvie Daumal. Édition Eyrolles. 3e édition.
