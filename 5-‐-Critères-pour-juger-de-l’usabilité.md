@@ -1,8 +1,16 @@
 Il est essentiel de mesurer les indicateurs clés de performance (Key Performance Indicators, KPI). Il faut pour se faire définir plusieurs critères dans le but d'évaluer ce KPI. On peut mesurer cet indice au niveau du comportement de l'usager ou de son ressenti par rapport à l'interface.
 
+Les chiffres issus de l'évaluation de la performance (KPI) vont mettre en lumière les succès et les échecs de l'interface qui sera évaluer. Selon le type d'application, les chiffres ne seront pas évaluer de la même façon.
+
+Par exemple, pour Batman. Il nous sera important de savoir:
+
+- Combien de citoyen de Gotham City sera sauvé par heure.
+- En combien de temps il répond au Batsignal?
+- En combien de temps peut-il se changer?
+
 # 1 Efficacité
 
-Combien de temps un usager va prendre à accomplir une tâche? Idéalement, cela prendra le moins de temps possible. Pour le mesurer, vous pouvez enregistrer les sessions et faire une moyenne du temps enregistrée.
+Combien de temps va prendre un usager à accomplir une tâche? Idéalement, cela prendra le moins de temps possible. Pour le mesurer, vous pouvez enregistrer les sessions et faire une moyenne du temps enregistrée.
 
 Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visée. Sinon, la navigation peut être optimisée. On peut alors disposer des tâches les plus fréquentes en avant-plan. 
 
