@@ -1,3 +1,5 @@
+Il est essentiel de mesurer les indicateurs clés de performance (Key Performance Indicators, KPI). Il faut pour se faire définir plusieurs critères dans le but d'évaluer ce KPI. 
+
 # 1 Efficacité
 
 # 2 Efficience
