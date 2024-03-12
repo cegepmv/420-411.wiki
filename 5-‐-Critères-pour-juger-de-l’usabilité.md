@@ -20,6 +20,29 @@ Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visé
 
 # 4 Erreurs
 
+Les pires messages d'erreurs sont ceux qui n'existent pas. 
+- Jacok Nielson, export de l'ergonomie informatique et de l'utilisabilité des sites web.
+
+Lors de la conception d'un parcours, on aimerait que tout se passe bien pour nos utilisateurs. Mais il se peut que l'utilisateur se retrouve bloqué. Dans ce cas, la personne recevra un message d'erreur. Pour elle, chaque message d'erreur peut être une source de frustration. Il est possible que l'action à réaliser ne soit pas possible. Il faut alors fournir des indications pour avancer. Le mieux est de faire une liste de tous les scénarios possibles. Ensuite, il faut identifier les cas d'erreurs selon les scénarios. 
+
+## 4.1 Identifier les problèmes potentiels
+
+Une fois que les problèmes potentiels sont identifiés. Il faut rédiger les messages d'erreurs. La solution facile consiste à rédiger un message générique qui fonctionnerait pour toutes les erreurs. Cependant, ce n'est pas du tout une bonne idée. Le but est de rendre l'utilisateur à l'aise avec le problème. Mais si le problème est difficile à cerner et on sait pas quoi faire. Ça amène l'utilisateur à se sentir coupable. Si la source du problème est connue et qu'il n'est pas de sa responsabilité. Il est important de le mentionner. Autrement, l'utilisateur pourrait réessayer jusqu'à l'abandon quand au fond, l'erreur n'est pas causée par celui-ci.
+
+## 4.2 Différents types de messages d'erreurs
+- Erreurs de l'utilisateur ou de l'utilisatrice.
+- Problèmes techniques.
+- Écran vide (état initial ou vide).
+- Impossibilité de réaliser une action.
+
+## 4.3 Éviter les erreurs
+Éviter à la personne de faire des erreur. Une des bonnes pratiques est de proposer des solutions ou des corrections. Comme par exemple, si l'usager doit rentrer un code postal. On peut lui fournir le format si on détecte une erreur lors de l'entrée de données de l'utilisateur. Il faut prendre le temps de faire des validations préventives et de proposer une saisie-automatique si possible comme pour l'adresse postale.
+
+## 4.4 Message de confirmation
+Le message de confirmation a pour but de nous assurer que la personne souhaite réellement réaliser une action aux conséquences importantes voir irréversibles, comme effacer un fichier.
+
+
+
 # 5 Feedback
 
 # 6 Les clés du mémorable (mémorabilité)
