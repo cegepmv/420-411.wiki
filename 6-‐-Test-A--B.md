@@ -36,10 +36,11 @@ Comment par exemple. Si je mets un bouton "Jouer" plus gros, alors je devrais av
 
 ## Déterminer la page qui doit être testée.
 
-## Choisir l'élément que vous allez modifier. Plus vous serez précis dans votre changement. Plus vos résultats seront précis. Il n'est pas recommandé de faire plus d'un changement pour faire la comparaison A/B.
+Choisir l'élément que vous allez modifier. Plus vous serez précis dans votre changement. Plus vos résultats seront précis. Il n'est pas recommandé de faire plus d'un changement pour faire la comparaison A/B.
 
-## Faire plusieurs versions A/B
-Il est également possible de faire plusieurs versions si vous voulez faire des comparaisons plus spécifiques. L'important est de bien identifier ce que vous cherchez dans chaque version de vos tests.
+## Tester à outrance et trouvez la bonne méthode pour vos tests
+Le plus important dans la phase de test est de savoir ce que vous aimeriez apprendre. Ne vous limitez pas à quelques méthodes trouvés dans cette page. Vous pouvez adapter vos tests être plus proche de votre objectif. Parfois, vous testerez le contenu, parfois l'expérience, parfois un élément de l'expérience, comme les messages d'erreurs, ou des sentiments. Notez ce qui a fonctionné dans vos tests et ce qui ne fonctionne pas également.
+
 
 ### Référence Livre
 Gladys Diandoki, UX Writing - Quand le contenu transforme l'expérience, Éditions Eyrolles
