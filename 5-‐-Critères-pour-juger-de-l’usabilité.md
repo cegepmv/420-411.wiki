@@ -17,6 +17,7 @@ Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visé
 # 2 Efficience
 
 # 3 Simplicité d’apprentissage
+Une barre de navigation est l'équivalent d'un panneau de direction sur la route. Simplicité et concision s'imposent. Il faut que ce soit court mais précis. L'organisation des contenus dans les niveaux inférieurs ne dépend pas des utilisateurs, mais du contenu lui-même: Une liste de noms sera organisée par ordre alphabétiques, des communiqués par date, etc.
 
 # 4 Erreurs
 
@@ -72,8 +73,13 @@ Donner une personnalité à votre dispositif web et recueillir des émotions pos
 Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants. Elle met aussi l'accent sur l'impact des histoires et des anecdotes.
 
 
-# Satisfaction
+# 7 - Satisfaction
+Il est important de faire une enquête pour savoir si les utilisateurs soient satisfaits:
+- Ce qu'étaient venus chercher les visiteurs (à comparer aux objectifs visés).
+- Les profils déclarés des utilisateurs (à comparer aux cibles).
+- S'ils ont réussi à trouver ce qu'ils étaient venus chercher.
 
+On peut créer des sondages à questions multiples et les comparer au fil du temps pour voir s'il y a une évolution.
 
 
 Livre de référence: 
