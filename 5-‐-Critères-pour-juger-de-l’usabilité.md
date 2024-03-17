@@ -8,11 +8,17 @@ Par exemple, pour Batman. Il nous sera important de savoir:
 - En combien de temps cela prend pour répondre au Batsignal?
 - En combien de temps peut-il se changer?
 
-# 1 Efficacité
+# 1 Efficacité, efficience
+
+## 1.1 Efficacité
 
 Combien de temps va prendre un usager à accomplir une tâche? Idéalement, cela prendra le moins de temps possible. Pour le mesurer, vous pouvez enregistrer les sessions et faire une moyenne du temps enregistrée.
 
 Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visée. Sinon, la navigation peut être optimisée. On peut alors disposer des tâches les plus fréquentes en avant-plan. 
+
+## 1.2 Efficience
+
+La personne effectue sa tâche facilement en mettant en œuvre un minimum de ressources.
 
 # 2 Simplicité d’apprentissage
 
@@ -69,13 +75,12 @@ Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants
 
 
 # 5 - Satisfaction
-Il est important de faire une enquête pour savoir si les utilisateurs soient satisfaits:
+Il est important de faire une enquête pour savoir si les utilisateurs sont satisfaits:
 - Ce qu'étaient venus chercher les visiteurs (à comparer aux objectifs visés).
 - Les profils déclarés des utilisateurs (à comparer aux cibles).
 - S'ils ont réussi à trouver ce qu'ils étaient venus chercher.
 
 On peut créer des sondages à questions multiples et les comparer au fil du temps pour voir s'il y a une évolution.
-
 
 Livre de référence: 
 Sylvie Daumal, Design d'expérience utilisateur - Principes et méthode UX (3e édition.
