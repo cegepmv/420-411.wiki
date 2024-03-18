@@ -34,7 +34,7 @@ Définir vos objectifs et hypothèses pour cette expérimentation.
 Si ____, alors _____, parce que ______.
 Comment par exemple. Si je mets un bouton "Jouer" plus gros, alors je devrais avoir moins d'hésitation parce que le bouton sera dans la hiérarchie visuelle, le plus important.
 
-## Déterminer la page qui doit être testée.
+## Déterminer la fonction (ou page) qui doit être testée.
 
 Choisir l'élément que vous allez modifier. Plus vous serez précis dans votre changement. Plus vos résultats seront précis. Il n'est pas recommandé de faire plus d'un changement pour faire la comparaison A/B.
 
