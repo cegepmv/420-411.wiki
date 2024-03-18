@@ -29,6 +29,8 @@ J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les direct
 
 K) Améliorer le mapping au niveau des commandes. Le point de départ est à travailler. Éq.7 (groupe 1 seulement)
 
+L) Ajout de la ligne de temps (fonction supplémentaire) en suivant la maquette de l'itération 2. 8* (groupe 1 seulement)
+
 
 
 Plus d'options à venir.
