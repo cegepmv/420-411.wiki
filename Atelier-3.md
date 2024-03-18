@@ -5,7 +5,7 @@ Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez ch
 - Expérimenter les tests A/B.
 - Corriger certaines erreurs faites durant l'atelier 2.
 
-Choix de projets:
+# Choix de projets
 
 A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volume (feedback). Éq.4 (disponible pour les 2 groupes)
 
@@ -31,7 +31,7 @@ J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les direct
 
 Plus d'options à venir.
 
-## Évaluation - 15% du total de la session
+# Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
 - 25% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
 - 40% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
