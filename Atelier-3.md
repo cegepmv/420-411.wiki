@@ -7,11 +7,17 @@ Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez ch
 
 Choix de projets:
 A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volume (feedback). Éq.4
+
 B) Ajouter une hiérarchie visuelle au niveau du contraste et/ou des couleurs.  Éq.8
+
 C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus clair. ikacef/InterfaceML
+
 D) Ajouter l'état play/pause et mute plus clair. Option pour ajouter seek, volume, etc. Éq.1
+
 E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. yahyamaw311/chromeCast 
-F) Ajout de hiérarchie visuelle et aligner les fonctions (mapping). Jimmy8582
+
+F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). Jimmy8582
+
 Plus d'options à venir.
 
 ## Évaluation - 15% du total de la session
