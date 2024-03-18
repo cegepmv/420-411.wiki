@@ -6,6 +6,7 @@ Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez ch
 - Corriger certaines erreurs faites durant l'atelier 2.
 
 Choix de projets:
+
 A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volume (feedback). Éq.4
 
 B) Ajouter une hiérarchie visuelle au niveau du contraste et/ou des couleurs.  Éq.8
@@ -19,6 +20,13 @@ E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la g
 F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). ****
 
 G) Bug dans l'affichage au démarrage. 5*
+
+H) Augmenté les signifiants, signalisations, les polices de caractères. 6*
+
+I) Augmenté la consistance et la hiérarchie visuelle. Fixé le bug (voir console). 7*
+
+J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les directions (bouton). Éq.2
+
 
 
 
