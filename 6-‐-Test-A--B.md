@@ -4,7 +4,7 @@ Comment faire un choix entre plusieurs appels à l'action ? Le test A/B est l'ou
 
 # Quoi tester?
 
-Les décisions sotn souvent basées sur des intuitions. Souvent la décision n'est pas rationnelle. Le test lui-même, s'il est bien fait, permet de prendre une décision éclairées puisque fondées sur des données.
+Les décisions sont souvent basées sur des intuitions. Souvent la décision n'est pas rationnelle. Le test lui-même, s'il est bien fait, permet de prendre une décision éclairées puisque fondées sur des données.
 
 Il est recommandé de faire des micro-changements. Choisissez les éléments liés aux émotions, l'utilisabilité, aux fonctionnalités et à la proposition de valeur.
 
