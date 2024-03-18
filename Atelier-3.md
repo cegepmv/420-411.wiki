@@ -7,28 +7,25 @@ Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez ch
 
 Choix de projets:
 
-A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volume (feedback). Éq.4
+A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volume (feedback). Éq.4 (disponible pour les 2 groupes)
 
-B) Ajouter une hiérarchie visuelle au niveau du contraste et/ou des couleurs.  Éq.8
+B) Ajouter une hiérarchie visuelle au niveau du contraste et/ou des couleurs.  Éq.8 (disponible pour les 2 groupes)
 
-C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus clair. 
+C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus clair. ** (groupe 1 seulement)
 
-D) Ajouter l'état play/pause et mute plus clair. Option pour ajouter seek, volume, etc. Éq.1
+D) Ajouter l'état play/pause et mute plus clair. Option pour ajouter seek, volume, etc. Éq.1 (disponible pour les 2 groupes)
 
-E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. ***  
+E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. *** (groupe 2 seulement) 
 
-F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). ****
+F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). **** (groupe 2 seulement)
 
-G) Bug dans l'affichage au démarrage. 5*
+G) Bug dans l'affichage au démarrage. 5* (tous les groupes)
 
-H) Augmenté les signifiants, signalisations, les polices de caractères. 6*
+H) Augmenté les signifiants, signalisations, les polices de caractères. 6* (tous les groupes)
 
-I) Augmenté la consistance et la hiérarchie visuelle. Fixé le bug (voir console). 7*
+I) Augmenté la consistance et la hiérarchie visuelle. Fixé le bug (voir console). 7* (groupe 2 seulement)
 
-J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les directions (bouton). Éq.2
-
-
-
+J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les directions (bouton). Éq.2 (disponible pour les 2 groupes)
 
 
 
