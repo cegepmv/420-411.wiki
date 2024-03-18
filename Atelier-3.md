@@ -35,6 +35,11 @@ L) Ajout de la ligne de temps (fonction supplémentaire) en suivant la maquette 
 
 Plus d'options à venir.
 
+# Création du projet
+Selon le choix du projet en question. Vous devez demander accès au repository en tant que contributeur.
+
+Une fois que vous aurez accès au projet. Vous devez créer une branche dans github à partir du code de la branche principale ayant cette nomenclature. Atelier3_#étudiant.
+
 # Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
 - 25% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
