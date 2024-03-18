@@ -12,7 +12,7 @@ Il est recommandé de faire des micro-changements. Choisissez les éléments li�
 
 ## Les changements
 
-Les changements entre les deux versions peuvent concerner
+Les changements entre les deux versions peuvent concerner:
 - La couleur
 - Une image
 - Un composant
