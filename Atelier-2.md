@@ -3,7 +3,7 @@
 ## Objectifs
 - Concevoir une maquette de la télécommande dans Figma (ou équivalent). 
 - Convertir la maquette en HTML5/CSS3 avec javascript (avec ou sans React). 
-- Adapter votre interface avec les librairies RemotePlayerController et RemotePlayer de Google. 
+- Adapter votre interface avec les librairies de Google. 
 - Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
 
 # Introduction à Chromecast
