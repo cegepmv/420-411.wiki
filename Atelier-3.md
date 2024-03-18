@@ -27,6 +27,8 @@ I) Augmenté la consistance et la hiérarchie visuelle. Fixé le bug (voir conso
 
 J) Rendre la manette RWD (Responsive) et ajouter des signifiants pour les directions (bouton). Éq.2 (disponible pour les 2 groupes)
 
+K) Améliorer le mapping au niveau des commandes. Le point de départ est à travailler. Éq.7 (groupe 1 seulement)
+
 
 
 Plus d'options à venir.
