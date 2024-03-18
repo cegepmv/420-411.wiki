@@ -10,13 +10,19 @@ A) Ajout du bouton d'état Play/Pause(feedback) et ajouter une valeur pour volum
 
 B) Ajouter une hiérarchie visuelle au niveau du contraste et/ou des couleurs.  Éq.8
 
-C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus clair. ikacef/InterfaceML
+C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus clair. 
 
 D) Ajouter l'état play/pause et mute plus clair. Option pour ajouter seek, volume, etc. Éq.1
 
-E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. yahyamaw311/chromeCast 
+E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. ***  
 
-F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). Jimmy8582
+F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). ****
+
+G) Bug dans l'affichage au démarrage. 5*
+
+
+
+
 
 Plus d'options à venir.
 
