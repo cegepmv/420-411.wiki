@@ -11,5 +11,5 @@ Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez ch
 - 40% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
 - 25% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
-## Date limite: 8 mars 2024
+## Date limite: à déterminer.
 
