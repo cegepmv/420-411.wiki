@@ -15,7 +15,7 @@ C) Rendre le point de départ plus clair. Ajouter l'état play et pause plus cla
 
 D) Ajouter l'état play/pause et mute plus clair. Option pour ajouter seek, volume, etc. Éq.1 (disponible pour les 2 groupes)
 
-E) Rendre AWD le bouton HELP pour qu'il soit afficher ou non en fonction de la grosseur de l'écran. *** (groupe 2 seulement) 
+E) Rendre RWD (Responsive Web Design) le bouton HELP pour qu'il soit affiché ou non en fonction de la grosseur de l'écran. *** (groupe 2 seulement) 
 
 F) Ajout de hiérarchie visuelle et aligner les boutons (mapping). **** (groupe 2 seulement)
 
