@@ -18,7 +18,7 @@ Dans certain cas, ajouter un outil de recherche peut accélérer la tâche visé
 
 ## 1.2 Efficience
 
-La personne effectue sa tâche facilement en mettant en œuvre un minimum de ressources.
+La personne effectue sa tâche facilement en mettant en œuvre un minimum de ressources. Par exemple, on peut dire qu'une action est plus efficiente si on arrive à l'accomplir grâce à un minimum de clic de souris.
 
 # 2 Simplicité d’apprentissage
 
