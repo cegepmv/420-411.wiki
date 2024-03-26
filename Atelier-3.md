@@ -43,15 +43,18 @@ Une fois que vous aurez accès au projet. Vous devez créer une branche dans git
 # Logs
 Il est suggéré d'ajouter les logs pour suivre l'historique des actions de vos utilisateurs. 
 
-Exemple en js:
+## Exemple en js:
 // début de l'action
-console.time('nomAction');
+
+> console.time('nomAction');
 
 // fin de l'action
-console.timeEnd('nomAction');
+
+> console.timeEnd('nomAction');
 
 Vous pouvez extraire la valeur dans la console tel quel:
-nomAction: 11060.819091796875 ms
+
+> nomAction: 11060.819091796875 ms
 
 
 # Évaluation - 15% du total de la session
