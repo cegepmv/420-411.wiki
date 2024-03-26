@@ -40,6 +40,20 @@ Selon le choix du projet en question. Vous devez demander accès au repository e
 
 Une fois que vous aurez accès au projet. Vous devez créer une branche dans github à partir du code de la branche principale ayant cette nomenclature. Atelier3_#étudiant.
 
+# Logs
+Il est suggéré d'ajouter les logs pour suivre l'historique des actions de vos utilisateurs. 
+
+Exemple en js:
+// début de l'action
+console.time('nomAction');
+
+// fin de l'action
+console.timeEnd('nomAction');
+
+Vous pouvez extraire la valeur dans la console tel quel:
+nomAction: 11060.819091796875 ms
+
+
 # Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
 - 25% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
