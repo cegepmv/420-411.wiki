@@ -38,9 +38,9 @@ Plus d'options à venir.
 # Création du projet
 Selon le choix du projet en question. Vous devez demander accès au repository en tant que contributeur.
 
-Une fois que vous aurez accès au projet. Vous devez créer une branche dans github à partir du code de la branche principale ayant cette nomenclature. Atelier3_#étudiant.
+Une fois que vous aurez accès au projet. Vous devez créer une branche dans github à partir du code de la branche principale ayant cette nomenclature. Atelier3_#étudiant. Vous pouvez également créer une branche à part (version A) si vous ajoutez des logs (historiques) pour calculer le temps écoulé pour faire une ou plusieurs actions.
 
-# Logs
+# Logs (historiques)
 Il est suggéré d'ajouter les logs pour suivre l'historique des actions de vos utilisateurs. 
 
 ## Exemple en js:
