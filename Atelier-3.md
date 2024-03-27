@@ -56,6 +56,30 @@ Vous pouvez extraire la valeur dans la console tel quel:
 
 > nomAction: 11060.819091796875 ms
 
+# Structure du document à remettre
+
+## Hypothèses
+Énoncé de votre hypothèse.
+Quelle critère choisir pour valider votre hypothèse?
+Efficacité, efficience ou Satisfaction?
+
+## Fonctionnalités
+Comment implémenter le changement? 
+
+Quel changement allez-vous implémenter?
+
+## Tests
+Scénario de tests.
+
+Utilisation des logs de la console pour faire mon rapports (B).
+
+Sondage de satisfaction.
+
+Grille d'observation (pour trouver le pattern).
+
+## Rapport final
+Utilisation des chiffres et des commentaires du sondage de satisfaction.
+Conclusion au niveau hypothèse.
 
 # Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
