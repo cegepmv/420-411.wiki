@@ -59,8 +59,11 @@ Vous pouvez extraire la valeur dans la console tel quel:
 # Structure du document à remettre
 
 ## Hypothèses
+
 Énoncé de votre hypothèse.
-Quelle critère choisir pour valider votre hypothèse?
+
+Quel critère choisir pour valider votre hypothèse?
+
 Efficacité, efficience ou Satisfaction?
 
 ## Fonctionnalités
