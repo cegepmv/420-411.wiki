@@ -14,8 +14,15 @@ Une autre interface trompeuse est celle de la « fausse [publicité](https://fr.
 
 ## 1.4 Disposition trompeuse des boutons
 
-Par exemple, lorsque le bouton permettant de refuser une option commerciale est rendu bien moins visible que le bouton pour l'accepter. On peut dire que c'est un dark pattern au niveau de la disposition des boutons.
+Par exemple, lorsque le bouton permettant de refuser une option commerciale est rendu bien moins visible que le bouton pour l'accepter. On peut dire que c'est un dark pattern au niveau de la disposition des boutons. On retrouve ce concept avec le site web Amazon pour le service Amazon Prime qui peut être accepté si vous ne portez pas attention au texte dans le bouton mis en évidence.
+
+## 1.5 Chantage émotionnel
+
+Lorsque vient le temps de donner un choix à l'utilisateur qui n'est pas souhaité par le concepteur. On peut tenter de vous d'influencer en vous culpabilisant à l'aide de certaine tournure de phrase. Par exemple, lorsqu'il est temps de se désabonner d'un service offert en ligne. On peut vous faire sentir mal par rapport aux bénéfices que vous allez perdre si vous procédez au désabonnement. On peut penser à l'exemple dans le vidéo présenté dans le cours (Basti UI). 
 
 
 # Références
 https://fr.wikipedia.org/wiki/Dark_pattern
+
+# Vidéo 
+https://www.youtube.com/watch?v=fx5VZFdkuf4
