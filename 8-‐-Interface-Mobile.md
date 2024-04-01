@@ -67,7 +67,7 @@ mm: Millimètre.
 
 ## Callback (rappel) 
 
-Tel que vu dans nos appels avec Chromecast, il y a une promesse d'un rappel. On peut aussi se référer à une fonction _promise _en javascript. C'est un appel asynchrone qui représente l'état courant de l'opération. 
+Tel que vu dans nos appels avec Chromecast, il y a une promesse d'un rappel. On peut aussi se référer à une fonction _promise_ en javascript. C'est un appel asynchrone qui représente l'état courant de l'opération. 
 
 ## Bluetooth avec Android
 
