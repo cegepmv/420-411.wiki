@@ -1,5 +1,6 @@
 Concevoir pour le mobile est devenu dans le monde d’aujourd’hui une priorité et non une option. La pratique du [Mobile-First Design](https://lagrandeourse.design/blog/actualites/techniques-de-mise-en-page-ux/) (la conception pour le mobile d’abord) permet la définition et la garantie de meilleurs parcours utilisateur, regroupant tous les terminaux de consultation. Prioriser la conception pour le mobile, notamment la conception d’application (web ou mobile) devient une pratique de plus en plus courante. Elle s’explique par le fait que nous vivons dans un monde hyper-connecté, où nos smartphones et tablettes nous suivent partout où l’on va.
 
+![iOS 17](https://developer.apple.com/assets/elements/icons/ios-17-num/ios-17-num-96x96_2x.png)
 
 # iOS
 
