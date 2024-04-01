@@ -6,6 +6,8 @@ Concevoir pour le mobile est devenu dans le monde d’aujourd’hui une priorit�
 
 [iOS](https://en.wikipedia.org/wiki/IOS) est un système d'exploitation mobile développé par [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) Il a été publié pour la première fois en tant que [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) en juin 2007, en même temps que le premier iPhone (https://en.wikipedia.org/wiki/IPhone_(1st_generation)).
 
+![Logo Android](https://www.1min30.com/wp-content/uploads/2018/09/logo-Android-Histoire.jpghttps://www.1min30.com/wp-content/uploads/2018/09/logo-Android-Histoire.jpg)
+
 # Android
 
 Android Inc était une petite startup fondée en 2003 en Californie par Rich Miner, Nick Sears, Chris White et Andy Rubin. La modeste entreprise avait pour vocation d’améliorer le système d’exploitation des caméras afin de rendre les utilisateurs et utilisatrices moins dépendants de la taille de leurs cartes de stockage. L’idée n’a jamais vraiment pris et les équipes ont dû changer de stratégie.
