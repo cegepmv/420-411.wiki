@@ -3,7 +3,7 @@ Concevoir pour le mobile est devenu dans le monde d’aujourd’hui une priorit�
 
 # iOS
 
-[iOS](https://en.wikipedia.org/wiki/IOS) est un système d'exploitation mobile développé par [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.). Il a été publié pour la première fois en tant que [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) en juin 2007, en même temps que le premier iPhone (https://en.wikipedia.org/wiki/IPhone_(1st_generation)).
+[iOS](https://en.wikipedia.org/wiki/IOS) est un système d'exploitation mobile développé par [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) Il a été publié pour la première fois en tant que [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) en juin 2007, en même temps que le premier iPhone (https://en.wikipedia.org/wiki/IPhone_(1st_generation)).
 
 # Android
 
