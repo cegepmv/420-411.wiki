@@ -26,6 +26,8 @@ Android met sur le marché à tous les ans une version majeure de leur plateform
 
 Le système Android assure aux applications une compatibilité ascendante. Cela signifie qu'une application faite pour fonctionner sur version minimale d'Android fonctionnera sur toutes les version Android supérieures. Par contre, certaines limitations sont rencontrés si on décide de développer avec des anciens API pour être compatible avec le plus grand nombre de téléphone sur le marché. Par exemple, si vous utilisez des anciennes versions, les librairies OpenGL ne seront pas optimales si vous faites un jeu. 
 
+![Versions d'Android](https://cdn.mobilesyrup.com/wp-content/uploads/2023/10/1366_2000-26.webp)
+
 ## Premiers pas
 
 Pour faire une application Android, il vous faut créer un projet sur votre ordinateur à l'aide d'une application comme Android Studio ou tout autre IDE qui utilise le plug-in ADT (Android Developer Tools). Vous aurez également à choisir un émulateur pour tester vos applications. Votre projet sera relié à une version d'Android (12, 13, 14 ou 15). Le langage le plus populaire en ce moment pour faire une application Android est Kotlin. Vous pouvez aussi utiliser Java. 
