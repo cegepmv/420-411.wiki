@@ -6,7 +6,7 @@ Concevoir pour le mobile est devenu dans le monde d’aujourd’hui une priorit�
 
 [iOS](https://en.wikipedia.org/wiki/IOS) est un système d'exploitation mobile développé par [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) Il a été publié pour la première fois en tant que [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) en juin 2007, en même temps que le premier iPhone (https://en.wikipedia.org/wiki/IPhone_(1st_generation)).
 
-![Logo Android](https://www.1min30.com/wp-content/uploads/2018/09/logo-Android-Histoire.jpghttps://www.1min30.com/wp-content/uploads/2018/09/logo-Android-Histoire.jpg)
+![Logo Android](https://logos-world.net/wp-content/uploads/2021/09/Android-Logo-500x281.png)
 
 # Android
 
