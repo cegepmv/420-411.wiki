@@ -3,7 +3,7 @@ Concevoir pour le mobile est devenu dans le monde d’aujourd’hui une priorit�
 
 # iOS
 
-[iOS](https://en.wikipedia.org/wiki/IOS) is a mobile operating system developed by [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) and was first released as [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) in June 2007, coinciding with the launch of the [first generation iPhone](https://en.wikipedia.org/wiki/IPhone_(1st_generation)).[[1]](https://en.wikipedia.org/wiki/IOS_version_history#cite_note-1) iPhone OS was renamed iOS following the release of the iPad, starting with iOS 4.[[2]](https://en.wikipedia.org/wiki/IOS_version_history#cite_note-2) With iOS 13, Apple began offering a separate operating system, [iPadOS](https://en.wikipedia.org/wiki/IPadOS), for the iPad.
+[iOS](https://en.wikipedia.org/wiki/IOS) est un système d'exploitation mobile développé par [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.). Il a été publié pour la première fois en tant que [iPhone OS](https://en.wikipedia.org/wiki/IPhone_OS_1) en juin 2007, en même temps que le premier iPhone (https://en.wikipedia.org/wiki/IPhone_(1st_generation)).
 
 # Android
 
