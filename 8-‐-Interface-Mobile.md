@@ -44,6 +44,10 @@ Vous aurez à choisir le type d'activité pour votre application et son nom qui 
 ### Liste Activités
 https://www.geeksforgeeks.org/different-types-of-activities-in-android-studio/
 
+### Layout
+
+Une mise en page (layout) définit la structure d'une interface utilisateur dans votre application, par exemple dans une [activité](https://developer.android.com/guide/components/activities?hl=fr). Tous les éléments de la mise en page sont créés à l'aide d'une hiérarchie d'objets [View](https://developer.android.com/reference/android/view/View?hl=fr) et [ViewGroup](https://developer.android.com/reference/android/view/ViewGroup?hl=fr). Il est possible de les définir dans un fichier xml ou dans votre code (via les objets View).
+
 ### Intent
 
 Une intention (Intent) dans le système d'exploitation Android est un mécanisme qui permet aux utilisateurs de coordonner les fonctions de différentes activités pour accomplir une tâche.
