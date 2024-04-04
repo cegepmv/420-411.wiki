@@ -35,7 +35,7 @@ Pour faire une application Android, il vous faut créer un projet sur votre ordi
 ### Kotlin
 
 Kotlin est un langage de programmation orienté objet et fonctionnel, avec un typage statique qui permet de compiler pour la machine virtuelle Java, 
-JavaScript, et vers plusieurs plateformes en natif. Google suggère fortement d'utiliser Kotlin pour le développement de nouvelle application Android. Il est aussi possible de faire une application Android avec C et C++.
+JavaScript, et vers plusieurs plateformes en natif. Google suggère fortement d'utiliser Kotlin pour le développement de nouvelle application Android. Il est aussi possible de faire une application Android avec Java, C et C++.
 
 ### Activité
 
