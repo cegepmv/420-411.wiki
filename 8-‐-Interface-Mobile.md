@@ -44,6 +44,10 @@ Vous aurez à choisir le type d'activité pour votre application et son nom qui 
 ### Liste Activités
 https://www.geeksforgeeks.org/different-types-of-activities-in-android-studio/
 
+### Intent
+
+Une intention (Intent) dans le système d'exploitation Android est un mécanisme qui permet aux utilisateurs de coordonner les fonctions de différentes activités pour accomplir une tâche.
+
 ### Gradle
 
 Gradle est un outil de construction automatisé. Il permet d'automatiser toutes les étapes d'un projet, de sa construction à son déploiement en passant par l'exécution des tests et ne se limite pas à ses étapes.
