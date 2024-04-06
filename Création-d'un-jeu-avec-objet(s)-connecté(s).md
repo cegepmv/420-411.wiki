@@ -1,4 +1,4 @@
-Avec les librairies de votre choix. Vous aurez à développer un jeu simple qui sera remis avant la fin des cours. Vous aurez à utiliser un objet connecté pour programmer des événements entre objets. Avec l'expérience des ateliers précédents, il vous faudra intégrer cet objet connecté pour vous en servir comme manette, interface visuelle, écran témoin, etc.
+En équipe de deux personnes, vous aurez à concevoir un jeu simple. À l'aide des librairies de votre choix. Vous aurez à utiliser un objet connecté pour programmer des événements entre objets connectés. Avec l'expérience des ateliers précédents, il vous faudra intégrer cet objet connecté pour vous en servir comme manette, interface visuelle, écran témoin, etc.
 
 # Librairies pour les jeux
 
