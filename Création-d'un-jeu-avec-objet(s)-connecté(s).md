@@ -23,9 +23,14 @@ https://developer.android.com/develop/connectivity/bluetooth?hl=fr
 # Critère d'évaluation
 
 10% Plan initial dans Figma ou autre.
+
 20% Qualité du code.
+
 25% Effort sur l'expérience utilisateur.
+
 25% Effort en équipe, communication, constance, etc.
+
 20% Utilisation des objets connectés.
+
 
 Plus de détails à venir.
