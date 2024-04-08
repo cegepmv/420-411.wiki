@@ -23,6 +23,7 @@ https://developer.android.com/develop/connectivity/bluetooth?hl=fr
 # Combinaisons possibles
 
 1. HTML5, CSS3, JS (librairies de votre choix).
+
 2. Android Kotlin/Java (librairies de votre choix).
 
 Objet connecté: Bluetooth, Android TV ou Chromecast.
