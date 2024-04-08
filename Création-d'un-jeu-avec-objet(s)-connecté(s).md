@@ -20,6 +20,14 @@ https://developers.google.com/cast/docs/android_sender
 ## Bluetooth (Android)
 https://developer.android.com/develop/connectivity/bluetooth?hl=fr
 
+# Combinaisons possibles
+
+1. HTML5, CSS3, JS (librairies de votre choix).
+2. Android Kotlin/Java (librairies de votre choix).
+
+Objet connecté: Bluetooth, Android TV ou Chromecast.
+Origine: 1 ou 2 (JS ou Android).
+
 # Critère d'évaluation
 
 10% Plan initial dans Figma ou autre.
