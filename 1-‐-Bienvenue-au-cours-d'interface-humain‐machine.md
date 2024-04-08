@@ -7,9 +7,15 @@ https://github.com/domleg45/cls420-411-MV/wiki/2-%E2%80%90-Introduction-aux-conc
 
 https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur-(UX-Design)
 
-**Semaine 5+**: 
+**Semaine 5 à 6**: 
 
 https://github.com/domleg45/cls420-411-MV/wiki/4-%E2%80%90-Crit%C3%A8re-d'usabilit%C3%A9
+
+**Semaine 7 à 8**:
+
+**Semaine 9 à 10**:
+
+
 
 ### Atelier 1 (Affordance, Signifiant, i18n, contraintes HTML): Non pondéré.
 
