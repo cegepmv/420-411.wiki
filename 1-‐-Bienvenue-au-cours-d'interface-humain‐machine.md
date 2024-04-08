@@ -11,10 +11,17 @@ https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9
 
 https://github.com/domleg45/cls420-411-MV/wiki/4-%E2%80%90-Crit%C3%A8re-d'usabilit%C3%A9
 
-**Semaine 7 à 8**:
+**Semaine 7**:
+
+https://github.com/domleg45/cls420-411-MV/wiki/6-%E2%80%90-Test-A--B
+
+**Semaine 8**:
+
+https://github.com/domleg45/cls420-411-MV/wiki/7-%E2%80%90-Mauvais-design-UX
 
 **Semaine 9 à 10**:
 
+https://github.com/domleg45/cls420-411-MV/wiki/8-%E2%80%90-Interface-Mobile
 
 
 ### Atelier 1 (Affordance, Signifiant, i18n, contraintes HTML): Non pondéré.
