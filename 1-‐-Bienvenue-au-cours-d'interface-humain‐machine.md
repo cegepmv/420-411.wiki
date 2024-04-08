@@ -36,4 +36,5 @@ Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 À remettre au plus tard le 8 mars 2024
 
 # TP - Atelier 3 (15%)
-À venir.
+
+https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
