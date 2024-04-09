@@ -30,8 +30,11 @@ Lorsque la publicité prend trop de place ou se dispose devant le contenu de la 
 # 4 Popup mal placé
 Dans certain site web, les popups peuvent se retrouver hors de vue si la résolution n'est pas relative à l'écran de l'utilisateur. Il est alors possible de bloquer toute action sur la page se trouvant derrière si le popup n'est pas visible.
 
-# 5 Contenu trop chargé ou insuffisant
-Si le contenu de la page est trop pauvre ou trop chargé, l'expérience peut en souffrir. Il est important de bien organiser le contenu et de le répartir en sorte que l'utilisateur trouve ce qu'il cherche.
+# 5 Contenu ou insuffisant
+Si le contenu de la page est trop pauvre, l'expérience peut en souffrir. Il est important de bien organiser le contenu et de le répartir en sorte que l'utilisateur trouve ce qu'il cherche.
+
+# 6 Menu trop chargé
+Si le menu déroulant ou l'entête est trop complexe. L'utilisateur pourrait ne pas trouver ce qu'il cherche. Séparer les catégorie dans votre menu pour guider l'utilisateur vers le sujet qui est susceptible de l'intéresser.
 
 
 # Références
