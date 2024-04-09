@@ -21,6 +21,19 @@ Par exemple, lorsque le bouton permettant de refuser une option commerciale est 
 Lorsque vient le temps de donner un choix à l'utilisateur qui n'est pas souhaité par le concepteur. On peut tenter de vous d'influencer en vous culpabilisant à l'aide de certaine tournure de phrase. Par exemple, lorsqu'il est temps de se désabonner d'un service offert en ligne. On peut vous faire sentir mal par rapport aux bénéfices que vous allez perdre si vous procédez au désabonnement. On peut penser à l'exemple dans le vidéo présenté dans le cours (Basti UI). 
 
 
+# 2 Page trop complexe
+Une page trop complexe entraîne une surcharge cognitive. Il est difficile de localiser les fonctionnalités. Cela rend la prise de décision plus lente et confuse pour l'utilisateur.
+
+# 3 Publicité agressive
+Lorsque la publicité prend trop de place ou se dispose devant le contenu de la page, l'usager peut se demander s'il est sur le contenu rechercher. 
+
+# 4 Popup mal placé
+Dans certain site web, les popups peuvent se retrouver hors de vue si la résolution n'est pas relative à l'écran de l'utilisateur. Il est alors possible de bloquer toute action sur la page se trouvant derrière si le popup n'est pas visible.
+
+# 5 Contenu trop chargé ou insuffisant
+Si le contenu de la page est trop pauvre ou trop chargé, l'expérience peut en souffrir. Il est important de bien organiser le contenu et de le répartir en sorte que l'utilisateur trouve ce qu'il cherche.
+
+
 # Références
 https://fr.wikipedia.org/wiki/Dark_pattern
 
