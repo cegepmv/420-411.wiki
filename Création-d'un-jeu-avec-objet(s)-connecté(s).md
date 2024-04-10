@@ -1,4 +1,4 @@
-En équipe de deux personnes, vous aurez à concevoir un jeu simple. À l'aide des librairies de votre choix. Vous aurez à utiliser un objet connecté pour programmer des événements entre objets connectés. Avec l'expérience des ateliers précédents, il vous faudra intégrer cet objet connecté pour vous en servir comme manette, interface visuelle, écran témoin, etc.
+En équipe de deux personnes, vous aurez à concevoir un jeu simple. À l'aide des librairies de votre choix. Vous aurez à utiliser un objet connecté pour programmer des événements entre objets connectés. Avec l'expérience des ateliers précédents, il vous faudra intégrer cet objet connecté pour vous en servir comme manette, interface visuelle, écran témoin, etc. Il vous faudra aussi le tester pour vous assurez que l'expérience utilisateur soit au cœur de sa conception.
 
 # Librairies pour les jeux
 
@@ -33,13 +33,12 @@ Origine: 1 ou 2 (JS ou Android).
 
 10% Plan initial dans Figma ou autre.
 
-20% Qualité du code.
+15% Qualité du code.
 
-25% Effort sur l'expérience utilisateur.
+25% Effort sur l'expérience utilisateur. Test de _5 secondes_ et une autre méthode de tests.
 
-25% Effort en équipe, communication, constance, etc.
+30% Effort en équipe, communication, constance, utilisation de github, performance individuelle dans l'équipe, etc.
 
 20% Utilisation des objets connectés.
 
 
-Plus de détails à venir.
