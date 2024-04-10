@@ -36,7 +36,7 @@ Selon le choix de votre jeu. Vous devez vous concentrer sur un aspect de l'expé
 
 ## Accessibilité (pour les sourds avec sous-titre)
 
-## Signifiant - i18n (traduit dans plusieurs langues)
+## Signifiants - i18n (traduit dans plusieurs langues)
 
 ## Adapté à l'écran du dispositif (Responsive Web Design)
 
