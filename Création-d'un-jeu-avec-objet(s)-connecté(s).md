@@ -30,6 +30,19 @@ Objet connecté: Bluetooth, Android TV ou Chromecast.
 Origine: 1 ou 2 (JS ou Android).
 Possibilité de prendre 2 téléphones comme objets connectés.
 
+# Contraintes
+
+Selon le choix de votre jeu. Vous devez vous concentrer sur un aspect de l'expérience utilisateur de votre choix.
+
+## Accessibilité (pour les sourds avec sous-titre)
+
+## Signifiant - i18n (traduit dans plusieurs langues)
+
+## Adapté à l'écran du dispositif (Responsive Web Design)
+
+## Autres
+Venez discuter avec le professeur pour en choisir un si ces derniers ne vous inspirent pas.
+
 # Critère d'évaluation
 
 10% Plan initial dans Figma ou autre.
