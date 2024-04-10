@@ -28,6 +28,7 @@ https://developer.android.com/develop/connectivity/bluetooth?hl=fr
 
 Objet connecté: Bluetooth, Android TV ou Chromecast.
 Origine: 1 ou 2 (JS ou Android).
+Possibilité de prendre 2 téléphones comme objets connectés.
 
 # Critère d'évaluation
 
@@ -41,4 +42,8 @@ Origine: 1 ou 2 (JS ou Android).
 
 20% Utilisation des objets connectés.
 
+# Création des équipes
+10 avril 2024
 
+# Remise du jeu
+8 mai au 13 mai 2024 (évaluation du prof en personne).
