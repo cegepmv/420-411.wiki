@@ -23,7 +23,7 @@ const app = new PIXI.Application({ width: resolutionX, height: resolutionY, back
 Ajouter les librairies après le div.
 
 ## Ajouter la view au container
-document.getElementById('pixi-container').appendChild(app.view);
+> document.getElementById('pixi-container').appendChild(app.view);
 
 ## Choisir un sprite (lutin) ou un tileset
 ![](https://img.craftpix.net/2023/04/Grassland-Top-Down-Tileset-Pixel-Art3.webp)
