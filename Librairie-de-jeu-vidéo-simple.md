@@ -25,15 +25,22 @@ Ajouter les librairies après le div.
 ## Ajouter la view au container
 > document.getElementById('pixi-container').appendChild(app.view);
 
+## Charger le fond d'écran avec un sprite répété
+https://github.com/Alan01252/pixi-tilemap-tutorial
+
 ## Choisir un sprite (lutin) ou un tileset
 ![](https://img.craftpix.net/2023/04/Grassland-Top-Down-Tileset-Pixel-Art3.webp)
 
 Charger avec un promise l'image à l'aide de Asserts.load.
 
-## Positionner vos items dans l'écran (2D)
-sprite.x = 20;
+> const texturePromise = PIXI.Assets.load('img/imgGround.png');
+> texturePromise.then((resolvedTexture)=> {
 
-sprite.y = 30;
+
+
+## Positionner vos items dans l'écran (2D)
+> sprite.x = 20;
+> sprite.y = 30;
 
 # Architecture
 https://pixijs.com/8.x/guides/basics/architecture-overview
