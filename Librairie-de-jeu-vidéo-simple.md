@@ -17,6 +17,7 @@ Déterminer la configuration de base de votre jeu, la résolution de l'écran du
 
 ## Positionner vos items dans l'écran (2D)
 sprite.x = 20;
+
 sprite.y = 30;
 
 # Architecture
