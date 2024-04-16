@@ -1,5 +1,10 @@
 En équipe de deux personnes, vous aurez à concevoir un jeu simple. À l'aide des librairies de votre choix. Vous aurez à utiliser un objet connecté pour programmer des événements entre objets connectés. Avec l'expérience des ateliers précédents, il vous faudra intégrer cet objet connecté pour vous en servir comme manette, interface visuelle, écran témoin, etc. Il vous faudra aussi le tester pour vous assurez que l'expérience utilisateur soit au cœur de sa conception.
 
+# Guide de conception
+
+Faire un bref guide de conception. Voir la documentation à ce sujet.
+https://github.com/domleg45/cls420-411-MV/wiki/Exemple-de-guide-de-conception
+
 # Librairies pour les jeux
 
 Javascript: PixiJS, Phaser.io, etc.
