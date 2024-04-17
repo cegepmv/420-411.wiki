@@ -3,6 +3,9 @@ Dans l'optique de faire un jeu dans avec un temps limité, voici une section de 
 # Limitation pour intégration avec objet connecté (sans serveur)
 Il n'est pas nécessaire d'avoir un serveur d'application pour l'exécuter contrairement à certain de ses concurrents. 
 
+# Architecture
+https://pixijs.com/8.x/guides/basics/architecture-overview
+
 # Suivre le tutoriel pour un démarrage
 https://pixijs.com/8.x/guides/basics/getting-started
 
@@ -36,14 +39,49 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > const texturePromise = PIXI.Assets.load('img/imgGround.png');
 > texturePromise.then((resolvedTexture)=> {
 
-
-
 ## Positionner vos items dans l'écran (2D)
 > sprite.x = 20;
 > sprite.y = 30;
 
-# Architecture
-https://pixijs.com/8.x/guides/basics/architecture-overview
+# Créer le client à votre jeu connecté en version WEB (version Chromecast)
+
+1. Créez vos boutons de contrôle avec un id spécifique qui sera utilisé dans votre fichier JS.
+2. Importez la librairie de Chromecast:
+> <script type="text/javascript" src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
+3. Associez les événements à vos objets portant les ids.
+4. Créer une fonction pour chaque événement.
+5. Ajustez les coordonnées X et Y dans vos événements.
+6. Créez une fonction pour transmettre ces coordonnées.
+7. Choisir un nom de canal (namespace).
+8. Créer l'objet en JSON.
+> let message = {msg: positionObj};
+> message = JSON.stringify(message);
+9. Faire l'appel à la fonction sendMessage issue de l'objet session créer via une fonction de rappel (Callback).
+> currentSession.sendMessage(namespace1, message);
+10. Ajouter la fonction initializeApi.
+11. Associer cette fonction à un bouton dans votre html.
+
+# Créer le receiver qui recevra ce message
+
+1. Copier le jeu que vous avez fait sur un serveur
+2. Associer le fichier html à une application sur https://cast.google.com/publish/#/overview
+3. Créer l'application dans cette console.
+4. Copier le lien fait avec votre repository.
+5. Ajoutez la librairie à votre jeu.
+> <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script> 
+6. Créer une constante avec le nom du canal (namespace identique au sender).
+7. Ajoutez la ligne de création du context de Chromecast en haut du js de votre jeu.
+> const context = cast.framework.CastReceiverContext.getInstance();
+8. Implémentez la réception du message en utilisant la function addCustomMessageListener.
+9. Récupérer le message du canal et appliquer la position X, Y ou tout autre contrôle issue du message Json.
+
+
+
+# Transférer le jeu que vous avez conçu sur un serveur
+En tant que jeu sur le serveur, il agira en tant que receiver pour Chromecast.
+
+
+
 
 # Planification
 1. Testez le jeu avec la configuration minimale sans objet connecté.
