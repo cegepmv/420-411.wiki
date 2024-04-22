@@ -77,8 +77,25 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 
 
 
-# Transférer le jeu que vous avez conçu sur un serveur
-En tant que jeu sur le serveur, il agira en tant que receiver pour Chromecast.
+# Transférer le jeu que vous avez conçu sur un serveur pour l'héberger
+1. Transférer le code de votre application sur le serveur.
+2. Créer l'application dans la console  https://cast.google.com/publish/#/overview
+3. Publier l'application.
+4. Ajouter la librairie de chromecast receiver dans votre html après votre fichier javascript.
+>    <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>   
+5. Créer le context du receiver.
+> const context = cast.framework.CastReceiverContext.getInstance();
+6. Copier la constante contenant le nom de votre canal de communication (namespace).
+> const CHANNEL = 'urn:x-cast:testChannel';
+7. Ajouter une méthode de rappel (callback) pour le canal en question.
+8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
+9. Démarrer le context avec les options.
+> const options = new cast.framework.CastReceiverOptions();
+> ...
+> context.start(options);
+10. Déployer le code sur le serveur.
+11. Ajoutez le appId dans le client pour commencer le test.
+
 
 
 
