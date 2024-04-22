@@ -61,26 +61,11 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 10. Ajouter la fonction initializeApi.
 11. Associer cette fonction à un bouton dans votre html.
 
-# Créer le receiver qui recevra ce message
-
-1. Copier le jeu que vous avez fait sur un serveur
-2. Associer le fichier html à une application sur https://cast.google.com/publish/#/overview
-3. Créer l'application dans cette console.
-4. Copier le lien fait avec votre repository.
-5. Ajoutez la librairie à votre jeu.
-> <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script> 
-6. Créer une constante avec le nom du canal (namespace identique au sender).
-7. Ajoutez la ligne de création du context de Chromecast en haut du js de votre jeu.
-> const context = cast.framework.CastReceiverContext.getInstance();
-8. Implémentez la réception du message en utilisant la function addCustomMessageListener.
-9. Récupérer le message du canal et appliquer la position X, Y ou tout autre contrôle issue du message Json.
-
-
 
 # Transférer le jeu que vous avez conçu sur un serveur pour l'héberger
-1. Transférer le code de votre application sur le serveur.
+1. Transférer le code de votre application sur le serveur. Transférez le repository au professeur.
 2. Créer l'application dans la console  https://cast.google.com/publish/#/overview
-3. Publier l'application.
+3. Publier l'application (bouton publish).
 4. Ajouter la librairie de chromecast receiver dans votre html après votre fichier javascript.
 >    <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>   
 5. Créer le context du receiver.
