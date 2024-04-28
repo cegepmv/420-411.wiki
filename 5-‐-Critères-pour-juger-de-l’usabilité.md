@@ -35,6 +35,8 @@ Lors de la conception d'un parcours, on aimerait que tout se passe bien pour nos
 
 Une fois que les problèmes potentiels sont identifiés. Il faut rédiger les messages d'erreurs. La solution facile consiste à rédiger un message générique qui fonctionnerait pour toutes les erreurs. Cependant, ce n'est pas du tout une bonne idée. Le but est de rendre l'utilisateur à l'aise avec le problème. Mais si le problème est difficile à cerner et on sait pas quoi faire. Ça amène l'utilisateur à se sentir coupable. Si la source du problème est connue et qu'il n'est pas de sa responsabilité. Il est important de le mentionner. Autrement, l'utilisateur pourrait réessayer jusqu'à l'abandon quand au fond, l'erreur n'est pas causée par celui-ci.
 
+![](https://careerfoundry.com/en/wp-content/uploads/old-blog-uploads/ui-design-mistakes-8.jpg)
+
 ## 3.2 Différents types de messages d'erreurs
 - Erreurs de l'utilisateur ou de l'utilisatrice.
 - Problèmes techniques.
