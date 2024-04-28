@@ -40,8 +40,14 @@ Si le menu déroulant ou l'entête est trop complexe. L'utilisateur pourrait ne 
 Les boutons ayant une fonction secondaire, doivent être différent que le bouton principal.
 ![](https://careerfoundry.com/en/wp-content/uploads/old-blog-uploads/ui-design-mistakes-3.jpg)
 
+# 8 Mauvaise hiérarchie visuelle
+Si toutes polices de caractère sont identiques. C'est difficile de porter une attention particulière aux
+éléments les plus importants.
+![](https://careerfoundry.com/en/wp-content/uploads/old-blog-uploads/ui-design-mistakes-4.jpg)
+
 # Références
 https://fr.wikipedia.org/wiki/Dark_pattern
+https://careerfoundry.com/en/blog/ui-design/common-ui-design-mistakes/
 
 # Vidéo 
 https://www.youtube.com/watch?v=fx5VZFdkuf4
