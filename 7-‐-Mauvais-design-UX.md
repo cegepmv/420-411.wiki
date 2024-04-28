@@ -36,6 +36,9 @@ Si le contenu de la page est trop pauvre, l'expérience peut en souffrir. Il est
 # 6 Menu trop chargé
 Si le menu déroulant ou l'entête est trop complexe. L'utilisateur pourrait ne pas trouver ce qu'il cherche. Séparer les catégorie dans votre menu pour guider l'utilisateur vers le sujet qui est susceptible de l'intéresser.
 
+# 7 Boutons secondaires mal indiqués
+Les boutons ayant une fonction secondaire, doivent être différent que le bouton principal.
+![](https://careerfoundry.com/en/wp-content/uploads/old-blog-uploads/ui-design-mistakes-3.jpg)
 
 # Références
 https://fr.wikipedia.org/wiki/Dark_pattern
