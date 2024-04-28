@@ -60,6 +60,8 @@ L'expérience doit toujours sembler simple, même si le parcours est nécessaire
 
 ## 4.2 Inattendu (Unexpectedness)
 Les surprises heureuses que les Anglo-Saxons appellent << Easter Eggs >> et qui nous réservent certains systèmes marquent durablement l'esprit. Le designer doit garder l'intérêt des surprises à l'esprit tout au long du processus pour en émailler le parcours des utilisateurs.
+![](https://www.infoguard.ch/hubfs/images/blog/infoguard-blog-easter-egg-1.jpg)
+
 
 ## 4.3 Concret (Contreteness)
 Tout ce qui rend les choes plus concrètes et plus proches va alléger la charge cognitive des utilisateurs. La visualisation des données est un bon exemple.
