@@ -72,10 +72,10 @@ Connectivité - 10%
 10 avril 2024
 
 # Remise du jeu
-13 mai 2024 (évaluation du prof en personne).
+**13 mai 2024** (évaluation du prof en personne).
 
-Limite finale: 22 mai 2024
+Limite finale: **22 mai 2024**
 
 Pénalité par jour après le 22 mai: 5%
 
-Limite absolue : 29 mai 2024 
+Limite absolue : **29 mai 2024 **
