@@ -53,16 +53,29 @@ Venez discuter avec le professeur pour en choisir un si ces derniers ne vous ins
 # Critère d'évaluation
 
 Maquette et guide de conception - 10%
+
 Qualité du code - 10%
+
 Test de 5 secondes - 6%
+
 Rapport d'essais - 14%
+
 Apport individuel - 20%
+
 Rendu final UX - 20%
+
 Innovation - 10%
+
 Connectivité - 10%
 
 # Création des équipes
 10 avril 2024
 
 # Remise du jeu
-8 mai au 13 mai 2024 (évaluation du prof en personne).
+13 mai 2024 (évaluation du prof en personne).
+
+Limite finale: 22 mai 2024
+
+Pénalité par jour après le 22 mai: 5%
+
+Limite absolue : 29 mai 2024 
