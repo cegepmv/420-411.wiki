@@ -31,6 +31,8 @@ https://developer.android.com/develop/connectivity/bluetooth?hl=fr
 
 2. Android Kotlin/Java (librairies de votre choix).
 
+3. Mobile à mobile (web socket).
+
 Objet connecté: Bluetooth, Android TV ou Chromecast.
 Origine: 1 ou 2 (JS ou Android).
 Possibilité de prendre 2 téléphones comme objets connectés.
@@ -50,15 +52,14 @@ Venez discuter avec le professeur pour en choisir un si ces derniers ne vous ins
 
 # Critère d'évaluation
 
-10% Plan initial dans Figma ou autre.
-
-15% Qualité du code.
-
-25% Effort sur l'expérience utilisateur. Test de _5 secondes_ et une autre méthode de tests.
-
-30% Effort en équipe, communication, constance, utilisation de github, performance individuelle dans l'équipe, etc.
-
-20% Utilisation des objets connectés.
+Maquette et guide de conception - 10%
+Qualité du code - 10%
+Test de 5 secondes - 6%
+Rapport d'essais - 14%
+Apport individuel - 20%
+Rendu final UX - 20%
+Innovation - 10%
+Connectivité - 10%
 
 # Création des équipes
 10 avril 2024
