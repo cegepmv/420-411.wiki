@@ -78,4 +78,4 @@ Limite finale: **22 mai 2024**
 
 Pénalité par jour après le 22 mai: 5%
 
-Limite absolue : **29 mai 2024 **
+Limite absolue: **29 mai 2024**
