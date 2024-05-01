@@ -43,7 +43,7 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > sprite.x = 20;
 > sprite.y = 30;
 
-# Créer le client à votre jeu connecté en version WEB (version Chromecast)
+# Créer le *Sender* à votre jeu connecté en version WEB (version Chromecast)
 
 1. Créez vos boutons de contrôle avec un id spécifique qui sera utilisé dans votre fichier JS.
 2. Importez la librairie de Chromecast:
@@ -58,6 +58,7 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > message = JSON.stringify(message);
 9. Faire l'appel à la fonction sendMessage issue de l'objet session créer via une fonction de rappel (Callback).
 > currentSession.sendMessage(namespace1, message);
+Voir la documentation: https://developers.google.com/cast/docs/reference/web_sender/cast.framework.CastSession
 10. Ajouter la fonction initializeApi.
 11. Associer cette fonction à un bouton dans votre html.
 
@@ -79,7 +80,7 @@ Voir https://developers.google.com/cast/docs/reference/web_receiver/cast.framewo
 8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
 9. Démarrer le context avec les options.
 > const options = new cast.framework.CastReceiverOptions();
-
+Voir documentation: https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions
 > ...
 
 > context.start(options);
