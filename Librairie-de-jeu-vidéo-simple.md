@@ -73,6 +73,8 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 6. Copier la constante contenant le nom de votre canal de communication (namespace).
 > const CHANNEL = 'urn:x-cast:testChannel';
 7. Ajouter une méthode de rappel (callback) pour le canal en question.
+> context.addCustomMessageListener(CHANNEL, handleMessageFromSender);
+
 8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
 9. Démarrer le context avec les options.
 > const options = new cast.framework.CastReceiverOptions();
