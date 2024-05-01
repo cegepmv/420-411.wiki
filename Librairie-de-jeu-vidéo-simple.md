@@ -74,6 +74,7 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > const CHANNEL = 'urn:x-cast:testChannel';
 7. Ajouter une méthode de rappel (callback) pour le canal en question.
 > context.addCustomMessageListener(CHANNEL, handleMessageFromSender);
+Voir https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverContext
 
 8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
 9. Démarrer le context avec les options.
