@@ -78,7 +78,9 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
 9. Démarrer le context avec les options.
 > const options = new cast.framework.CastReceiverOptions();
+
 > ...
+
 > context.start(options);
 10. Déployer le code sur le serveur.
 11. Ajoutez le appId dans le client pour commencer le test.
