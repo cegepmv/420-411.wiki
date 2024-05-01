@@ -58,6 +58,7 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > message = JSON.stringify(message);
 9. Faire l'appel à la fonction sendMessage issue de l'objet session créer via une fonction de rappel (Callback).
 > currentSession.sendMessage(namespace1, message);
+
 Voir la documentation: https://developers.google.com/cast/docs/reference/web_sender/cast.framework.CastSession
 10. Ajouter la fonction initializeApi.
 11. Associer cette fonction à un bouton dans votre html.
@@ -75,11 +76,13 @@ Voir la documentation: https://developers.google.com/cast/docs/reference/web_sen
 > const CHANNEL = 'urn:x-cast:testChannel';
 7. Ajouter une méthode de rappel (callback) pour le canal en question.
 > context.addCustomMessageListener(CHANNEL, handleMessageFromSender);
+
 Voir https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverContext
 
 8. Dans la méthode de rappel, ajuster les coordonnées de votre joueur (ou autre).
 9. Démarrer le context avec les options.
 > const options = new cast.framework.CastReceiverOptions();
+
 Voir documentation: https://developers.google.com/cast/docs/reference/web_receiver/cast.framework.CastReceiverOptions
 > ...
 
