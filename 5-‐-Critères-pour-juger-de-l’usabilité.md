@@ -64,7 +64,7 @@ Les surprises heureuses que les Anglo-Saxons appellent << Easter Eggs >> et qui 
 
 
 ## 4.3 Concret (Contreteness)
-Tout ce qui rend les choes plus concrètes et plus proches va alléger la charge cognitive des utilisateurs. La visualisation des données est un bon exemple.
+Tout ce qui rend les choses plus concrètes et plus proches va alléger la charge cognitive des utilisateurs. La visualisation des données est un bon exemple.
 
 ## 4.4 Crédible (Credibility)
 De nombreuses choses peuvent donner du crédit et de l'autorité à un dispositif numérique: Des témoignages vérifiables, l'affichage d'un grand nombre d'utilisateurs, des références, etc. 
