@@ -56,7 +56,7 @@ Certaines études se sont intéressées aux idées qui restent en mémoire. Koen
 Voici les six critères essentiels qui sont résumés sous l'acronyme SUCCESS:
 
 ## 4.1 Simple (Simplicity)
-L'expérience doit toujours sembler simple, même si le parcours est nécessairement complexe, requérant un enchaînement d'interactions. C'est pourquoi il vaut mieux le découper en plusieurs petites opérations faciles à réaliser, plutôt que d'opter pur un dispositif visuellement complexe. 
+L'expérience doit toujours sembler simple, même si le parcours est nécessairement complexe, requérant un enchaînement d'interactions. C'est pourquoi il vaut mieux le découper en plusieurs petites opérations faciles à réaliser, plutôt que d'opter pour un dispositif visuellement complexe. 
 
 ## 4.2 Inattendu (Unexpectedness)
 Les surprises heureuses que les Anglo-Saxons appellent << Easter Eggs >> et qui nous réservent certains systèmes marquent durablement l'esprit. Le designer doit garder l'intérêt des surprises à l'esprit tout au long du processus pour en émailler le parcours des utilisateurs.
