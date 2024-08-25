@@ -38,3 +38,7 @@ Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 # TP - Atelier 3 (15%)
 
 https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
+
+# Conception d'un jeu simple (40%)
+
+https://github.com/domleg45/cls420-411-MV/wiki/Création-jeu-avec-objet-connecté.md

@@ -199,3 +199,7 @@ une spatialisation. <br/><br/>
 7 Contraintes. On fournit des contraintes physiques, logiques, sémantiques et culturelles pour guider les actions et faciliter l’interprétation.<br/><br/>
 
 <br/><br/>
+
+# Référence
+
+Don Norman, *The design of everyday things*, 2013
