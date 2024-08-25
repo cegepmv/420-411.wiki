@@ -41,4 +41,4 @@ https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
 
 # Conception d'un jeu simple (40%)
 
-https://github.com/domleg45/cls420-411-MV/wiki/Cr%C3%A9ation-jeu-avec-objet-connect%C3%A9.md
+https://github.com/domleg45/cls420-411-MV/wiki/Cr%C3%A9ation-jeu-avec-objet-connect%C3%A9
