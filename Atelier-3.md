@@ -84,7 +84,7 @@ Grille d'observation (pour trouver le pattern).
 Utilisation des chiffres et des commentaires du sondage de satisfaction.
 Conclusion au niveau hypothèse.
 
-# Évaluation - 15% du total de la session
+# Évaluation - 10% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
 - 25% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
 - 40% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
