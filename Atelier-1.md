@@ -1,7 +1,7 @@
 # Atelier pour la semaine 1
 
-1. Créer un projet avec une fenêtre modal
-2. Améliorer les boutons, fenêtres avec les concepts du cours. Utiliser les .css du projet pour se faire.
+1. Créer un projet Figma.
+2. Créer une manette pour contrôler un flux vidéo.
 3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
 4. Ajouter une langue et changer la langue par défaut.
 5. Ajouter des contraintes sur le formulaire.
@@ -13,6 +13,7 @@ Voir les mots clés HTML Constraint Validation.
 
 ### Outils utilisés:
 - VSCode
+- Figma
 - npm
 
 ### CSS
@@ -25,7 +26,7 @@ Voir les mots clés HTML Constraint Validation.
 - https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation
 
 # Projet de référence
-
+À venir
 
 ## Voici les instructions pour le projet de la semaine 1
 
@@ -37,7 +38,7 @@ Creer un répertoire pour le projet du cours.
 > cd projet
 
 Récupérer le code de github avec la commande git clone.
-> git clone https://github.com/domleg45/cls420-411-MV.git
+
 
 Atteindre le répertoire de travail.
 > cd .\cls420-411-MV\app411\
