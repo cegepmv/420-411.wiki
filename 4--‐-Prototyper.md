@@ -16,7 +16,7 @@ https://www.figma.com/fr-fr/wireframe-tool/?utm_source=google&utm_medium=cpc&utm
 
 - Une conversation avec la technique du magicien d'Oz ou un outil de prototype de conversation. Le technique du magicien d'Oz permet de simuler une interaction entre une utilisatrice ou un utilisateur et une interface. La personne ne sait pas qu'elle n'interagit pas avec une machine. 
 
-# Figma
+# 4.3 Figma
 
 ## Inscription à Figma
 
