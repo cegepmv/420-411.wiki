@@ -27,7 +27,7 @@ https://github.com/domleg45/cls420-411-MV/wiki/7-%E2%80%90-Mauvais-design-UX
 https://github.com/domleg45/cls420-411-MV/wiki/8-%E2%80%90-Interface-Mobile
 
 
-### TP - Atelier 1 (10%): Non pondéré.
+# TP - Atelier 1 (10%)
 Design d'une interface avec Figma.
 
 # Évaluation
