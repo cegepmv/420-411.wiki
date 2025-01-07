@@ -46,7 +46,7 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 # Créer le *Sender* à votre jeu connecté en version WEB (version Chromecast)
 
 1. Créez vos boutons de contrôle avec un id spécifique qui sera utilisé dans votre fichier JS.
-2. Importez la librairie de Chromecast (mettre **defer** après la src du script si du html doit être chargé avant le javascript):
+2. Importez la librairie de Chromecast (mettre **defer** après la src du script si du html doit être chargé avant le javascript. Voir aussi type="module"):
 > <script type="text/javascript" src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
 3. Associez les événements à vos objets portant les ids.
 4. Créer une fonction pour chaque événement.
@@ -68,7 +68,7 @@ Voir la documentation: https://developers.google.com/cast/docs/reference/web_sen
 1. Transférer le code de votre application sur le serveur. Transférez le repository au professeur.
 2. Créer l'application dans la console  https://cast.google.com/publish/#/overview
 3. Publier l'application (bouton publish).
-4. Ajouter la librairie de chromecast receiver dans votre html après votre fichier javascript (mettre **defer** après la src du script si du html doit être chargé avant le javascript).
+4. Ajouter la librairie de chromecast receiver dans votre html après votre fichier javascript (mettre **defer** après la src du script si du html doit être chargé avant le javascript. Voir aussi type="module").
 >    <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>   
 5. Créer le context du receiver.
 > const context = cast.framework.CastReceiverContext.getInstance();
