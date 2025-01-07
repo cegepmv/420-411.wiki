@@ -27,19 +27,18 @@ https://github.com/domleg45/cls420-411-MV/wiki/7-%E2%80%90-Mauvais-design-UX
 https://github.com/domleg45/cls420-411-MV/wiki/8-%E2%80%90-Interface-Mobile
 
 
-### Atelier 1 (Affordance, Signifiant, i18n, contraintes HTML): Non pondéré.
+### TP - Atelier 1 (10%): Non pondéré.
+Design d'une interface avec Figma.
 
 # Évaluation
-Évaluation 1: **28 février 2024**
+Évaluation 1: À venir.
 
-# TP - Atelier 2 (15%)
-## Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
+# TP - Atelier 2 (10%)
+## Atelier 2 (Télécommande Chromecast): **Évalué sur 10%**.
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 
-À remettre au plus tard le 8 mars 2024
-
-# TP - Atelier 3 (15%)
-
+# TP - Atelier 3 (10%)
+## Atelier 3 (Télécommande Chromecast avec Mobile): **Évalué sur 10%**.
 https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
 
 # Conception d'un jeu simple (40%)
