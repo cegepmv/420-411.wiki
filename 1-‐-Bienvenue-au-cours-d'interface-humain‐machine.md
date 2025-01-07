@@ -29,6 +29,7 @@ https://github.com/domleg45/cls420-411-MV/wiki/8-%E2%80%90-Interface-Mobile
 
 # TP - Atelier 1 (10%)
 Design d'une interface avec Figma.
+https://github.com/domleg45/420-411/wiki/Atelier-1
 
 # Évaluation
 Évaluation 1: À venir.
