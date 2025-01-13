@@ -24,7 +24,7 @@ Création d'un compte étudiant (pro gratuit).
 
 ## Sélection
 
-Utilisation de la flèche et du clavier CTRL et SHIFT.
+Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélectionner un élément enfant dans un élément parent.
 
 ## Frames
 
@@ -34,7 +34,7 @@ En créant un frame, il vous est possible de choisir un prérèglage pour un té
 
 ## Composante
 
-Créer des instances, détacher des instances de composante, etc.
+Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
 
 # Référence
 
