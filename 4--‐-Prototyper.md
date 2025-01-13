@@ -32,6 +32,9 @@ En créant un frame, il vous est possible de choisir un prérèglage pour un té
 
 ## Démo en classe (en construction)
 
+## Composante
+
+Créer des instances, détacher des instances de composante, etc.
 
 # Référence
 
