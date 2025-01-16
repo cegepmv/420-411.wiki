@@ -86,4 +86,4 @@ Valider que vous avez accès à http://localhost:3000
 
 Maquette(s), travail de préparation (documents, plans, etc.). Les fichiers doivent être dans github.
 
-Remise le 27 février 2025
+Remise le 20 février 2025
