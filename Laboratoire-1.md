@@ -1,4 +1,4 @@
-# Laboratoire pour la semaine 1
+# Laboratoire 1
 
 1. Créer un projet Figma.
 
