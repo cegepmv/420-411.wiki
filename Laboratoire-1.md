@@ -83,4 +83,7 @@ Valider que vous avez accès à http://localhost:3000
 - https://gist.github.com/brandon1024/14b5f9fcfd982658d01811ee3045ff1e
 
 Évaluation - 10% du total de la session
+
 Maquette(s), travail de préparation (documents, plans, etc.). Les fichiers doivent être dans github.
+
+Remise le 27 février 2025
