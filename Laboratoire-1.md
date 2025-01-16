@@ -1,11 +1,16 @@
 # Laboratoire pour la semaine 1
 
 1. Créer un projet Figma.
+
 2. Créer une manette pour contrôler un flux vidéo.
+
 3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
+
 4. Ajouter une langue et changer la langue par défaut.
+
 5. Ajouter des contraintes sur le formulaire.
 Voir les mots clés HTML Constraint Validation.
+
 6. Ajouter le texte avec le standard i18n.
 
 
@@ -84,6 +89,11 @@ Valider que vous avez accès à http://localhost:3000
 
 Évaluation - 10% du total de la session
 
-Maquette(s), travail de préparation (documents, plans, etc.). Les fichiers doivent être dans github.
+Maquette(s), travail de préparation (documents, plans, etc.). 
+
+Les fichiers doivent être dans github.
+La maquette doit être dans Figma. 
+Partagez le lien **Figma** vers mon courriel.
+
 
 Remise le 20 février 2025
