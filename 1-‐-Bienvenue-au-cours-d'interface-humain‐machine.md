@@ -34,12 +34,12 @@ https://github.com/domleg45/420-411/wiki/Atelier-1
 # Évaluation
 Évaluation 1: À venir.
 
-# TP - Atelier 2 (10%)
-## Atelier 2 (Télécommande Chromecast): **Évalué sur 10%**.
+# TP - Atelier 2 (15%)
+## Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 
-# TP - Atelier 3 (10%)
-## Atelier 3 (Télécommande Chromecast avec Mobile): **Évalué sur 10%**.
+# TP - Atelier 3 (15%)
+## Atelier 3 (Télécommande Chromecast avec Mobile): **Évalué sur 15%**.
 https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
 
 # Conception d'un jeu simple (40%)
