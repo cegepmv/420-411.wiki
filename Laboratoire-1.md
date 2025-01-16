@@ -96,4 +96,4 @@ La maquette doit être dans Figma.
 Partagez le lien **Figma** vers mon courriel.
 
 
-Remise le 20 février 2025
+Remise le **20 février 2025**.
