@@ -72,4 +72,4 @@ Il y aura un repository privé par équipe pour la gestion des sources. Faites v
 - 25% Sur votre **apport individuel** dans l'équipe. Selon mes observations (communication, commits dans github).
 - 25% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
-## Date limite: 8 mars 2024
+## Date limite: 8 mars 2025
