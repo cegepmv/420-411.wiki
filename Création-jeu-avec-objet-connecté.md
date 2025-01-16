@@ -22,20 +22,15 @@ https://developers.google.com/cast/docs/web_receiver
 ## Android (Manette, émetteur)
 https://developers.google.com/cast/docs/android_sender
 
-## Bluetooth (Android)
-https://developer.android.com/develop/connectivity/bluetooth?hl=fr
-
 # Combinaisons possibles
 
 1. HTML5, CSS3, JS (librairies de votre choix).
 
 2. Android Kotlin/Java (librairies de votre choix).
 
-3. Mobile à mobile (web socket).
+3. React Native.
 
-Objet connecté: Bluetooth, Android TV ou Chromecast.
-Origine: 1 ou 2 (JS ou Android).
-Possibilité de prendre 2 téléphones comme objets connectés.
+Objet connecté: Android TV ou Chromecast.
 
 # Contraintes
 
@@ -74,8 +69,8 @@ Connectivité - 10%
 # Remise du jeu
 **13 mai 2024** (évaluation du prof en personne).
 
-Limite finale: **22 mai 2024**
+Limite finale: **22 mai 2025**
 
 Pénalité par jour après le 22 mai: 5%
 
-Limite absolue: **29 mai 2024**
+Limite absolue: **29 mai 2025**
