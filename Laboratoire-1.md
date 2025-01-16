@@ -1,4 +1,4 @@
-# Atelier pour la semaine 1
+# Laboratoire pour la semaine 1
 
 1. Créer un projet Figma.
 2. Créer une manette pour contrôler un flux vidéo.
@@ -9,7 +9,7 @@ Voir les mots clés HTML Constraint Validation.
 6. Ajouter le texte avec le standard i18n.
 
 
-## Instructions pour l'atelier
+## Instructions pour le laboratoire
 
 ### Outils utilisés:
 - VSCode
