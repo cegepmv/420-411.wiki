@@ -1,8 +1,9 @@
-Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez choisir d'améliorer un élément de l'expérience utilisateur sur une manette faite par une autre équipe. On se plonge dans un situation commune où l'on doit améliorer du code existant.
+Dans cet atelier, il sera question d'expérimenter les tests A/B. Vous devrez choisir d'améliorer un élément de l'expérience utilisateur en créant une version mobile améliorée de votre maquette précédente.
 
 # Objectifs
 - Améliorer l'expérience utilisateur d'une manette fait dans le laboratoire 2.
 - Expérimenter les tests A/B.
+- Création d'une application mobile.
 
 Plus d'options à venir.
 
