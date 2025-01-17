@@ -24,11 +24,11 @@ Création d'un compte étudiant (pro gratuit).
 
 ## Sélection
 
-Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélectionner un élément enfant dans un élément parent.
+Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélectionner un élément enfant dans un élément parent. On peut également utiliser la touche ALT pour copier la sélection (ou CTRL-D pour dupliquer).
 
 ## Frames
 
-En créant un frame, il vous est possible de choisir un prérèglage pour un téléphone par exemple. Vous pouvez utiliser plusieurs frames dans Figma.
+En créant un frame, il vous est possible de choisir un prérèglage pour un téléphone par exemple. Vous pouvez utiliser plusieurs frames dans Figma. Vous pouvez également utiliser les layout grid pour avoir une référence pour placer les éléments dans votre frame.
 
 ## Démo en classe (en construction)
 
