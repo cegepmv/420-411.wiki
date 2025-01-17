@@ -38,7 +38,7 @@ Créer des instances, détacher des instances de composante, etc. Il est possibl
 
 ## Grilles et repères
 
-Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers.
+Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
 
 # Référence
 
