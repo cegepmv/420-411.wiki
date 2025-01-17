@@ -36,6 +36,10 @@ En créant un frame, il vous est possible de choisir un prérèglage pour un té
 
 Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
 
+## Grilles et repères
+
+Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers.
+
 # Référence
 
 Gladys Diandoki, *UX Writing Quand le contenu tranforme l'expérience*, Éditions Eyrolles (2022)
