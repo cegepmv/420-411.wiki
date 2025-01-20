@@ -30,8 +30,6 @@ Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélec
 
 En créant un frame, il vous est possible de choisir un prérèglage pour un téléphone par exemple. Vous pouvez utiliser plusieurs frames dans Figma. Vous pouvez également utiliser les layout grid pour avoir une référence pour placer les éléments dans votre frame.
 
-## Démo en classe (en construction)
-
 ## Composante
 
 Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
