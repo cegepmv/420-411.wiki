@@ -42,7 +42,7 @@ Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se 
 
 # Auto-Layout
 
-Change la disposition de vos composantes et change l'espace entre les éléments. On peut ajuster de façon regrouper l'espacement entre chaque composante et permettre d'harmoniser le contenu.
+Change la disposition de vos composantes et change l'espace entre les éléments. On peut ajuster de façon regrouper l'espacement entre chaque composante et permettre d'harmoniser le contenu. On peut séparer l'espacement en faisant des groupes (CRTL-G). Il est alors possible de séparer les éléments du auto-layout en groupe.
 
 
 # Référence
