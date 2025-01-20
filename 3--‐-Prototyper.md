@@ -50,4 +50,5 @@ Change la disposition de vos composantes et change l'espace entre les éléments
 Gladys Diandoki, *UX Writing Quand le contenu tranforme l'expérience*, Éditions Eyrolles (2022)
 
 Cours complet pour Designer UI / UX 2025 avec [Rudy Palfray](https://www.udemy.com/user/palfray-rudy/)
+
 https://www.udemy.com/course/figma-cours-complet
