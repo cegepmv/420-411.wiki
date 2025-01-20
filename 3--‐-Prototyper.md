@@ -1,10 +1,10 @@
-# 4.1 Pourquoi prototyper?
+# 3.1 Pourquoi prototyper?
 
 Créer un service, le lancer et réaliser qu'il ne fonctionne pas est non seulement problématique, mais aussi extrêmement coûteux. Faires des maquettes, puis un prototype, et le tester évite ce type de mésaventure.
 
 Prototyper permet de très rapidement formaliser des idées, les tester et réaliser si une piste fonctionne. Il est plus rapide et moins coûteux de corriger et tester un prototype qu'un produit ou service déjà développé.
 
-# 4.2 Différents prototypes
+# 3.2 Différents prototypes
 
 Un prototype ne se limite pas à une page ou un parcours sur un site ou une application. En fonction de nos projets, nous pouvons décider de tester différentes choses:
 
@@ -16,7 +16,7 @@ https://www.figma.com/fr-fr/wireframe-tool/?utm_source=google&utm_medium=cpc&utm
 
 - Une conversation avec la technique du magicien d'Oz ou un outil de prototype de conversation. Le technique du magicien d'Oz permet de simuler une interaction entre une utilisatrice ou un utilisateur et une interface. La personne ne sait pas qu'elle n'interagit pas avec une machine. 
 
-# 4.3 Figma
+# 3.3 Figma
 
 ## Inscription à Figma
 
