@@ -40,6 +40,11 @@ Créer des instances, détacher des instances de composante, etc. Il est possibl
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
 
+# Auto-Layout
+
+Change la disposition de vos composantes et change l'espace entre les éléments. On peut ajuster de façon regrouper l'espacement entre chaque composante et permettre d'harmoniser le contenu.
+
+
 # Référence
 
 Gladys Diandoki, *UX Writing Quand le contenu tranforme l'expérience*, Éditions Eyrolles (2022)
