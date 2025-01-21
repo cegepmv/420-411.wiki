@@ -47,7 +47,7 @@ correctement la finalité, la structure et le fonctionnement de l’appareil. Le
 indications qui prennent la forme d’étiquettes ou de dessins (par exemple avec
 les instructions « Pousser », « Tirer » ou « Sortie » sur les portes).
 
-Note: La langue des signifiants est importantes. Nous allons étudier l'internationalization (I18N) pour mettre les signifiants dans la langue de l'utilisateur.
+Note: La langue des signifiants est importantes. Nous allons étudier l'internationalization (i18n) pour mettre les signifiants dans la langue de l'utilisateur.
 
 
 Ce terme fait référence à n’importe quelle marque ou son, à n’importe quel
@@ -137,6 +137,41 @@ objets, ce qu’il est possible de faire avec, à quoi il peut être attaché, e
 
 ![](./img/pile.jpeg)
 
+Les piles ont un sens prédéterminer selon le signifiants - ou +. 
+
+### 6.1.1 Systèmes anti-erreur
+
+Les systèmes anti-erreur sont une forme de contrainte physique. Les actions sont
+contraintes afin qu’une défaillance à une étape empêche la réalisation de l’étape
+suivante. Le démarrage d’une voiture est associé à un système anti-erreur. Le
+conducteur doit disposer d’un objet physique permettant d’utiliser la voiture.
+
+### 6.1.2 Interlock
+
+L’interlock oblige à effectuer les opérations dans un ordre précis. Les fours à
+micro-ondes et les appareils dont l’intérieur est exposé à une tension élevée uti-
+lisent des fonctions de verrouillage pour empêcher les gens de se mettre en
+danger.
+
+### 6.1.3 Lock-in
+
+Un système lock-in sert à maintenir une opération active en empêchant
+quelqu’un de l’arrêter de manière prématurée. De nombreuses applications
+informatiques utilisent de tels verrouillages, par exemple lorsque l’on tente de
+les quitter sans sauvegarder le travail.
+
+![](./img/lockin.png)
+
+### 6.1.4 Lockout
+
+Alors qu’un système lock-in conserve une personne dans un espace précis ou
+empêche toute action tant que les opérations souhaitées n’ont pas été effectuées,
+un lockout empêche une personne d’entrer dans un espace dangereux ou évite
+qu’un événement ne se produise.
+
+![](./img/lockout.png)
+
+
 ## 6.2 Contraintes artificielles et culturelles
 Le savoir des contraintes culturelles et des conventions existe dans la tête.
 Les contraintes culturelles et les conventions sont des restrictions artificielles du comportement que l’on apprend et qui réduisent le nombre
@@ -147,10 +182,13 @@ s’appliquent à un grand nombre de circonstances.
 ![](./img/const.png)
 
 ## 6.3 Contraintes sémantiques
+
+**Le sens selon le contexte ou la situation.**
+
 La sémantique étudie la signification. Les contraintes sémantiques sont celles
 qui se fondent sur la signification d’une situation pour contrôler l’ensemble des
-actions possibles. Dans le cas de la moto, il n’y a qu’un seul endroit où cela fait
-sens d’installer le pilote, qui doit être assis et dirigé vers l’avant. Le pare-brise
+actions possibles. Dans le cas de la moto, **il n’y a qu’un seul endroit où cela fait
+sens d’installer le pilote**, qui doit être assis et dirigé vers l’avant. Le pare-brise
 est là pour protéger le visage du pilote ; il doit donc se trouver devant lui. Les
 contraintes sémantiques reposent sur notre connaissance de la situation, mais
 aussi du monde.
@@ -162,6 +200,8 @@ La lumière bleue sur la moto Lego pose un problème particulier. De nombreuses 
 avoir monté toutes les autres pièces de la moto, il ne reste qu’une seule pièce et
 un seul endroit pour l’installer. La lumière bleue a été logiquement contrainte.
 
+Si deux interrupteurs contrôlent deux
+lumières, l’interrupteur de gauche doit actionner la lumière de gauche ; l’interrupteur de droite, celle de droite.
 
 
 <br/>
@@ -174,8 +214,7 @@ Si une contrainte n'est pas respectée lors d'une opération de modification ou 
 
 # 7. Modèles conceptuels
 
-Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors
-que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
+Un modèle conceptuel explique, généralement de façon très simplifiée, le fonctionnement de quelque chose. Cela n’a besoin d’être ni long, ni précis dès lors que c’est utile. Les modèles conceptuels servent à comprendre comment les éléments vont se comporter et à savoir ce qu’il faut faire quand les choses ne se passent pas comme prévu. Un bon modèle conceptuel prévoit le résultat des actions.
 
 # 8. Les sept principes fondamentaux de la conception
 
@@ -205,4 +244,4 @@ une spatialisation. <br/><br/>
 
 # Référence
 
-Don Norman, *The design of everyday things*, 2013
+Norman, Don (2013), Le design des objets du quotidien, version traduite de *The design of everyday things*. Éditions Eyrolles (traduction), Basic Book (original).
