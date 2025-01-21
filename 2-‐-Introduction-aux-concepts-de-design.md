@@ -126,6 +126,7 @@ bleu et jaune) et des contraintes sémantiques empêchent l’utilisateur de pla
 arrière sur le corps ou de mettre à l’envers les éléments marqués « Police ».
 
 
+
 ## 6.1 Contraintes naturelles et physiques
 Le monde a beaucoup de
 contraintes naturelles et physiques qui restreignent le comportement
@@ -133,6 +134,8 @@ possible : l’ordre dans lequel les pièces s’emboîtent tout comme les direc
 savoir extérieur. Chaque objet a des caractéristiques physiques (bosses,
 creux, vis, parties supplémentaires) qui limitent ses interactions avec d’autres
 objets, ce qu’il est possible de faire avec, à quoi il peut être attaché, etc.
+
+![](./img/pile.jpeg)
 
 ## 6.2 Contraintes artificielles et culturelles
 Le savoir des contraintes culturelles et des conventions existe dans la tête.
