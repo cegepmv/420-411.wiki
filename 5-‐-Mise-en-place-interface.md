@@ -1,3 +1,7 @@
+# 5 Mettre en place un interface
+
+Pour bien réussi une mise en place d'un interface. Voici quelques guides pour bien réussir celle-ci.
+
 # 5.1 Mettre à l'épreuve une solution
 
 << Échoue vite... Pour réussir plus tôt.>>
@@ -55,6 +59,10 @@ Quand il s'agit de l'expérience utilisateur, la question est de savoir les moti
 
 ![](./img/grilleEtatDesprit.png)
 
+## 5.5.3 Heuristique d'usabilité (grille)
+
+**Section en construction**
+
 ## 5.5.3 Les statistiques
 
 Certains outils de l'analytique sont très faciles pour un non-expert. Vous poucez y accéder via le web et il existe des rapports déjà établis. 
@@ -82,6 +90,9 @@ L'analyse des résultats vise à dégager les modèles sous-jacents (patterns) e
 
 ## 5.7.2 Catégories d'actions et catégories d'utilisateurs
 Identifier d'abord les actions et les utilisateurs par catégorie et associer ceux-ci à des patterns. Ensuite, classer les modèles sous-jacents (patterns) par ordre d'importance. Par exemple, dans le cas d'une manette virtuelle pour le chromecast. Certains utilisateurs pourraient être plus patients et regarder tous les vidéos sans penser à changer pour le prochain. Tandis que d'autres utilisateurs moins patients pourraient utiliser les fonctionnalités pour jouer dans le temps après 10 à 20 secondes d'écoute. Avec ces 2 catégories d'utilisateurs, on pourrait adapter une manette à leur image selon des préréglages. 
+
+
+
 
 
 ### Article de référence
