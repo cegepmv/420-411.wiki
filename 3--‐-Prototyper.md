@@ -22,6 +22,8 @@ https://www.figma.com/fr-fr/wireframe-tool/?utm_source=google&utm_medium=cpc&utm
 
 Création d'un compte étudiant (pro gratuit).
 
+Voir l'article suivant: https://www.figma.com/fr-fr/education/higher-education/
+
 ## Sélection
 
 Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélectionner un élément enfant dans un élément parent. On peut également utiliser la touche ALT pour copier la sélection (ou CTRL-D pour dupliquer).
@@ -34,13 +36,35 @@ En créant un frame, il vous est possible de choisir un prérèglage pour un té
 
 Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
 
+### UI Kits
+
+Pour nous faciliter la vie, Figma nous propose des kits qui sont utilisés dans le développement tel que Material Design Kit. Ce kit fournit jusqu'à 245 composants prêt à être utilisés.
+
+![](./img/uikits.png)
+
 ### Propriétés pour réutiliser les composantes
 
 En ajoutant des propriétés à une composante, on augmente sa réusabilité. Il est donc possible de créer des instances et de changer en un clique son aparence. De plus, il est possible de détacher une instance d'une composante pour en créer une nouvelle.
 
+![](./img/composantepro.png)
+
+### Exportation des composantes en CSS, Android, etc.
+
+Comme vous pouvez voir sur l'image ci-bas, vous aurez la possibilité d'exporter le style en CSS quand votre maquette sera terminée.
+
+![](./img/exportcss.png)
+
+### Component playground
+
+Tout d'abord, vous devez être en **dev mode**. Ensuite, lorsque vous ouvrez component playground, vous pourez alors avoir un aperçu de l'effet de chacune de vos composante.
+
+
+
 ## Grilles et repères
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
+
+![](./img/layoutgrid.png)
 
 # Auto-Layout
 
@@ -55,3 +79,8 @@ Gladys Diandoki, *UX Writing Quand le contenu tranforme l'expérience*, Édition
 Cours complet pour Designer UI / UX 2025 avec [Rudy Palfray](https://www.udemy.com/user/palfray-rudy/)
 
 https://www.udemy.com/course/figma-cours-complet
+
+
+
+
+

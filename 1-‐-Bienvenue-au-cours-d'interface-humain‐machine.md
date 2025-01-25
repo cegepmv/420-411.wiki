@@ -1,18 +1,17 @@
 # Cours
 **Semaine 1 et 2**: 
+https://github.com/cegepmv/420-411/wiki/2-%E2%80%90-Introduction-aux-concepts-de-design
+https://github.com/cegepmv/420-411/wiki/3--%E2%80%90-Prototyper
 
-https://github.com/domleg45/cls420-411-MV/wiki/2-%E2%80%90-Introduction-aux-concepts-de-design
 
 **Semaine 3 à 5**: 
 
-https://github.com/domleg45/cls420-411-MV/wiki/3-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur-(UX-Design)
-
-**Semaine 5**:
-https://github.com/domleg45/cls420-411-MV/wiki/4---Prototyper
+https://github.com/cegepmv/420-411/wiki/4-%E2%80%90-UX-%E2%80%90-Design-de-l'exp%C3%A9rience-utilisateur
+https://github.com/cegepmv/420-411/wiki/5-%E2%80%90-Mise-en-place-interface
 
 **Semaine 6 à 7**: 
 
-https://github.com/domleg45/cls420-411-MV/wiki/4-%E2%80%90-Crit%C3%A8re-d'usabilit%C3%A9
+https://github.com/cegepmv/420-411/wiki/6-%E2%80%90-Crit%C3%A8res-pour-juger-de-l%E2%80%99usabilit%C3%A9
 
 **Semaine 8**:
 
