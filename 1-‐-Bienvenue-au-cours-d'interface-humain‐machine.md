@@ -26,18 +26,18 @@ https://github.com/domleg45/cls420-411-MV/wiki/7-%E2%80%90-Mauvais-design-UX
 https://github.com/domleg45/cls420-411-MV/wiki/8-%E2%80%90-Interface-Mobile
 
 
-# TP - Atelier 1 (10%)
+# TP - Labo 1 (10%)
 Design d'une interface avec Figma.
 https://github.com/domleg45/420-411/wiki/Atelier-1
 
 # Évaluation
 Évaluation 1: À venir.
 
-# TP - Atelier 2 (15%)
+# TP - Labo 2 (15%)
 ## Atelier 2 (Télécommande Chromecast): **Évalué sur 15%**.
 Voir la page suivante: https://github.com/domleg45/cls420-411-MV/wiki/Atelier-2
 
-# TP - Atelier 3 (15%)
+# TP - Labo 3 (15%)
 ## Atelier 3 (Télécommande Chromecast avec Mobile): **Évalué sur 15%**.
 https://github.com/domleg45/cls420-411-MV/wiki/Atelier-3
 
