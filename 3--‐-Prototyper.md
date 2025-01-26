@@ -32,13 +32,19 @@ Utilisation de la flèche et du clavier CTRL et SHIFT. Double clique pour sélec
 
 En créant un frame, il vous est possible de choisir un prérèglage pour un téléphone par exemple. Vous pouvez utiliser plusieurs frames dans Figma. Vous pouvez également utiliser les layout grid pour avoir une référence pour placer les éléments dans votre frame.
 
+## Formes géométriques
+
+Dans Figma, il est possible de combiner plusieurs formes géométriques pour faire un bouton, un ensemble complexe de composantes, etc.
+
 ## Composante
 
 Créer des instances, détacher des instances de composante, etc. Il est possible d'exporter vos composantes en format image (png, jpg) pour l'utiliser dans votre application ou votre site web.
 
 ### UI Kits
 
-Pour nous faciliter la vie, Figma nous propose des kits qui sont utilisés dans le développement tel que Material Design Kit. Ce kit fournit jusqu'à 245 composants prêt à être utilisés.
+Pour nous faciliter la vie, Figma nous propose des kits qui sont utilisés dans le développement tel que 
+Material Design Kit. Ce kit fournit jusqu'à 245 composants prêt à être utilisés. Pour ajouter ce kit, 
+il vous faut aller dans le menu en haut à gauche (logo Figma) et choisir **Libraries**. 
 
 ![](./img/uikits.png)
 
@@ -59,7 +65,6 @@ Comme vous pouvez voir sur l'image ci-bas, vous aurez la possibilité d'exporter
 Tout d'abord, vous devez être en **dev mode**. Ensuite, lorsque vous ouvrez component playground, vous pourez alors avoir un aperçu de l'effet de chacune de vos composante.
 
 
-
 ## Grilles et repères
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
@@ -71,6 +76,25 @@ Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se 
 Change la disposition de vos composantes et change l'espace entre les éléments. On peut ajuster de façon regrouper l'espacement entre chaque composante et permettre d'harmoniser le contenu. On peut séparer l'espacement en faisant des groupes (CRTL-G). Il est alors possible de séparer les éléments du auto-layout en groupe.
 
 On peut disposer des éléments à la verticale, horizontale ou avec des sauts de ligne quand l'espace n'est plus suffisant dans le frame qui est configuré en auto-layout.
+
+# Démo avec un plugin **Content Reel**
+
+1. Création d'un frame de type iPhone 16 Pro. (Frame)
+2. Créer un rectancle avec un cercle et du texte pour le nom et le numéro de téléphone. (Forme)
+3. Utilisez la fonction **Auto-Layout** (Sélection complète et clique droit de la souris - Add Auto-Layout). 
+4. Créez un **component** avec votre rectangle. Utilisez le clique droit de la souris pour créer le composant.
+5. Copiez ensuite plusieurs composantes de votre rectangle. (Soit avec **ALT** ou **CRTL-D**)
+6. Installez le plugin **Content reel**. Il sert à remplir certain champ texte ou image avec des valeurs déjà fournies.
+
+7. Sélectionnez tous vos cercles (SHIFT+CTRL + clique de la souris) et cliquez sur le bouton droit de votre souris, plugin, Content Reel.
+8. Choisissez dans le plugin -> image, avatar (male ou female). 
+![](./img/imgavatar.png)
+9. Choisissez le texte du nom de votre personnage.
+![](./img/selectionFigma.png)
+10. Après avoir sélectionné *Text* - *Full Name*
+![](./img/selectionName.png)
+
+
 
 # Référence
 
