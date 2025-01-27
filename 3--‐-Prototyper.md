@@ -104,6 +104,11 @@ Cours complet pour Designer UI / UX 2025 avec [Rudy Palfray](https://www.udemy.c
 
 https://www.udemy.com/course/figma-cours-complet
 
+Lien pour l'exercice:
+https://www.figma.com/file/sSt7nzwaK3qb3typM4y5q7/Exercices-Udemy
+
+
+
 
 
 
