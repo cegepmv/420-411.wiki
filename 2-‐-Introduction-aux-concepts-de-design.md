@@ -20,6 +20,7 @@ animal, d’un humain, d’une machine ou d’un robot). L’affordance décrit 
 entre les propriétés d’un objet et les capacités de l’agent à déterminer comment l’objet peut être utilisé.
 
 ![](./img/0216-pistolet-clanche-quebec-gaz.jpg)
+
 Pour être efficaces, les affordances et les anti-affordances doivent être « découvrables » et perceptibles. 
 <br/><br/><br/><br/><br/>
 ![](./img/expressive.jpg)
@@ -27,8 +28,9 @@ Pour être efficaces, les affordances et les anti-affordances doivent être « d
 Un controlleur qui vous invite à le toucher avec votre main.
 <br/><br/><br/><br/><br/>
 
+## 3.2 Exemple anti-affordance
 ![](./img/51OxJ1DhgAL.__AC_SX300_SY300_QL70_ML2_.jpg)<br/>
-Exemple anti-affordance - Un cadre sur un mur de Steven Seagal
+Un cadre sur un mur de Steven Seagal
 
 <br/><br/><br/><br/><br/>
 
@@ -67,7 +69,8 @@ quelle direction.
 L'internationalisation (aussi abrégée en "i18n") est l'ensemble des bonnes pratiques permettant à des produits ou des services d'être adaptés pour différents publics, d'une langue, d'une culture ou d'une région différente. La localisation est le processus complémentaire pour adapter un système à un public donné.
 
 <br/>
-Pour résumer :<br/><br/>
+
+## 3.3 Résumé
 • les affordances sont les interactions possibles entre des agents (personnes, animaux, machines) et l’environnement. Certaines sont visibles, d’autres non ;<br/>
 • les affordances visibles servent souvent de signifiants, mais cela peut s’avérer
 ambigu ;<br/>
@@ -75,7 +78,9 @@ ambigu ;<br/>
 
 ![](./img/portes.png)
 
+On est obligé d'ajouter des signifiants pour le point A. On ne saurait pas si la porte va s'ouvrir vers l'intérieur ou l'extérieur. Par contre, lorsqu'une personne ne parle pas l'anglais. Le signifiant est alors inutile pour les non-anglophones.
 
+Il n'y a ni affordance, ni signifiant dans B et C. Si on ne peut deviner quelles sont les actions possibles, c'est que la conception est mauvaise. Par contre, il est possible que cette conception soit volontaire pour une raison ou une autre.
 <br/><br/>
 
 # 4. Mapping (correspondances)
