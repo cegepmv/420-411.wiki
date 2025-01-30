@@ -94,11 +94,18 @@ On peut disposer des éléments à la verticale, horizontale ou avec des sauts d
 Pour tester votre application dans Figma, vous devez cliquer sur Prototype en haut à droite. Ensuite, Sélectionnez
 un **device** pour le voir dans le format de votre appareil.
 
+![](./img/prototype.png)
+
 ## Créer des interactions
 
 Créez plusieurs **frames** et lier les frames avec le **bouton** d'action pour déclencher un changement d'écran.
 
-Vous pouvez configurer un point d'entré de votre simulation et le déplacer d'un écran à l'autre.
+### Points d'entrés et de retours
+Vous pouvez configurer un point d'entré de votre simulation et le déplacer d'un écran à l'autre. Il est également
+possible de faire un retour en arrière en sélectionnant un bouton (vers back).
+
+### Animation entre les entrées et sorties
+
 
 
 
