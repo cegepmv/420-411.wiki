@@ -60,11 +60,6 @@ Comme vous pouvez voir sur l'image ci-bas, vous aurez la possibilité d'exporter
 
 ![](./img/exportcss.png)
 
-### Component playground
-
-Tout d'abord, vous devez être en **dev mode**. Ensuite, lorsque vous ouvrez component playground, vous pourez alors avoir un aperçu de l'effet de chacune de vos composante.
-
-
 ## Grilles et repères
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
@@ -93,6 +88,18 @@ On peut disposer des éléments à la verticale, horizontale ou avec des sauts d
 ![](./img/selectionFigma.png)
 10. Après avoir sélectionné *Text* - *Full Name*
 ![](./img/selectionName.png)
+
+# Prototypage dans Figma
+
+Pour tester votre application dans Figma, vous devez cliquer sur Prototype en haut à droite. Ensuite, Sélectionnez
+un **device** pour le voir dans le format de votre appareil.
+
+## Créer des interactions
+
+Créez plusieurs **frames** et lier les frames avec le **bouton** d'action pour déclencher un changement d'écran.
+
+Vous pouvez configurer un point d'entré de votre simulation et le déplacer d'un écran à l'autre.
+
 
 
 
