@@ -1,12 +1,14 @@
 # Laboratoire 1
 
-1. Créer un projet Figma.
+En équipe de 2 personnes, vous serez appelé à créer une manette qui contrôle des vidéos disponibles en ligne.
+
+1. Créer un projet Figma avec un prototype.
 
 2. Créer une manette pour contrôler un flux vidéo.
 
 3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
 
-4. Ajouter une langue et changer la langue par défaut.
+4. Ajouter une langue et changer la langue par défaut (2 langues au total minimum).
 
 5. Ajouter des contraintes sur le formulaire.
 Voir les mots clés HTML Constraint Validation.
@@ -20,6 +22,15 @@ Voir les mots clés HTML Constraint Validation.
 - VSCode
 - Figma
 - npm
+- github
+
+### Actions possibles
+- Jouer
+- Arrêter
+- Suivant et précédent
+- CC (Sous-titre dans une autre langue)
+- Connection à la TV ou le terminal
+
 
 ### CSS
 - https://www.w3schools.com/css/css3_buttons.asp <br/>
@@ -37,42 +48,18 @@ Voir les mots clés HTML Constraint Validation.
 
 Dans une console sur le poste:
 
-Creer un répertoire pour le projet du cours.
-> mkdir projet
-
-> cd projet
-
-Récupérer le code de github avec la commande git clone.
-
-
-Atteindre le répertoire de travail.
-> cd .\cls420-411-MV\app411\
-
-
-Choisissez la branche demandée.
-> git checkout affordance (1er) <br/>
-
-ou<br/>
-
-> git checkout i18n (2ième)<br/>
-
-ou<br/>
-
-> git checkout contraintes (3ième)<br/>
-
-
 Installer les packages du projet:
 > npm install
 
-Installer les librairies pour i18n
+Installer les librairies pour i18n (exemple à venir)
 > npm install react-i18next i18next
 
 > npm install i18next-browser-languagedetector
 
 Démarrer l'application.
-> npm start
+> npm run dev
 
-Valider que vous avez accès à http://localhost:3000
+Valider que vous avez accès à http://localhost:XYZ
 
 
 ### Référence<br/>

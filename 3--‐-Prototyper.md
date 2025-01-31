@@ -104,7 +104,11 @@ Créez plusieurs **frames** et lier les frames avec le **bouton** d'action pour 
 Vous pouvez configurer un point d'entré de votre simulation et le déplacer d'un écran à l'autre. Il est également
 possible de faire un retour en arrière en sélectionnant un bouton (vers back).
 
+![](./img/proto_flow.png)
+
 ### Animation entre les entrées et sorties
+
+Pour faire une transition plus en douceur, il est possible de choisir des animations entre les écrans.
 
 
 
