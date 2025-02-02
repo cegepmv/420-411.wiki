@@ -72,6 +72,11 @@ Change la disposition de vos composantes et change l'espace entre les éléments
 
 On peut disposer des éléments à la verticale, horizontale ou avec des sauts de ligne quand l'espace n'est plus suffisant dans le frame qui est configuré en auto-layout.
 
+# Contraintes
+
+En construction.
+
+
 # Démo avec un plugin **Content Reel**
 
 1. Création d'un frame de type iPhone 16 Pro. (Frame)
