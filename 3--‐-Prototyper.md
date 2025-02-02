@@ -74,8 +74,9 @@ On peut disposer des éléments à la verticale, horizontale ou avec des sauts d
 
 # Contraintes
 
-En construction.
+![](./img/constraints.png)
 
+Les contraintes permettent de définir comment un élément réagit aux changements de dimension de son parent, en garantissant une mise en page adaptable et cohérente. En utilisant les contraintes, un élément peut être fixé à un bord, centré ou redimensionné dynamiquement, facilitant ainsi la conception de designs responsifs.
 
 # Démo avec un plugin **Content Reel**
 
