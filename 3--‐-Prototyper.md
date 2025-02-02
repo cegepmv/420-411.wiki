@@ -78,6 +78,12 @@ On peut disposer des éléments à la verticale, horizontale ou avec des sauts d
 
 Les contraintes permettent de définir comment un élément réagit aux changements de dimension de son parent, en garantissant une mise en page adaptable et cohérente. En utilisant les contraintes, un élément peut être fixé à un bord, centré ou redimensionné dynamiquement, facilitant ainsi la conception de designs responsifs.
 
+![](./img/constraints2.png)
+
+On peut forcer la contraintes à gauche, gauche et droite, droite, etc. 
+
+
+
 # Démo avec un plugin **Content Reel**
 
 1. Création d'un frame de type iPhone 16 Pro. (Frame)

@@ -154,8 +154,8 @@ conducteur doit disposer d’un objet physique permettant d’utiliser la voitur
 ### 6.1.2 Interlock
 
 L’interlock oblige à effectuer les opérations dans un ordre précis. Les fours à
-micro-ondes et les appareils dont l’intérieur est exposé à une tension élevée uti-
-lisent des fonctions de verrouillage pour empêcher les gens de se mettre en
+micro-ondes et les appareils dont l’intérieur est exposé à une tension élevée utilisent 
+des fonctions de verrouillage pour empêcher les gens de se mettre en
 danger.
 
 ### 6.1.3 Lock-in
