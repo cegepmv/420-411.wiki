@@ -1,0 +1,1 @@
+A - Création de configuration i18n dans React
