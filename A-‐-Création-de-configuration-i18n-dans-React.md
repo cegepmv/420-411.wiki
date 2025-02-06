@@ -18,7 +18,7 @@ Connectez-vous à l'adresse indiqué ( http://localhost:5173/ ) puis assurez-vou
 
     npm install react-i18next i18next --save
 
-Il faut aussi ajouter la librairie pour détecter la langue.
+Il faut aussi ajouter la librairie pour détecter la langue (important si vous récupérer le i18n.js).
 
     npm install i18next-http-backend i18next-browser-languagedetector --save
 

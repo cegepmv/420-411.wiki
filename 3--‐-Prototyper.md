@@ -60,6 +60,10 @@ Comme vous pouvez voir sur l'image ci-bas, vous aurez la possibilité d'exporter
 
 ![](./img/exportcss.png)
 
+### Publiez vos composantes
+
+Si vous publiez vos composantes, il est possible de les réutiliser en récupérant vos librairies via l'onglet asset. Si vous avez créé des variants, vous pourrez choisir le variant de votre choix pour l'instance choisie.
+
 ## Grilles et repères
 
 Il est possible d'afficher une grille et d'y mettre plusieurs repères. Pour se faire, aller dans le menu principal et choisir dans View l'option Rulers. Il est plus facile de créer ces formes avec des repères. Cela applique un magnétisme sur les lignes repères.
@@ -101,7 +105,7 @@ On peut forcer la contraintes à gauche, gauche et droite, droite, etc.
 10. Après avoir sélectionné *Text* - *Full Name*
 ![](./img/selectionName.png)
 
-# Prototypage dans Figma
+# Prototypage dans Figma avec dev mode
 
 Pour tester votre application dans Figma, vous devez cliquer sur Prototype en haut à droite. Ensuite, Sélectionnez
 un **device** pour le voir dans le format de votre appareil.
@@ -122,6 +126,11 @@ possible de faire un retour en arrière en sélectionnant un bouton (vers back).
 
 Pour faire une transition plus en douceur, il est possible de choisir des animations entre les écrans.
 
+### Ready for dev
+
+Il est possible de mettre une section de votre travail en mode **ready for dev**. 
+
+Après cette opération, vous pourrez récupérer les styles (avec les unités px ou rem), le code et les assets (les images) pour démarrer votre développement.
 
 
 
