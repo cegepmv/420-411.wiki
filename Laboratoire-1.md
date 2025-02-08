@@ -30,6 +30,8 @@ Voir les mots clés HTML Constraint Validation.
 - Suivant et précédent
 - CC (Sous-titre dans une autre langue)
 - Connection à la TV ou le terminal
+- Changer volume
+- Offrir de l'aide (bouton Aide ? )
 
 
 ### CSS
@@ -37,37 +39,18 @@ Voir les mots clés HTML Constraint Validation.
 - https://www.w3schools.com/css/css_border.asp <br/>
 - https://www.w3schools.com/css/default.asp <br/>
 
-
 ### HTML Validation
 - https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation
 
 # Projet de référence
-À venir
+https://github.com/420-411-MV/demo-i18n
 
-## Voici les instructions pour le projet de la semaine 1
-
-Dans une console sur le poste:
-
-Installer les packages du projet:
-> npm install
-
-Installer les librairies pour i18n (exemple à venir)
-> npm install react-i18next i18next
-
-> npm install i18next-browser-languagedetector
-
-Démarrer l'application.
-> npm run dev
-
-Valider que vous avez accès à http://localhost:XYZ
+Voir les instructions dans le projet de référence.
 
 
 ### Référence<br/>
 
-- https://phrase.com/blog/posts/localizing-react-apps-with-i18next/
-- https://www.npmjs.com/package/i18next-browser-languagedetector
-- https://www.npmjs.com/package/react-i18next
-
+- https://github.com/cegepmv/420-411/wiki/A-%E2%80%90-Cr%C3%A9ation-de-configuration-i18n-dans-React
 
 ### Git
 
@@ -76,11 +59,14 @@ Valider que vous avez accès à http://localhost:XYZ
 
 Évaluation - 10% du total de la session
 
-Maquette(s), travail de préparation (documents, plans, etc.). 
+Maquette(s) déposée(s) dans le répertoire du projet 20-30%
+Travail de préparation (documents, modèle conceptuel): 10%
+Travail en équipe: 20-30%
+Qualité du code, respect des différents états (power, play, pause, etc.)
 
 Les fichiers doivent être dans github.
-La maquette doit être dans Figma. 
+La maquette doit être dans Figma. (Sinon max 60% des points)
 Partagez le lien **Figma** vers mon courriel.
 
-
 Remise le **20 février 2025**.
+10% de retard à partir du 21 février.
