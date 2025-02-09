@@ -19,7 +19,6 @@ https://www.creativebloq.com/features/best-css-frameworks
 ![](https://radiant.digital/insights/wp-content/uploads/2020/07/image-3.jpeg)
 
 
-
 ## 4.3.3 - Adaptabilité
 
 # Le responsive Webdesign (RWD)
@@ -70,9 +69,13 @@ Vous pouvez aussi orienter le regard de vos visiteurs en créant un point focal 
 
 ![](https://www.kameleoon.com/sites/default/files/uploads/010_hierarchie_visuelle_couleur_contraste.png)
 
+### 4.3.5 Outil pour choisir un ensemble de couleur
+
+https://coolors.co/palettes/trending
+
 Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
-## 4.3.5 - Contexte selon les circonstances
+## 4.3.6 - Contexte selon les circonstances
 Le contexte visuel se réfère à la présentation du contenu qui améliore la transmission du message d’un site Web.
 
 Par exemple, le site d’un architecte peut contenir un portfolio de projets couronnés de succès. C’est à la discrétion de l’utilisateur d'explorer ou non cette section expertise. Mais le contexte visuel dès le départ (l’utilisation d’images, de couleur, d'espace) garantira que les utilisateurs se ferons une idée des connaissances en design de bâtiment et en construction, ainsi que de l’expertise administrative de l’architecte.
