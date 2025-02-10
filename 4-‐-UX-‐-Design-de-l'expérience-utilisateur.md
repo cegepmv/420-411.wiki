@@ -71,6 +71,11 @@ Vous pouvez aussi orienter le regard de vos visiteurs en créant un point focal 
 
 ### 4.3.5 Outil pour choisir un ensemble de couleur
 
+Pour vous aider à choisir un ensemble de couleur "compatible". Il est suggérer d'aller chercher les codes de couleurs sur le site coolors mentionné ci-bas.
+
+![](./img/coolors.png)
+
+
 https://coolors.co/palettes/trending
 
 Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
