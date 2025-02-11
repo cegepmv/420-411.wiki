@@ -68,5 +68,5 @@ Les fichiers doivent être dans github.
 La maquette doit être dans Figma. (Sinon max 60% des points)
 Partagez le lien **Figma** vers mon courriel.
 
-Remise le **20 février 2025**.
-10% de retard à partir du 21 février.
+Remise le **21 février 2025** - minuit.
+10% de retard à partir du 22 février.
