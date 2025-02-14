@@ -31,6 +31,7 @@ Utilisez le fichier i18n.js à créer dans les instructions de la page de réfé
     import Backend from 'i18next-http-backend';
     import LanguageDetector from 'i18next-browser-languagedetector';
     import { initReactI18next } from 'react-i18next';
+    import translationEn from  "/public/locales/en/translation.json"
     import translationFr from  "/public/locales/fr/translation.json"
 
     const resources = {
