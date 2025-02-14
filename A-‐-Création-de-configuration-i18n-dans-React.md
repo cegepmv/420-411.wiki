@@ -31,7 +31,17 @@ Utilisez le fichier i18n.js à créer dans les instructions de la page de réfé
     import Backend from 'i18next-http-backend';
     import LanguageDetector from 'i18next-browser-languagedetector';
     import { initReactI18next } from 'react-i18next';
+    import translationFr from  "/public/locales/fr/translation.json"
 
+    const resources = {
+      en: {
+        translation: translationEn,
+      }, 
+      fr: {
+        translation: translationFr,
+      }
+    };
+    
     i18n
         // load translation using http -> see /public/locales
         // learn more: https://github.com/i18next/i18next-http-backend
@@ -44,6 +54,7 @@ Utilisez le fichier i18n.js à créer dans les instructions de la page de réfé
         // init i18next
         // for all options read: https://www.i18next.com/overview/configuration-options
         .init({
+            resources,
             fallbackLng: 'en',
             debug: true,
     });
