@@ -20,6 +20,9 @@ Exemple d'utilisation d'un Icon
     import PowerSettingsNewIcon from '@mui/icons-material/PowerSettingsNew';
 
     <PowerSettingsNewIcon />
+
+
+Recherche dans la liste: https://mui.com/material-ui/material-icons/
     
 # Gestion des éléments en Grid
 
