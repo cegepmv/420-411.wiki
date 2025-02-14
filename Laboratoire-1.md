@@ -68,5 +68,11 @@ Les fichiers doivent être dans github.
 La maquette doit être dans Figma. (Sinon max 60% des points)
 Partagez le lien **Figma** vers mon courriel.
 
+# Fichier README.md
+- Mettre les étapes d'installations (npm install, etc.)
+- Mettre le modèle conceptuel.
+- Mettre la description des rôles de chaque membre de votre équipe (qui a fait quoi).
+- Vos références (sources de votre code copié / réutilisé).
+
 Remise le **21 février 2025** - minuit.
 10% de retard à partir du 22 février.
