@@ -120,6 +120,12 @@ https://secureprivacy.ai/fr/blog/meilleures-pratiques-ui-ux-bannieres-de-cookies
 Voir l'article suivant sur le contexte dans le design web: 
 https://webdesign.tutsplus.com/fr/the-significance-of-visual-context-in-web-design--cms-28153a
 
+Voici comment utiliser les Cookies dans React:
+https://clerk.com/blog/setting-and-using-cookies-in-react
+
+Voici comment utiliser localStorage dans React:
+https://blog.logrocket.com/using-localstorage-react-hooks/
+
 ## 4.3.6 - Contrôles utilisateurs
 Il s’agit de la prise en compte par le système des actions explicites des utilisateurs et le contrôle qu’ont les utilisateurs sur le traitement de leurs actions. Ce sont donc les moyens destinés à permettre à l’utilisateur de maîtriser/contrôler les traitements.
 
