@@ -1,8 +1,8 @@
 # Conception d'une manette virtuelle pour Google Chromecast (Remote Player Controller)
 
 ## Objectifs
-- Concevoir une maquette de la télécommande dans Figma (ou équivalent). 
-- Convertir la maquette en HTML5/CSS3 avec javascript (avec ou sans React). 
+- Mettre à jour une maquette de la télécommande dans Figma (ou équivalent). 
+- Continuer la maquette en HTML5/CSS3 avec React. 
 - Adapter votre interface avec les librairies de Google. 
 - Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
 
@@ -43,13 +43,13 @@ Interface expéditeur:
 - 5. Gérer les événements: Play, Pause, Next, etc.
 
 ## Référence du guide complet 
-https://developers.google.com/cast/docs/ux_guidelines?hl=fr
+https://developers.google.com/cast/docs/ux_guidelines
 
 ## Objet média pour obtenir les états
-https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.media.Media?hl=fr
+https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.media.Media
 
 ### Exemple de codes
-https://developers.google.com/cast/docs/sample_apps?hl=fr
+https://developers.google.com/cast/docs/sample_apps
 
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
@@ -60,10 +60,10 @@ Chromecast en commande (5-10).
 
 
 ## Les équipes
-Vous devez idéalement être 2 par équipe. Il est possible d'être seul. Il est aussi possible d'être 3. Par contre, pour ceux qui sont 3, vous devrez livrer un peu plus de contenu.
+Vous devez idéalement être 2 par équipe. Il est aussi possible d'être 3. Par contre, pour ceux qui sont 3, vous devrez livrer un peu plus de contenu.
 
 ### Github
-Il y aura un repository privé par équipe pour la gestion des sources. Faites vous commits individuellement. Faites-le avec régularité pour que l'évaluation soit plus équitable entre coéquipier.
+Il y aura un repository privé par équipe pour la gestion des sources. Faites vous commits individuellement. Faites-le avec régularité pour que l'évaluation soit plus équitable entre coéquipier. Utitilisez la branch **lab2** pour le suite.
 
 ## Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
