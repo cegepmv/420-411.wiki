@@ -51,6 +51,9 @@ https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.media.M
 ### Exemple de codes
 https://developers.google.com/cast/docs/sample_apps
 
+### Mon guide pour faire l'intégration avec Chromecast
+https://github.com/cegepmv/420-411/wiki/C-%E2%80%90-Ajouter-du-support-Googlecast
+
 Code source : GitHub
 Hébergé sur un serveur privé temporairement.
 Chromecast en commande (5-10).
