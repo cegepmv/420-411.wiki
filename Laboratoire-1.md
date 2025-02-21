@@ -6,12 +6,11 @@ En équipe de 2 personnes, vous serez appelé à créer une manette qui contrôl
 
 2. Créer une manette pour contrôler un flux vidéo.
 
-3. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
+3. Faire l'intégration web (React).
 
-4. Ajouter une langue et changer la langue par défaut (2 langues au total minimum).
+4. Ajouter les librairies i18n pour gérer plusieurs langues dans l'interface web.
 
-5. Ajouter des contraintes sur le formulaire.
-Voir les mots clés HTML Constraint Validation.
+5. Ajouter une langue et changer la langue par défaut (2 langues au total minimum).
 
 6. Ajouter le texte avec le standard i18n.
 
@@ -27,7 +26,7 @@ Voir les mots clés HTML Constraint Validation.
 ### Actions possibles
 - Jouer
 - Arrêter
-- Suivant et précédent
+- Suivant et précédent 
 - CC (Sous-titre dans une autre langue)
 - Connection à la TV ou le terminal
 - Changer volume
@@ -59,10 +58,11 @@ Voir les instructions dans le projet de référence.
 
 Évaluation - 10% du total de la session
 
-Maquette(s) déposée(s) dans le répertoire du projet 20-30%
+Maquette(s) déposée(s) dans le répertoire du projet 20%
 Travail de préparation (documents, modèle conceptuel): 10%
-Travail en équipe: 20-30%
+Travail en équipe: 30%
 Qualité du code, respect des différents états (power, play, pause, etc.)
+40%
 
 Les fichiers doivent être dans github.
 La maquette doit être dans Figma. (Sinon max 60% des points)
