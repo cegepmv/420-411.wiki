@@ -59,10 +59,13 @@ Voir les instructions dans le projet de référence.
 Évaluation - 10% du total de la session
 
 Maquette(s) déposée(s) dans le répertoire du projet 20%
+
 Travail de préparation (documents, modèle conceptuel): 10%
+
 Travail en équipe: 30%
-Qualité du code, respect des différents états (power, play, pause, etc.)
-40%
+
+Qualité du code, respect des différents états (power, play, pause, etc.): 40%
+
 
 Les fichiers doivent être dans github.
 La maquette doit être dans Figma. (Sinon max 60% des points)
