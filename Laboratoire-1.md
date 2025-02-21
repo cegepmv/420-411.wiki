@@ -60,7 +60,7 @@ Voir les instructions dans le projet de référence.
 
 10% du total de la session
 
-Maquette(s) déposée(s) dans le répertoire du projet 20%
+Maquette(s) déposée(s) dans le répertoire du projet: 20%
 
 Travail de préparation (documents, modèle conceptuel): 10%
 
