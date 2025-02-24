@@ -2,8 +2,10 @@
 
 ## Objectifs
 - Mettre à jour une maquette de la télécommande dans Figma (ou équivalent). 
-- Continuer la maquette en HTML5/CSS3 avec React. 
+- Continuer la maquette en HTML5/CSS3 avec React.
 - Adapter votre interface avec les librairies de Google. 
+- Ajout un contexte visuel et/ou selon les actions de l'utilisateur.
+- Ajouter un contrôle utilisateur (comme par exemple pour la confirmation de la fin de la session utilisateur).
 - Tester son efficacité suivant ces critères: efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
 
 # Introduction à Chromecast
