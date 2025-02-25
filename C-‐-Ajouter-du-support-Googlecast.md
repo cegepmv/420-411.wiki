@@ -17,6 +17,13 @@ Voici la documentation pour le web sender (à ne pas confondre avec le receiver)
 	 
 	https://developers.google.com/cast/docs/reference/web_sender
 
+# Comment connecter à chromecast avec Google Chrome
+
+Utilisez l'option dans le menu en haut à droite pour choisir l'option **Cast**.
+
+![](./img/cast.webp)
+
+Ensuite, choisissez votre chromecast dans la liste. Il y a plusieurs identifiants.
 
 # 1. Ajout librairie Javascript dans index.html
 Dans le fichier index.html, ajoutez **après** le module main.jsx, la ligne suivante:
@@ -70,6 +77,10 @@ Voir https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.Ap
 	
 	chrome.cast.initialize(apiConfig, onInitSuccess, onError);
 	
+Ce bout de code doit être dans une fonction et appelez par un événement comme un onClick d'un bouton HTML. 
+
+Vous serez en mesure d'automatiser cette partie une fois que votre code fonctionnera. En d'autres mots, vous n'aurez plus à cliquez pour démarrer votre session.
+
 ## 3.4 N'oubliez pas de créer les méthodes callback sessionListener, receiverListener, inInitSuccess et onErreur.
 
 Par exemple pour le sessionListener:
@@ -82,6 +93,11 @@ Par exemple pour le sessionListener:
 Pour les autres, je vous suggère de lire la documentation et de suivre les spécifications:
 
 https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.ApiConfig		
+
+
+## 3.5 Tester la création de la session
+
+Avant de charger le média, assurez-vous que la session est belle et bien créée. Ajoutez-y un console.log pour valider celle-ci.
 
 # 4 Charger le média (avec la session)
 
