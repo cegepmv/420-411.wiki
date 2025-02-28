@@ -81,7 +81,7 @@ Ce bout de code doit être dans une fonction et appelez par un événement comme
 
 Vous serez en mesure d'automatiser cette partie une fois que votre code fonctionnera. En d'autres mots, vous n'aurez plus à cliquez pour démarrer votre session.
 
-## 3.4 N'oubliez pas de créer les méthodes callback sessionListener, receiverListener, inInitSuccess et onErreur.
+## 3.4 N'oubliez pas de créer les méthodes callback sessionListener, receiverListener, onInitSuccess et onErreur.
 
 Par exemple pour le sessionListener:
 
