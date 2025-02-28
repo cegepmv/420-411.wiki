@@ -79,6 +79,8 @@ Voir https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.Ap
 	
 Ce bout de code doit être dans une fonction et appelez par un événement comme un onClick d'un bouton HTML. 
 
+Référence: https://developers.google.com/cast/docs/reference/web_sender/chrome.cast#.initialize
+
 Vous serez en mesure d'automatiser cette partie une fois que votre code fonctionnera. En d'autres mots, vous n'aurez plus à cliquez pour démarrer votre session.
 
 ## 3.4 N'oubliez pas de créer les méthodes callback sessionListener, receiverListener, onInitSuccess et onErreur.
