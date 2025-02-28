@@ -60,9 +60,9 @@ Ces 2 classes sont importantes pour créer une session et partir un média.
 	 
 ## 3.1 Vous devez créer une SessionRequest
 
-	const sessionRequest = new chrome.cast.SessionRequest(appId);
+	const sessionRequest = new chrome.cast.SessionRequest(chrome.cast.media.DEFAULT_MEDIA_RECEIVER_APP_ID);
 	
-La constante appId doit être la valeur par défaut du receiver:  chrome.cast.media.DEFAULT_MEDIA_RECEIVER_APP_ID
+Le paramèetre appId doit être la valeur par défaut du receiver:  chrome.cast.media.DEFAULT_MEDIA_RECEIVER_APP_ID
 
 Voir https://developers.google.com/cast/docs/reference/web_sender/chrome.cast.SessionRequest
         
