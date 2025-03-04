@@ -77,8 +77,11 @@ Pour vous aider à choisir un ensemble de couleur "compatible". Il est suggérer
 
 ![](./img/coolors.png)
 
-
+Choix #1:
 https://coolors.co/palettes/trending
+
+Choix alternatif: 
+https://colorhunt.co/
 
 Article complet: https://www.kameleoon.com/fr/blog/hierarchie-visuelle-optimiser-site
 
