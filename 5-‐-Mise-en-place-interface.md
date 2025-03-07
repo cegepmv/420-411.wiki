@@ -99,4 +99,4 @@ Identifier d'abord les actions et les utilisateurs par catégorie et associer ce
 
 ### Article de référence
 
-https://www.iafactory.fr/service-ux/evaluation-ux/scenario-de-test.php
+https://www.usabilis.com/expertise/etudes-utilisateurs/test-utilisateur/
