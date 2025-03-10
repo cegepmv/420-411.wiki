@@ -60,7 +60,7 @@ Quand il s'agit de l'expérience utilisateur, la question est de savoir les moti
 
 ## 5.5.3 Heuristique d'usabilité (grille)
 
-**Section en construction**
+![](./img/grilleEvals.png)
 
 ## 5.5.3 Les statistiques
 
