@@ -62,6 +62,10 @@ Quand il s'agit de l'expérience utilisateur, la question est de savoir les moti
 
 ![](./img/grilleEvals.png)
 
+![](./img/grille1.png)
+
+![](./img/grille2.png)
+
 ## 5.5.3 Les statistiques
 
 Certains outils de l'analytique sont très faciles pour un non-expert. Vous poucez y accéder via le web et il existe des rapports déjà établis.
