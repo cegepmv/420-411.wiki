@@ -74,7 +74,7 @@ https://credibility.stanford.edu/guidelines/
 ## 6.4.5 Émotionnel (Emotions)
 Donner une personnalité à votre dispositif web et recueillir des émotions positifs pour celui-ci. L'émotions est aussi utilise pour parer aux éventuels problèmes: bogues, temps de chargement importants, etc. Parvenir à créer des émotions requiert tous les talents de l'équipe: la rédaction, le design graphique et qualité de la réalisation feront la différence.
 
-## 4.6 Scénarisé (Stories)
+## 6.4.6 Scénarisé (Stories)
 Cette caractéristique rejoint la nécessité d'un début et d'une fin marquants. Elle met aussi l'accent sur l'impact des histoires et des anecdotes.
 
 
