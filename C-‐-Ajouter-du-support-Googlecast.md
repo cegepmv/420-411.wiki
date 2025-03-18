@@ -210,7 +210,7 @@ Tel que mentionné en 4.1, vous pourrez dès que vous avez la session, charger u
 
 Si vous utilisez le context. Il est possible d'utiliser le bouton déjà conçu pour afficher l'état du chromecast.
 
-   <google-cast-launcher style={{ width: 40, height: 40 }}></google-cast-launcher>
+      <google-cast-launcher style={{ width: 40, height: 40 }}></google-cast-launcher>
 
 ## 6.1 RemotePlayerController
 
