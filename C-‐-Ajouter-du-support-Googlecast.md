@@ -206,6 +206,12 @@ https://developers.google.com/cast/docs/reference/web_sender/cast.framework.Cast
 
 Tel que mentionné en 4.1, vous pourrez dès que vous avez la session, charger un média (loadMedia).
 
+## 6.1 Utilisation du bouton chromecast
+
+Si vous utilisez le context. Il est possible d'utiliser le bouton déjà conçu pour afficher l'état du chromecast.
+
+   <google-cast-launcher style={{ width: 40, height: 40 }}></google-cast-launcher>
+
 ## 6.1 RemotePlayerController
 
 Il est également possible de contrôler le media avec un interface RemotePlayerControler:
