@@ -212,13 +212,32 @@ Si vous utilisez le context. Il est possible d'utiliser le bouton déjà conçu 
 
       <google-cast-launcher style={{ width: 40, height: 40 }}></google-cast-launcher>
 
-## 6.1 RemotePlayerController
+## 6.2 Comment utiliser l'objet context ?
 
-Il est également possible de contrôler le media avec un interface RemotePlayerControler:
+Vous devez remplacer le SessionRequest et le ApiConfig par ce bout de code dans votre function d'initialisation :
+
+    const context = cast.framework.CastContext.getInstance();
+    context.setOptions({
+      receiverApplicationId: appId,
+      autoJoinPolicy: chrome.cast.AutoJoinPolicy.ORIGIN_SCOPED,
+    });
+
+## 6.3 RemotePlayerController
+
+Il est également possible de contrôler le media avec un interface RemotePlayerControler et RemotePlayer:
 
 https://developers.google.com/cast/docs/reference/web_sender/cast.framework.RemotePlayerController
 
-## 6.2 Ajout d'un listener pour le RemotePlayerController
+## 6.4 Ajout d'un listener au context
+
+Vous pouvez écouter via un listener certain événements. Tel que l'événement de changement d'état de la session.
+
+     context.addEventListener(
+      cast.framework.CastContextEventType.SESSION_STATE_CHANGED,
+      (event) => {
+        ...
+
+## 6.5 Ajout d'un listener pour le RemotePlayerController
 
 Vous pouvez avec cet objet créer un listener:
 
