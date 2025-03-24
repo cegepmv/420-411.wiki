@@ -6,7 +6,7 @@
 - Adapter votre interface avec les librairies de Google. 
 - Ajout un contexte visuel et/ou selon les actions de l'utilisateur.
 - Ajouter un contrôle utilisateur (comme par exemple pour la confirmation de la fin de la session utilisateur).
-- Tester son efficacité suivant ces critères (au choix 2-3): efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
+- Tester son usa sbilité suivant ces critères (au choix 2-3): efficacité, efficience, simplicité d’apprentissage, erreurs, feedback, mémorabilité et satisfaction. 
 
 # Introduction à Chromecast
 
