@@ -68,7 +68,7 @@ Chromecast en commande (5-10).
 Vous devez idéalement être 2 par équipe. Il est aussi possible d'être 3. Par contre, pour ceux qui sont 3, vous devrez livrer un peu plus de contenu.
 
 ### Github
-Il y aura un repository privé par équipe pour la gestion des sources. Faites vous commits individuellement. Faites-le avec régularité pour que l'évaluation soit plus équitable entre coéquipier. Utitilisez la branch **lab2** pour le suite.
+Il y aura un repository privé par équipe pour la gestion des sources. Vous devez faire vos commits individuellement, avec régularité pour que l'évaluation soit plus équitable entre coéquipier(ère). Utitilisez la branche **lab2** ou **labo2** pour le suite.
 
 ## Évaluation - 15% du total de la session
 - 10% Maquette(s), **travail de préparation** (documents, plans, etc.). Les fichiers doivent être dans **github**.
@@ -77,4 +77,8 @@ Il y aura un repository privé par équipe pour la gestion des sources. Faites v
 - 25% Sur votre **apport individuel** dans l'équipe. Selon mes observations (communication, commits dans github).
 - 25% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
-## Date limite: 21 mars avant les tests utilisateurs.
+## Date limite: 28 mars avant les tests utilisateurs. 
+
+Les tests utilisateurs doivent être remis dans le répertoire **tests** sous forme Word ou .md.
+
+
