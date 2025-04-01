@@ -7,28 +7,63 @@
 # 2 Navigué dans le répertoire du projet
 
     cd manetteLab3
+    
+# 3 Mettre les variables d'environnements à jour
 
-# 3 Créer le répertoire natifs
+    export ANDROID_HOME="/usr/lib/android-sdk"
+    
+Pour Windows, valider le path de votre installation du SDK dans Android Studio.
+
+    export ANDROID_HOME=C:/Android/SDK
+
+# 4 Créer le répertoire natifs
 
     npx expo prebuild
 
-# 4 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
+# 5 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
 
 https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-on-the-developer-options-menu-on-my-samsung-galaxy-device/
 
-# 5 Branchez maintenant votre cellulaire Android et mettez le en mode debug USB
+# 6 Debug USB / Debug Wifi
 
-Acceptez les autorisations lorsque la fenêtre aparait
+Branchez maintenant votre cellulaire Android et mettez le en mode debug USB / Debug Wifi (à ON)
+
+Notez bien l'adresse *ip* et le *port*. Vous allez le réutiliser.
+
+Sur le serveur distant, connectez-vous sur celui-ci avec la commande
+
+    adb pair 10.10.x.x:port
+
+Acceptez les autorisations lorsque la fenêtre aparait.
+
+# 7 Valider la présence du téléphone
+
+    adb devices
+
+# 8 Exécutez pour Android
 
     npx expo run:android
 
 Le build devrait commencer et l'application devrait s'installer sur le cellulaire.
 
-# 6 Partir expo
+# 8 Partir expo
 
 Plus souvent qu'autrement, il faut repartir expo et démarrer l'application directement du téléphone.
 
     npx expo start
+    
+    
+# 9 Troubleshooting
+
+## Ajout du keystore file debug.keystore
+
+Si vous avez cette erreur lors de commande : npx expo run:android
+
+Erreur: Task :app:validateSigningDebug FAILED
+
+Aller dans ./android/app
+
+    keytool -genkey -v -keystore debug.key
 
 # Référence
 
