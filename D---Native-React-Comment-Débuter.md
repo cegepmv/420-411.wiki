@@ -16,9 +16,11 @@ Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
     export ANDROID_HOME=C:/Android/SDK
 
-# 4 Créer le répertoire natifs
+# 4 Créer les répertoires natifs 
 
     npx expo prebuild
+
+Les répertoire ios et android devraient être créés.
 
 # 5 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
 
