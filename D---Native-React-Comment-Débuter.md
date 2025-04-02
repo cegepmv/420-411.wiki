@@ -7,16 +7,16 @@
 # 2 Navigué dans le répertoire du projet
 
     cd manetteLab3
-    
+
 # 3 Mettre les variables d'environnements à jour
 
     export ANDROID_HOME="/usr/lib/android-sdk"
-    
+
 Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
     export ANDROID_HOME=C:/Android/SDK
 
-# 4 Créer les répertoires natifs 
+# 4 Créer les répertoires natifs
 
     npx expo prebuild
 
@@ -30,7 +30,7 @@ https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-on-the-developer
 
 Branchez maintenant votre cellulaire Android et mettez le en mode debug USB / Debug Wifi (à ON)
 
-Notez bien l'adresse *ip* et le *port*. Vous allez le réutiliser.
+Notez bien l'adresse _ip_ et le _port_. Vous allez le réutiliser.
 
 Sur le serveur distant, connectez-vous sur celui-ci avec la commande
 
@@ -46,15 +46,20 @@ Acceptez les autorisations lorsque la fenêtre aparait.
 
     npx expo run:android
 
-Le build devrait commencer et l'application devrait s'installer sur le cellulaire.
+Le build devrait commencer et l'application devrait s'installer sur le cellulaire. Vous verrez alors cet écran:
+
+![](./img/expobuild.png)
 
 # 8 Partir expo
 
 Plus souvent qu'autrement, il faut repartir expo et démarrer l'application directement du téléphone.
 
+Assurez-vous d'être en mode **development build**
+
+![](./img/expobuild2.png)
+
     npx expo start
-    
-    
+
 # 9 Troubleshooting
 
 ## Ajout du keystore file debug.keystore
