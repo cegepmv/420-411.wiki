@@ -54,7 +54,7 @@ Le build devrait commencer et l'application devrait s'installer sur le cellulair
 
 Plus souvent qu'autrement, il faut repartir expo et démarrer l'application directement du téléphone.
 
-Assurez-vous d'être en mode **development build**
+Assurez-vous d'être en mode **development build**.
 
 ![](./img/expobuild2.png)
 
