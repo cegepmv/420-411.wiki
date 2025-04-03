@@ -20,23 +20,25 @@ Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
     npx expo install expo-dev-client
 
+    npx expo install expo-build-properties
+
     npm install -g eas-cli
 
 # 3.2 Créer dans la racine de votre projet un fichier eas.json
 
-   {
-    "build": {
-      "development": {
-        "distribution": "internal",
-        "android": {
-          "buildType": "apk"
-        },
-        "ios": {
-          "simulator": true
-        }
-      }
+    {
+     "build": {
+       "development": {
+         "distribution": "internal",
+         "android": {
+           "buildType": "apk"
+         },
+         "ios": {
+           "simulator": true
+         }
+       }
+     }
     }
-   }
 
 # 4 Créer les répertoires natifs
 
