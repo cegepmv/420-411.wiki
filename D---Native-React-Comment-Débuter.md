@@ -22,6 +22,11 @@ Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
 Les répertoire ios et android devraient être créés.
 
+## 4.1 Créer un fichier ./android/local.properties
+
+    sdk.dir=C:/Users/Utilisateur/AppData/Local/Android/Sdk
+    cmake.dir=C:/Users/Utilisateur/AppData/Local/Android/Sdk/cmake/3.22.1
+
 # 5 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
 
 https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-on-the-developer-options-menu-on-my-samsung-galaxy-device/
