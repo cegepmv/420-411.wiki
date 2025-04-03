@@ -16,6 +16,28 @@ Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
     set ANDROID_HOME=C:/Android/SDK
 
+# 3.1 Installer les libs pour le build expo dev client (pas Expo Go)
+
+    npx expo install expo-dev-client
+
+    npm install -g eas-cli
+
+# 3.2 Créer dans la racine de votre projet un fichier eas.json
+
+   {
+    "build": {
+      "development": {
+        "distribution": "internal",
+        "android": {
+          "buildType": "apk"
+        },
+        "ios": {
+          "simulator": true
+        }
+      }
+    }
+   }
+
 # 4 Créer les répertoires natifs
 
     npx expo prebuild
