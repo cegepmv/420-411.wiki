@@ -14,7 +14,7 @@
 
 Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
-    export ANDROID_HOME=C:/Android/SDK
+    set ANDROID_HOME=C:/Android/SDK
 
 # 4 Créer les répertoires natifs
 
