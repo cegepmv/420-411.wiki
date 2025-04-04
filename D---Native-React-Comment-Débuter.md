@@ -10,6 +10,8 @@
 
 # 3 Mettre les variables d'environnements à jour
 
+![](./img/androidHome.png)
+
     export ANDROID_HOME="/usr/lib/android-sdk"
 
 Pour Windows, valider le path de votre installation du SDK dans Android Studio.
@@ -85,7 +87,7 @@ Plus souvent qu'autrement, il faut repartir expo et démarrer l'application dire
 
 Assurez-vous d'être en mode **development build**.
 
-![](./img/expobuild2.png)
+![](./img/expobuild2A.png)
 
     npx expo start
 
