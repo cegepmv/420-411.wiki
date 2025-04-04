@@ -10,25 +10,31 @@ Dans ce laboratoire, il sera question d'expérimenter les tests A/B. Vous devrez
 
 Le projet sera créé à partir du même repository que le laboratoire 2. Vous devez créer pour débuter une branche **laboratoire3**. Dans cette branche, vous devez ensuite créer un répertoire **mobile** où sera créé votre projet React Native ou Android.
 
-# Structure du document à remettre
+Le projet doit être créé dans mobile. Par exemple: npx create-expo-app@latest mobileLab3 --template blank
 
-Voir le tutoriel D
+## Voir tutoriel complet
+
+https://github.com/cegepmv/420-411/wiki/D---Native-React-Comment-D%C3%A9buter
+
+## Projet déjà construit Android
+
+https://github.com/420-411-MV/demo-rn-chromecast
 
 ## Hypothèses
 
-Énoncé de votre hypothèse et vos objectifs en suivant votre analyse faite dans le laboratoire 2.
+Tentez de mesurer le nombre de clique et le temps pour faire un scénario identique avec votre mobile (lab 3) versus web (lab 2).
 
-Quel critère choisir pour valider votre hypothèse?
+## Critères à évaluer
 
-Efficacité, efficience ou Satisfaction?
+Efficacité, efficience et Satisfaction. Comparez alors les 2 tests avec les mêmes critères.
 
 ## Tests
 
-Scénario de tests.
+Scénario de tests identiques pour A et B.
+
+Grille d'observation (pour trouver le pattern) et comparer le temps et le nombre de clique.
 
 Sondage de satisfaction.
-
-Grille d'observation (pour trouver le pattern).
 
 ## Rapport final
 
@@ -37,8 +43,8 @@ Conclusion au niveau hypothèse.
 
 # Évaluation - 15% du total de la session
 
-- 25% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
-- 40% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
+- 30% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
+- 35% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
 - 35% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
 ## Date limite: 19 avril 2025
