@@ -91,6 +91,11 @@ et ensuite appliquez le profile dans xcode
 
 https://help.apple.com/xcode/mac/current/#/deva899b4fe5
 
+# Setup avec Chromecast
+
+Voir la documentation en ligne: 
+https://react-native-google-cast.github.io
+
 # Ajouter les droits locales à votre application pour l'accès Wifi
 
 Il est possible dans le cas de l'utilisation de l'application avec Chromecast de devoir ajouter un accès au réseau local.
