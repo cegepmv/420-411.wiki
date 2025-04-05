@@ -22,9 +22,6 @@ Exécutez les commandes pour mettre JDK dans votre path. Le code devrait être a
 
 Aller dans l'App Store et installer XCode.
 
-# Choisissez l'app Xcode via cette commande (optionel)
-
-    sudo xcode-select --switch /Applications/Xcode_15.0.app
 
 # Ajoutez la clef ssh à vos paramètres github
 
@@ -93,3 +90,12 @@ https://developer.apple.com/fr/help/account/provisioning-profiles/create-a-devel
 et ensuite appliquez le profile dans xcode
 
 https://help.apple.com/xcode/mac/current/#/deva899b4fe5
+
+# Ajouter les droits locales à votre application pour l'accès Wifi
+
+Il est possible dans le cas de l'utilisation de l'application avec Chromecast de devoir ajouter un accès au réseau local.
+
+# Pour choisir une différente version de l'app Xcode via cette commande (optionel)
+
+    sudo xcode-select --switch /Applications/Xcode_15.0.app
+
