@@ -18,40 +18,21 @@ Pour Windows, valider le path de votre installation du SDK dans Android Studio.
 
     set ANDROID_HOME=C:/Android/SDK
 
-# 3.1 Installer les libs pour le build expo dev client (pas Expo Go)
-
-    npx expo install expo-dev-client
-
-    npx expo install expo-build-properties
-
-    npm install -g eas-cli
-
-# 3.2 Créer dans la racine de votre projet un fichier eas.json
-
-    {
-     "build": {
-       "development": {
-         "distribution": "internal",
-         "android": {
-           "buildType": "apk"
-         },
-         "ios": {
-           "simulator": true
-         }
-       }
-     }
-    }
-
 # 4 Créer les répertoires natifs
 
     npx expo prebuild
 
 Les répertoire ios et android devraient être créés.
 
-## 4.1 Créer un fichier ./android/local.properties
+## 4.1 Ajout Debug keystore
 
-    sdk.dir=C:/Users/Utilisateur/AppData/Local/Android/Sdk
-    cmake.dir=C:/Users/Utilisateur/AppData/Local/Android/Sdk/cmake/3.22.1
+Aller dans ./android/app
+
+    keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000
+
+## 4.2 Mettre exécutable gradlew
+
+N'oubliez pas de mettre gradlew sous .\android en exécutable via la commande chmod.
 
 # 5 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
 
@@ -99,9 +80,8 @@ Si vous avez cette erreur lors de commande : npx expo run:android
 
 Erreur: Task :app:validateSigningDebug FAILED
 
-Aller dans ./android/app
 
-    keytool -genkey -v -keystore debug.key
+
 
 # Référence
 
