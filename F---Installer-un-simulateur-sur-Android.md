@@ -36,6 +36,22 @@ Vous devriez voir au moins un emulateur connecté.
 
 ![](./img/emulateurConnecte.png)
 
+3. Rendre votre cell en mode debug.
+
+Faites un recherche pour build number et cliquez sur build number 7 fois.
+
+Ensuite, faites une recherche sur Wireless debug.
+
+Cliquez sur wireless debug en bas.
+
+![](./img/wirelessDebug.png)
+
+Acceptez les debug.
+
+![](./img/acceptDebug.png)
+
+Utilisez la même technique que dans le tutoriel D pour faire le wireless pairing.
+
 3. Il est maintenant possible de déployer votre application sur votre émulateur s'il n'est pas offline.
 
 4. Fermer le simulateur lorsque vous avez terminer les tests.
