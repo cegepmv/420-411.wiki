@@ -50,7 +50,16 @@ Acceptez les debug.
 
 ![](./img/acceptDebug.png)
 
-Utilisez la même technique que dans le tutoriel D pour faire le wireless pairing.
+# Validez votre device (simulator)
+
+    adb devices
+
+Votre device devrait être visible (device, non pas offline).
+
+Si vous avez plusieurs devices. Repartez le serveur.
+
+    adb kill-server
+    adb start-server
 
 3. Il est maintenant possible de déployer votre application sur votre émulateur s'il n'est pas offline.
 
