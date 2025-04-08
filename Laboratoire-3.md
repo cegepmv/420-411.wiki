@@ -16,9 +16,21 @@ Le projet doit être créé dans mobile. Par exemple: npx create-expo-app@latest
 
 https://github.com/cegepmv/420-411/wiki/D---Native-React-Comment-D%C3%A9buter
 
-## Projet déjà construit Android
+## Projet déjà construit Android (branche iOS pour iPhone)
 
 https://github.com/420-411-MV/demo-rn-chromecast
+
+## Librairie pour Google Chromecast (TV Streamer)
+
+https://react-native-google-cast.github.io/
+
+## Composantes React Native
+
+https://reactnative.dev/docs/intro-react-native-components
+
+## Documentation Expo
+
+https://docs.expo.dev/versions/latest/sdk/expo/
 
 ## Hypothèses
 
