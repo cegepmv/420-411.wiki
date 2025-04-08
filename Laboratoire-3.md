@@ -55,8 +55,8 @@ Conclusion au niveau hypothèse.
 
 # Évaluation - 15% du total de la session
 
-- 30% Sur la **qualité du code**: Nom des fichiers, nom des variables, organisation des événements.
+- 30% Sur la **qualité du code** et le **travail en équipe**: Nom des fichiers, nom des variables, organisation des événements, commits, participation. 
 - 35% Sur les **tests A/B** de votre interface. Les fichiers doivent être dans github.
 - 35% Sur le **rendu final**: Est-ce que l'application fait ce que devait faire selon les critères fixées au départ? Si vous dépassez les attentes, vous avez plus de chance d'amasser le maximum de points.
 
-## Date limite: 19 avril 2025
+## Date limite: 17 avril 2025
