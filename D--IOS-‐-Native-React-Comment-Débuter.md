@@ -22,7 +22,6 @@ Exécutez les commandes pour mettre JDK dans votre path. Le code devrait être a
 
 Aller dans l'App Store et installer XCode.
 
-
 # Ajoutez la clef ssh à vos paramètres github
 
 Source: https://docs.github.com/fr/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
@@ -67,9 +66,13 @@ Clique droit pour copier sa valeur.
 
 Votre téléphone devrait être dans la liste == Devices == (en haut).
 
-# Créez le projet react native avec expo
+# Créez le projet react native avec expo (si vous partez de zéro)
 
     npx create-expo-app@latest manetteLab3 --template blank
+
+Vous pouvez aussi faire un clone de votre projet.
+
+    git clone urlprojetici
 
 # Navigué dans le répertoire du projet
 
@@ -93,7 +96,7 @@ https://help.apple.com/xcode/mac/current/#/deva899b4fe5
 
 # Setup avec Chromecast
 
-Voir la documentation en ligne: 
+Voir la documentation en ligne:
 https://react-native-google-cast.github.io
 
 # Ajouter les droits locales à votre application pour l'accès Wifi
@@ -103,4 +106,3 @@ Il est possible dans le cas de l'utilisation de l'application avec Chromecast de
 # Pour choisir une différente version de l'app Xcode via cette commande (optionel)
 
     sudo xcode-select --switch /Applications/Xcode_15.0.app
-
