@@ -4,6 +4,10 @@
 
     npx create-expo-app@latest manetteLab3 --template blank
 
+# 1a Ou récupérer votre projet à partir de github
+
+    git clone adresseDeVotreProjet
+
 # 2 Navigué dans le répertoire du projet
 
     cd manetteLab3
@@ -12,15 +16,25 @@
 
 ![](./img/androidHome.png)
 
-    export ANDROID_HOME="/usr/lib/android-sdk"
+Pour Windows, valider le chemin de votre installation du SDK dans Android Studio.
 
-Pour Windows, valider le path de votre installation du SDK dans Android Studio.
+Vous avez le choix de mettre la variable d'environnement à tous les fois dans votre console.
 
     set ANDROID_HOME=C:/Android/SDK
 
+Sinon, vous pouvez mettre ça dans vos variables d'environnement de façon permanente. Voici la documentation comment le faire.
+
+https://www.malekal.com/comment-modifier-la-variable-path-sous-windows-10-11/
+
+Ensuite, vous devez mettre dans le PATH, le chemin de la commande **adb**.
+
+Pour ceux qui ne sont pas de souvenir à quoi sert le PATH. Vous devez faire un peu de rattrapage et visitez ce site:
+
+https://fr.wikipedia.org/wiki/Chemin_d%27acc%C3%A8s#:~:text=Sur%20Linux%20(et%20Unix)%2C,juste%20leur%20nom%20de%20base.
+
 # 4 Créer les répertoires natifs
 
-    npx expo prebuild
+    npx expo prebuild --platform android
 
 Les répertoire ios et android devraient être créés.
 
@@ -30,9 +44,9 @@ Aller dans ./android/app
 
     keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000
 
-## 4.2 Mettre exécutable gradlew
+## 4.2 Mettre exécutable gradlew (Machine Linux seulement)
 
-N'oubliez pas de mettre gradlew sous .\android en exécutable via la commande chmod.
+N'oubliez pas de mettre gradlew sous .\android en exécutable via la commande **chmod**.
 
 # 5 Exécutez les instructions pour que votre Cellulaire Android soit en developper mode
 
@@ -79,9 +93,6 @@ Assurez-vous d'être en mode **development build**.
 Si vous avez cette erreur lors de commande : npx expo run:android
 
 Erreur: Task :app:validateSigningDebug FAILED
-
-
-
 
 # Référence
 
