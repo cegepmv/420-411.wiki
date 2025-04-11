@@ -25,7 +25,7 @@ Les changements entre les deux versions peuvent concerner:
 
 # 7.4 Pourquoi
 
-Le test A/B est une méthode de recherche quantitative. Elle aide à déterminer quel impact à un changement a sur un changement, grâce à des données chiffrées. Vous allez savoir combien de personne ont réagi à une version ou à une autre. Par contre, avec ces résultats, vous ne serez pas en mesure de répondre au pourquoi de ceux-ci. C'est pourquoi il est recommandé de faire vos tests d'usabilités avant d'utiliser le test A/B. De plus, ce ne doit pas être le seul test que vous faites.
+Le test A/B est une méthode de recherche quantitative. Elle aide à déterminer quel impact à un changement, grâce à des données chiffrées. Vous allez savoir combien de personne ont réagi à une version ou à une autre. Par contre, avec ces résultats, vous ne serez pas en mesure de répondre au pourquoi de ceux-ci. C'est pourquoi il est recommandé de faire vos tests d'usabilités avant d'utiliser le test A/B. De plus, ce ne doit pas être le seul test que vous faites.
 
 # 7.5 Comment utiliser le test A/B
 Définir vos objectifs et hypothèses pour cette expérimentation.
