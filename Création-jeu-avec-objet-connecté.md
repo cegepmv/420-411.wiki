@@ -24,11 +24,9 @@ https://developers.google.com/cast/docs/android_sender
 
 # Combinaisons possibles
 
-1. HTML5, CSS3, JS (librairies de votre choix).
+1. HTML5, CSS3, JS (librairies de votre choix) pour le jeu.
 
-2. Android Kotlin/Java (librairies de votre choix).
-
-3. React Native.
+2. React Native pour la manette.
 
 Objet connecté: Android TV ou Chromecast.
 
@@ -47,30 +45,29 @@ Venez discuter avec le professeur pour en choisir un si ces derniers ne vous ins
 
 # Critère d'évaluation
 
-Maquette et guide de conception - 10%
+Maquette et guide de conception - 15%
 
-Qualité du code - 10%
+Plan et test de 5 secondes - 10%
 
-Test de 5 secondes - 6%
+Plan et rapport d'essais - 20%
 
-Rapport d'essais - 14%
+Validation des heuristiques UX - 15%
 
-Apport individuel - 20%
+Respect de la ligne de temps - 10%
 
-Rendu final UX - 20%
+Travail en équipe - 10%
 
-Innovation - 10%
+Rendu final UX/Code - 20%
 
-Connectivité - 10%
 
 # Création des équipes
-10 avril 2024
+22 avril 2025
 
 # Remise du jeu
 **13 mai 2024** (évaluation du prof en personne).
 
-Limite finale: **22 mai 2025**
+Limite finale: **26 mai 2025**
 
-Pénalité par jour après le 22 mai: 5%
+Pénalité par jour après le 26 mai: 5%
 
 Limite absolue: **29 mai 2025**
