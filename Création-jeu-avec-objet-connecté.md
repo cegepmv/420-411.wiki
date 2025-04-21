@@ -9,7 +9,7 @@ https://github.com/domleg45/cls420-411-MV/wiki/Exemple-de-guide-de-conception
 
 Javascript: PixiJS, Phaser.io, etc.
 
-Android: https://www.appbrain.com/stats/libraries/tag/game/android-game-libraries
+Limitation avec Chromecast: IIFE, pas d’import dynamique ou ESM.
 
 # Objets connectés
 
@@ -19,8 +19,10 @@ https://developers.google.com/cast/docs/android_tv_receiver
 ## Web (Récepteur)
 https://developers.google.com/cast/docs/web_receiver
 
-## Android (Manette, émetteur)
+## Android et iOS (Manette, émetteur)
 https://developers.google.com/cast/docs/android_sender
+
+Utilisation du wrapper React Native: https://react-native-google-cast.github.io/
 
 # Combinaisons possibles
 
