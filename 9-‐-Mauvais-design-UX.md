@@ -6,7 +6,7 @@ Dark Pattern est une [interface utilisateur](https://fr.wikipedia.org/wiki/Inter
 
 ## 9.1.2 Questions piégées
 
-Il s'agit d'une interface piégeuse, car faisant appel au principe de double négation, lourd cognitivement](https://fr.wikipedia.org/wiki/Cognition), alors que l'usage habituel consiste simplement à cocher une case pour s'abonner[8](https://fr.wikipedia.org/wiki/Dark_pattern#cite_note-8) (ou encore à la décocher pour se désabonner / éviter l'abonnement).
+Il s'agit d'une interface piégeuse, car faisant appel au principe de double négation, lourd cognitivement](https://fr.wikipedia.org/wiki/Cognition), alors que l'usage habituel consiste simplement à cocher une case pour s'abonner [Lien Dark Pattern](https://fr.wikipedia.org/wiki/Dark_pattern#cite_note-8) (ou encore à la décocher pour se désabonner / éviter l'abonnement).
 
 ## 9.1.3 Faux contenu
 
