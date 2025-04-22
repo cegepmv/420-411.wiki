@@ -66,7 +66,7 @@ Rendu final UX/Code - 20%
 22 avril 2025
 
 # Remise du jeu
-**13 mai 2024** (évaluation du prof en personne).
+**à venir** (évaluation du prof en personne).
 
 Limite finale: **26 mai 2025**
 
