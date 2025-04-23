@@ -58,7 +58,11 @@ Va dans XCode
 Dans le menu clique sur Window-> Devices and simulator
 Dans l'onglet Devices, sélectionne ton iphone
 Sélectionnes le champ Identifier-> UUID.
-Clique droit pour copier sa valeur.
+Clique droit pour copier sa valeur. Ajoute ce téléphone sur developper.apple.com
+
+N'oublie pas d'aller dans XCode - Window - Device and simulator (vérifie si tu vois ton téléphone et qu'il est accessible et en mode developper).
+
+Mets ton cellulaire en mode debug à ON (menu sécurité et confidentialité) et reboot!
 
 # Valider la présence de votre téléphone (via Debug USB)
 
