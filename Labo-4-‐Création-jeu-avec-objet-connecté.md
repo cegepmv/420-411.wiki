@@ -13,14 +13,14 @@ Limitation avec Chromecast: IIFE, pas d’import dynamique ou ESM.
 
 # Objets connectés
 
-## Android (Récepteur)
-https://developers.google.com/cast/docs/android_tv_receiver
-
 ## Web (Récepteur)
 https://developers.google.com/cast/docs/web_receiver
 
 ## Android et iOS (Manette, émetteur)
 https://developers.google.com/cast/docs/android_sender
+
+## Modèle de base fonctionnel
+https://github.com/420-411-MV/cls411-manette1
 
 Utilisation du wrapper React Native: https://react-native-google-cast.github.io/
 
@@ -45,7 +45,7 @@ Selon le choix de votre jeu. Vous devez vous concentrer sur un aspect de l'expé
 ## Autres
 Venez discuter avec le professeur pour en choisir un si ces derniers ne vous inspirent pas.
 
-# Critère d'évaluation
+# Critère d'évaluation (40% de pondération)
 
 Maquette et guide de conception - 15%
 
