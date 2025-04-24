@@ -16,10 +16,13 @@ Limitation avec Chromecast: IIFE, pas d’import dynamique ou ESM.
 ## Web (Récepteur)
 https://developers.google.com/cast/docs/web_receiver
 
+## Modèle de base fonctionnel pour le jeu (receveur, receiver)
+https://github.com/420-411-MV/cls411-jeu1
+
 ## Android et iOS (Manette, émetteur)
 https://developers.google.com/cast/docs/android_sender
 
-## Modèle de base fonctionnel
+## Modèle de base fonctionnel pour la manetter (émetteur)
 https://github.com/420-411-MV/cls411-manette1
 
 Utilisation du wrapper React Native: https://react-native-google-cast.github.io/
