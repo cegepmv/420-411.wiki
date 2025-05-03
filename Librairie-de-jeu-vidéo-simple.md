@@ -21,12 +21,23 @@ Déterminer la configuration de base de votre jeu, la résolution de l'écran du
 const app = new PIXI.Application({ width: resolutionX, height: resolutionY, backgroundColor: 0x1099bb });
 
 ## Créer un espace dans votre html pour le jeu
-> <div id="pixi-container"></div> 
+
+Si vous développez en html sans React: 
+
+   <div id="pixi-container"></div> 
+
+Avec l'exemple de React fournit dans le cours:
+    const canvasRef = React.useRef(null);
+...
+
+    <div style={{ display: 'flex', justifyContent: 'center' }}>
+      <canvas ref={canvasRef}></canvas>
+    </div>
 
 Ajouter les librairies après le div.
 
-## Ajouter la view au container
-> document.getElementById('pixi-container').appendChild(app.view);
+## Ajouter la view au container (sans React)
+    document.getElementById('pixi-container').appendChild(app.view);
 
 ## Charger le fond d'écran avec un sprite répété
 https://github.com/Alan01252/pixi-tilemap-tutorial
