@@ -24,15 +24,17 @@ const app = new PIXI.Application({ width: resolutionX, height: resolutionY, back
 
 Si vous développez en html sans React: 
 
-   <div id="pixi-container"></div> 
+     <div id="pixi-container"></div> 
 
 Avec l'exemple de React fournit dans le cours:
-    const canvasRef = React.useRef(null);
+
+     const canvasRef = React.useRef(null);
+
 ...
 
-    <div style={{ display: 'flex', justifyContent: 'center' }}>
-      <canvas ref={canvasRef}></canvas>
-    </div>
+     <div style={{ display: 'flex', justifyContent: 'center' }}>
+       <canvas ref={canvasRef}></canvas>
+     </div>
 
 Ajouter les librairies après le div.
 
