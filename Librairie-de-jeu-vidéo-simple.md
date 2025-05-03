@@ -56,31 +56,20 @@ Charger avec un promise l'image à l'aide de Asserts.load.
 > sprite.x = 20;
 > sprite.y = 30;
 
-# Créer le *Sender* à votre jeu connecté en version WEB (version Chromecast)
-
-1. Créez vos boutons de contrôle avec un id spécifique qui sera utilisé dans votre fichier JS.
-2. Importez la librairie de Chromecast (mettre **defer** après la src du script si du html doit être chargé avant le javascript. Voir aussi type="module"):
-> <script type="text/javascript" src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
-3. Associez les événements à vos objets portant les ids.
-4. Créer une fonction pour chaque événement.
-5. Ajustez les coordonnées X et Y dans vos événements.
-6. Créez une fonction pour transmettre ces coordonnées.
-7. Choisir un nom de canal (namespace).
-8. Créer l'objet en JSON.
-> let message = {msg: positionObj};
-> message = JSON.stringify(message);
-9. Faire l'appel à la fonction sendMessage issue de l'objet session créer via une fonction de rappel (Callback).
-> currentSession.sendMessage(namespace1, message);
-
-Voir la documentation: https://developers.google.com/cast/docs/reference/web_sender/cast.framework.CastSession
-10. Ajouter la fonction initializeApi.
-11. Associer cette fonction à un bouton dans votre html.
+# Créer le *Sender* à votre jeu connecté en version REACT NATIVE (version Chromecast)
 
 
-# Transférer le jeu que vous avez conçu sur un serveur pour l'héberger
-1. Transférer le code de votre application sur le serveur. Transférez le repository au professeur.
-2. Créer l'application dans la console  https://cast.google.com/publish/#/overview
-3. Publier l'application (bouton publish).
+
+Voir le projet React Native:
+
+https://github.com/420-411-MV/cls411-manette1
+
+
+# Transférer le jeu que vous avez conçu sur un serveur pour l'héberger (jeuX.site-web.ca)
+
+1. Transférer le code de votre application sur le serveur via une commit et push. L'automatisation du déploiement se déroule dans Jenkins pour le cours actuel.
+2. Créer l'application dans la console (fait par le professeur).  https://cast.google.com/publish/#/overview
+3. Publier l'application (bouton publish, fait par le professeur).
 4. Ajouter la librairie de chromecast receiver dans votre html après votre fichier javascript (mettre **defer** après la src du script si du html doit être chargé avant le javascript. Voir aussi type="module").
 >    <script type="text/javascript" src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>   
 5. Créer le context du receiver.
