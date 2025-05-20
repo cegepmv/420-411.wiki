@@ -71,8 +71,8 @@ Rendu final UX/Code - 20%
 # Remise du jeu
 **à venir** (évaluation du prof en personne).
 
-Limite finale: **26 mai 2025**
+Limite finale: **27 mai 2025**
 
-Pénalité par jour après le 26 mai: 5%
+Pénalité par jour après le 27 mai: 10%
 
 Limite absolue: **29 mai 2025**
